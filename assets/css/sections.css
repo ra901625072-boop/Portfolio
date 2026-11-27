@@ -287,8 +287,14 @@ body.light-mode .hero-infinity-canvas {
 .hero-visual {
   position: relative;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
+  gap: 0.75rem;
+  width: 100%;
+  max-width: 376px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 /* Avatar Glow variables - Crimson accent lighting */
@@ -302,14 +308,16 @@ body.light-mode {
   --avatar-glow-color: #2d6a4f;
 }
 
-.hero-avatar-card {
+.hero-avatar-card,
+.hero-avatar-card.glass-card {
   position: relative;
-  width: 380px;
-  height: 380px;
+  width: 376px;
+  height: 376px;
+  padding: 0;
   border-radius: var(--radius-lg);
   background: var(--bg-surface);
-  border: 1px solid var(--border-light);
-  box-shadow: var(--shadow-lg);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  box-shadow: 0 24px 48px -18px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.07);
   overflow: hidden;
   display: flex;
   justify-content: center;
@@ -317,6 +325,10 @@ body.light-mode {
   will-change: transform, opacity;
   transition: box-shadow 0.4s var(--ease-out-expo), border-color 0.4s var(--ease-out-expo);
   transform-style: preserve-3d;
+}
+
+.hero-avatar-card::before {
+  display: none;
 }
 
 .hero-avatar-card:hover {
@@ -330,17 +342,29 @@ body.light-mode {
   height: 100%;
   display: flex;
   justify-content: center;
-  align-items: center;
+  align-items: flex-end;
   overflow: hidden;
   border-radius: var(--radius-lg);
+  background: radial-gradient(circle at 50% 42%, rgba(var(--avatar-glow-rgb), 0.14) 0%, rgba(19, 25, 42, 0.85) 56%, rgba(9, 12, 20, 0.96) 100%);
+}
+
+body.light-mode .avatar-card-inner {
+  background: radial-gradient(circle at 50% 42%, rgba(var(--avatar-glow-rgb), 0.1) 0%, rgba(241, 245, 249, 0.92) 60%, #e2e8f0 100%);
+}
+
+.avatar-card-inner picture {
+  width: 100%;
+  height: 100%;
+  display: block;
 }
 
 .hero-avatar-img {
-  width: 90%;
-  height: 90%;
-  object-fit: contain;
-  filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.45));
-  transition: transform 0.4s var(--ease-out-expo);
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center bottom;
+  filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.35));
+  transition: transform 0.45s var(--ease-out-expo);
 }
 
 .hero-avatar-card:hover .hero-avatar-img {
@@ -350,12 +374,14 @@ body.light-mode {
 .avatar-card-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(9, 10, 15, 0.45) 0%, transparent 40%);
+  background: linear-gradient(to top, rgba(9, 12, 20, 0.42) 0%, transparent 28%);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.05);
   pointer-events: none;
 }
 
 body.light-mode .avatar-card-overlay {
-  background: linear-gradient(to top, rgba(248, 250, 252, 0.45) 0%, transparent 40%);
+  background: linear-gradient(to top, rgba(226, 232, 240, 0.35) 0%, transparent 26%);
+  box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.06);
 }
 
 /* Avatar layer base */
@@ -431,78 +457,135 @@ body.light-mode .avatar-card-overlay {
   }
 }
 
+.hero-badges-dock {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+  position: relative;
+  z-index: 3;
+}
+
 .hero-floating-badge {
-  position: absolute;
+  position: relative;
   background: var(--bg-surface);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid var(--border-light);
-  border-radius: var(--radius-md);
-  padding: 0.85rem 1.35rem;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 0.7rem 0.875rem;
   display: flex;
   align-items: center;
-  gap: 0.95rem;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), var(--shadow-md);
+  gap: 0.725rem;
+  overflow: hidden;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 8px 20px rgba(0, 0, 0, 0.24);
   will-change: transform, opacity;
-  z-index: 500;
-  transition: transform 0.3s var(--ease-out-expo), border-color 0.3s var(--ease-out-expo), box-shadow 0.3s ease;
+  transition: transform 0.28s var(--ease-out-expo), border-color 0.28s var(--ease-out-expo), box-shadow 0.28s ease;
 }
 
 .hero-floating-badge::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 16px;
-  height: 2px;
-  background: var(--color-primary);
-  border-top-left-radius: var(--radius-md);
+  display: none;
 }
 
 .hero-floating-badge:hover {
-  border-color: var(--border-hover);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15), 0 12px 30px -6px var(--color-primary-glow);
-  transform: translateY(-4px);
+  border-color: rgba(var(--avatar-glow-rgb), 0.4);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 10px 24px -8px rgba(var(--avatar-glow-rgb), 0.28);
+  transform: translateY(-2px);
+}
+
+.hero-floating-badge:hover .badge-icon-box {
+  background: rgba(var(--avatar-glow-rgb), 0.16);
+  border-color: rgba(var(--avatar-glow-rgb), 0.36);
+  transform: scale(1.04);
 }
 
 .badge-1 {
-  top: 10%;
-  left: -8%;
+  grid-column: 1 / -1;
+  border-color: rgba(var(--avatar-glow-rgb), 0.22);
+  padding: 0.75rem 0.95rem;
 }
 
-.badge-2 {
-  bottom: 18%;
-  right: -8%;
-}
-
+.badge-2,
 .badge-3 {
-  bottom: 8%;
-  left: -8%;
+  min-width: 0;
+  padding: 0.68rem 0.8rem;
+  gap: 0.625rem;
 }
 
-/* Float animations are started by GSAP after entrance completes */
-.badge-float-1 {
-  animation: float 4s ease-in-out infinite alternate;
+.badge-copy {
+  min-width: 0;
+  flex: 1;
 }
 
-.badge-float-2 {
-  animation: float-delayed 4s ease-in-out infinite alternate;
+.badge-heading-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
 }
 
-.badge-float-3 {
-  animation: float-subtle 4.5s ease-in-out infinite alternate;
-}
-
-.hero-floating-badge svg {
-  color: var(--color-primary);
+.badge-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.18rem 0.52rem;
+  border-radius: 999px;
+  color: #34d399;
+  background: rgba(16, 185, 129, 0.12);
+  border: 1px solid rgba(16, 185, 129, 0.28);
   flex-shrink: 0;
-  background: color-mix(in srgb, var(--color-primary) 10%, transparent);
-  padding: 8px;
-  width: 38px;
-  height: 38px;
-  border-radius: var(--radius-sm);
-  border: 1px solid color-mix(in srgb, var(--color-primary) 22%, transparent);
-  box-sizing: border-box;
+}
+
+.badge-status-pill::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #10b981;
+  box-shadow: 0 0 8px rgba(16, 185, 129, 0.7);
+}
+
+.badge-icon-box {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--color-primary);
+  background: rgba(var(--avatar-glow-rgb), 0.11);
+  border: 1px solid rgba(var(--avatar-glow-rgb), 0.24);
+  transition: transform 0.28s var(--ease-out-expo), background 0.28s ease, border-color 0.28s ease;
+}
+
+.hero-floating-badge svg,
+.hero-floating-badge .badge-icon-box svg {
+  width: 19px;
+  height: 19px;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  color: inherit;
+  flex-shrink: 0;
+}
+
+.badge-2 h4,
+.badge-3 h4 {
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+.badge-2 p,
+.badge-3 p {
+  font-size: 0.62rem;
+  letter-spacing: 0.02em;
 }
 
 .hero-floating-badge h4 {
@@ -3101,35 +3184,31 @@ footer {
     white-space: nowrap !important;
   }
   
-  /* Position avatar and floating badges into a symmetric grid */
+  /* Symmetric responsive hero visual and bento proof dock */
   .hero-visual {
-    display: grid;
-    grid-template-areas: 
-      "avatar avatar"
-      "badge1 badge2"
-      "badge3 badge3";
-    grid-template-columns: 1fr 1fr;
-    gap: 0.85rem;
-    justify-items: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
     width: 100%;
-    max-width: 440px;
+    max-width: 340px;
     margin: 0 auto;
   }
-  
-  .hero-avatar-card {
-    grid-area: avatar;
-    width: 260px;
-    height: 260px;
-    margin-bottom: 0.5rem;
-  }
-  
 
-  
+  .hero-avatar-card,
+  .hero-avatar-card.glass-card {
+    width: 100%;
+    max-width: 340px;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    padding: 0;
+  }
+
   .lens-border {
     width: 200px;
     height: 200px;
   }
-  
+
   /* Ensure inline SVG conforms to responsive card boundaries */
   .hero-avatar-card svg {
     width: 100% !important;
@@ -3138,44 +3217,49 @@ footer {
     max-height: 100% !important;
     display: block !important;
   }
-  
-  .badge-1, .badge-2, .badge-3 {
-    position: static;
-    display: flex;
-    animation: none;
+
+  .hero-badges-dock {
     width: 100%;
-    margin: 0;
-    padding: 0.75rem 1rem;
-    gap: 0.75rem;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
-  }
-  
-  .badge-1 {
-    grid-area: badge1;
-    justify-self: stretch;
-  }
-  
-  .badge-2 {
-    grid-area: badge2;
-    justify-self: stretch;
+    gap: 0.55rem;
   }
 
-  .badge-3 {
-    grid-area: badge3;
-    justify-self: stretch;
+  .hero-floating-badge {
+    padding: 0.65rem 0.75rem;
+    gap: 0.625rem;
   }
-  
+
+  .badge-1 {
+    padding: 0.7rem 0.85rem;
+  }
+
+  .badge-icon-box {
+    width: 32px;
+    height: 32px;
+    border-radius: 9px;
+  }
+
+  .hero-floating-badge svg,
+  .hero-floating-badge .badge-icon-box svg {
+    width: 17px;
+    height: 17px;
+  }
+
   .hero-floating-badge h4 {
-    font-size: 1rem;
+    font-size: 0.98rem;
   }
-  
+
+  .badge-2 h4,
+  .badge-3 h4 {
+    font-size: 0.9rem;
+  }
+
   .hero-floating-badge p {
-    font-size: 0.7rem;
+    font-size: 0.66rem;
   }
-  
-  .hero-floating-badge svg {
-    width: 20px;
-    height: 20px;
+
+  .badge-2 p,
+  .badge-3 p {
+    font-size: 0.62rem;
   }
   
   /* Disable active hover elements of wireframe rulers on mobile scroll */
@@ -4226,20 +4310,44 @@ body.light-mode .hero-badge {
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8), 0 4px 16px rgba(45, 106, 79, 0.08) !important;
 }
 
+body.light-mode .hero-avatar-card {
+  background: #ffffff !important;
+  border-color: rgba(15, 23, 42, 0.09) !important;
+  box-shadow: 0 20px 44px -18px rgba(15, 23, 42, 0.16), inset 0 1px 0 #ffffff !important;
+}
+
 body.light-mode .hero-floating-badge {
   background: #ffffff !important;
-  border-color: var(--border-light) !important;
-  box-shadow: inset 0 1px 0 #ffffff, var(--shadow-sm) !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+  box-shadow: inset 0 1px 0 #ffffff, 0 8px 20px -12px rgba(15, 23, 42, 0.12) !important;
 }
 
-body.light-mode .hero-floating-badge::before {
-  background: var(--color-primary) !important;
+body.light-mode .hero-floating-badge.badge-1 {
+  border-color: rgba(45, 106, 79, 0.24) !important;
 }
 
-body.light-mode .hero-floating-badge svg {
+body.light-mode .hero-floating-badge:hover {
+  border-color: rgba(45, 106, 79, 0.42) !important;
+  box-shadow: inset 0 1px 0 #ffffff, 0 12px 24px -10px rgba(45, 106, 79, 0.16) !important;
+}
+
+body.light-mode .badge-icon-box {
   background: rgba(45, 106, 79, 0.08) !important;
-  border-color: rgba(45, 106, 79, 0.2) !important;
+  border-color: rgba(45, 106, 79, 0.22) !important;
   color: var(--color-primary) !important;
+}
+
+body.light-mode .hero-floating-badge svg,
+body.light-mode .hero-floating-badge .badge-icon-box svg {
+  background: transparent !important;
+  border: none !important;
+  color: inherit !important;
+}
+
+body.light-mode .badge-status-pill {
+  color: #047857 !important;
+  background: rgba(16, 185, 129, 0.12) !important;
+  border-color: rgba(16, 185, 129, 0.3) !important;
 }
 
 body.light-mode .service-card {
@@ -4623,6 +4731,7 @@ body.light-mode .btn-secondary::after {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 18%;
   display: block;
 }
 
@@ -4811,15 +4920,16 @@ body.light-mode .menu-avatar-container {
 }
 
 .flying-avatar-img {
-  width: 90%;
-  height: auto;
+  width: 100%;
+  height: 100%;
   object-fit: cover;
+  object-position: center bottom;
   position: absolute;
   bottom: 0;
-  left: 5%;
+  left: 0;
   transform-origin: bottom center;
   border-radius: 0 0 var(--radius-lg) var(--radius-lg);
-  filter: drop-shadow(0 15px 30px rgba(0, 0, 0, 0.6));
+  filter: drop-shadow(0 15px 30px rgba(0, 0, 0, 0.5));
   will-change: transform;
 }
 

@@ -490,8 +490,7 @@ function initTypingEffect() {
 function initAvatarParallax() {
   const visual = document.querySelector(".hero-visual");
   const card = document.querySelector(".hero-avatar-card");
-  const badge1 = document.querySelector(".badge-1");
-  const badge2 = document.querySelector(".badge-2");
+  const dock = document.querySelector(".hero-badges-dock");
   if (!visual || !card) return;
 
   // Disable mouse parallax on touch devices entirely
@@ -509,10 +508,8 @@ function initAvatarParallax() {
   const moveX = gsap.quickTo(card, "x", { duration: 0.5, ease: EASE.expo });
   const moveY = gsap.quickTo(card, "y", { duration: 0.5, ease: EASE.expo });
 
-  const b1X = badge1 ? gsap.quickTo(badge1, "x", { duration: 0.6, ease: EASE.expo }) : null;
-  const b1Y = badge1 ? gsap.quickTo(badge1, "y", { duration: 0.6, ease: EASE.expo }) : null;
-  const b2X = badge2 ? gsap.quickTo(badge2, "x", { duration: 0.6, ease: EASE.expo }) : null;
-  const b2Y = badge2 ? gsap.quickTo(badge2, "y", { duration: 0.6, ease: EASE.expo }) : null;
+  const dockX = dock ? gsap.quickTo(dock, "x", { duration: 0.6, ease: EASE.expo }) : null;
+  const dockY = dock ? gsap.quickTo(dock, "y", { duration: 0.6, ease: EASE.expo }) : null;
 
   gsap.set(card, { transformPerspective: 1000 });
 
@@ -525,18 +522,14 @@ function initAvatarParallax() {
     const x = e.clientX - rect.left - rect.width / 2;
     const y = e.clientY - rect.top - rect.height / 2;
 
-    rotY(x * 0.05);
-    rotX(-y * 0.05);
-    moveX(x * 0.02);
-    moveY(y * 0.02);
+    rotY(x * 0.045);
+    rotX(-y * 0.045);
+    moveX(x * 0.015);
+    moveY(y * 0.015);
 
-    if (b1X && b1Y) {
-      b1X(-x * 0.035);
-      b1Y(-y * 0.035);
-    }
-    if (b2X && b2Y) {
-      b2X(x * 0.03);
-      b2Y(y * 0.03);
+    if (dockX && dockY) {
+      dockX(x * 0.01);
+      dockY(y * 0.01);
     }
   });
 
@@ -550,8 +543,7 @@ function initAvatarParallax() {
       duration: 0.8,
       ease: EASE.spring,
     });
-    if (badge1) gsap.to(badge1, { x: 0, y: 0, duration: 0.8, ease: EASE.spring });
-    if (badge2) gsap.to(badge2, { x: 0, y: 0, duration: 0.8, ease: EASE.spring });
+    if (dock) gsap.to(dock, { x: 0, y: 0, duration: 0.8, ease: EASE.spring });
   });
 }
 
@@ -1084,22 +1076,19 @@ function initHeroEntrance() {
       0.2
     );
 
-    // Floating badges pop in with spring overshoot
+    // Docked proof cards reveal cleanly underneath the portrait
     tl.fromTo(".hero-floating-badge",
-      { opacity: 0, scale: 0, y: 15 },
+      { opacity: 0, y: 14, scale: 0.96 },
       {
-        opacity: 1, scale: 1, y: 0, duration: 0.55, ease: EASE.spring, stagger: 0.08,
-        onComplete: () => {
-          // Start the infinite float animations after entrance completes
-          const badge1 = document.querySelector(".badge-1");
-          const badge2 = document.querySelector(".badge-2");
-          const badge3 = document.querySelector(".badge-3");
-          if (badge1) badge1.classList.add("badge-float-1");
-          if (badge2) badge2.classList.add("badge-float-2");
-          if (badge3) badge3.classList.add("badge-float-3");
-        }
+        opacity: 1,
+        y: 0,
+        scale: 1,
+        duration: 0.5,
+        ease: EASE.expo,
+        stagger: 0.07,
+        clearProps: "transform",
       },
-      0.45
+      0.4
     );
 
     // Scroll indicator fades in last
