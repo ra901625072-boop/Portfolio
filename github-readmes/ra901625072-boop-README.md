@@ -2,11 +2,11 @@
 
 # 👋 Hi, I'm Akshaysinh Rajput
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Outfit&size=24&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=750&lines=Python+Full-Stack+%26+Android+Engineer;AI+Systems+Architect+%7C+14-Agent+Swarm+Builder;FastAPI+%7C+Flask+%7C+Jetpack+Compose+%7C+PostgreSQL;MCA+Postgraduate+%40+Gokul+Global+University;Building+with+Logic%2C+Designing+Beyond+Limits)](https://portfolioakshay.in)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Outfit&size=24&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=750&lines=Full-Stack+%26+AI+Systems+Engineer;Unity+%2F+C%23+Game+Developer+%40+Zoodlego;Python+(FastAPI)+%7C+React+%7C+TypeScript+%7C+PostgreSQL;AI+Systems+Architect+%7C+14-Agent+Swarm+Builder;Building+with+Logic%2C+Designing+Beyond+Limits)](https://portfolioakshay.in)
 
 <p align="center">
   <a href="https://portfolioakshay.in"><img src="https://img.shields.io/badge/🌐_Live_Portfolio-portfolioakshay.in-9333ea?style=for-the-badge&logoColor=white" alt="Live Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/akshaysinh-rajput-8a575532b/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/akshaysinh-rajput-170857451/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:rajput.akshay.dev@gmail.com"><img src="https://img.shields.io/badge/Email-rajput.akshay.dev@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://wa.me/919313840278"><img src="https://img.shields.io/badge/WhatsApp-+91_9313840278-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
 </p>
@@ -23,9 +23,10 @@
 
 I am a **Python Developer**, **Full-Stack Engineer**, and **Native Android Developer** currently pursuing my **Master of Computer Applications (MCA)** at *Gokul Global University*. I architect full-lifecycle software systems — from real-time multi-agent AI orchestration swarms and enterprise cloud storage engines to native Jetpack Compose mobile applications.
 
-- 🎓 **Postgraduate:** Master of Computer Applications (MCA), Gokul Global University
+- 🎓 **Education:** MCA @ Gokul Global University (2026–Present) · BCA (7.8 CGPA / 76%), HNGU (2023–2026)
+- 🎮 **Game Development:** Unity/C# Mobile Game Developer at *Zoodlego* (Wixasis Studio — Arrow Puzzle & Block Blast)
 - 💼 **Industry Experience:** Full-Stack Web Development Intern at *Wixasis Pvt. Ltd.*
-- 🚀 **Specializations:** Agentic AI Swarms, WebRTC Real-Time Audio, High-Concurrency Backends, Biometric Android Apps
+- 🚀 **Specializations:** React/TypeScript/Node.js & PostgreSQL Monorepos, 14-Agent AI Swarms, WebRTC Voice, Unity/C#, Kotlin Jetpack Compose
 - 🌐 **Live Portfolio:** [portfolioakshay.in](https://portfolioakshay.in)
 - 📍 **Location:** Gujarat, India
 
@@ -43,6 +44,8 @@ I am a **Python Developer**, **Full-Stack Engineer**, and **Native Android Devel
   <tr>
     <td valign="top" align="center">
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /><br/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /><br/>
+      <img src="https://img.shields.io/badge/C%23-9B4F96?style=flat-square&logo=csharp&logoColor=white" /><br/>
       <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" /><br/>
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /><br/>
       <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" />
@@ -55,11 +58,11 @@ I am a **Python Developer**, **Full-Stack Engineer**, and **Native Android Devel
       <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
     </td>
     <td valign="top" align="center">
+      <img src="https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white" /><br/>
       <img src="https://img.shields.io/badge/Android_SDK-3DDC84?style=flat-square&logo=android&logoColor=white" /><br/>
       <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" /><br/>
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /><br/>
-      <img src="https://img.shields.io/badge/HTML5_/_CSS3-E34F26?style=flat-square&logo=html5&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/Bootstrap_5-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
+      <img src="https://img.shields.io/badge/HTML5_/_CSS3-E34F26?style=flat-square&logo=html5&logoColor=white" />
     </td>
     <td valign="top" align="center">
       <img src="https://img.shields.io/badge/LiveKit_WebRTC-FF0055?style=flat-square&logo=webrtc&logoColor=white" /><br/>
@@ -130,6 +133,22 @@ I am a **Python Developer**, **Full-Stack Engineer**, and **Native Android Devel
       </p>
     </td>
     <td width="50%" valign="top">
+      <h4>🌐 <a href="https://github.com/ra901625072-boop/JHS-GLOBAL">JHS GLOBAL — B2B Export & RAG Portal</a></h4>
+      <p>1,900+ file React 18, Node.js/Express, and PostgreSQL 16 (3NF + JSONB) B2B export monorepo with RAG trade assistant, 0–100 lead scoring, Vitest, Playwright E2E, and k6 load budgets.</p>
+      <p>
+        <code>React 18</code> <code>Node.js</code> <code>PostgreSQL 16</code> <code>RAG AI</code> <code>Playwright</code>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎮 Zoodlego — Arrow Puzzle & Block Blast</h4>
+      <p>Touch-first Android puzzle games built with <b>Unity & C#</b> at Zoodlego (Wixasis Studio): directional pathfinding in Arrow Puzzle (Google Play closed testing) and Block Blast tuned for Google AdMob.</p>
+      <p>
+        <code>Unity</code> <code>C#</code> <code>Android</code> <code>Google AdMob</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
       <h4>🎯 <a href="https://github.com/ra901625072-boop/EduTracker">EduTracker — Learning Roadmap Engine</a></h4>
       <p>Lightweight developer curriculum tracker monitoring progress across Full-Stack Web Development, Python Mastery, and AI/ML roadmaps with markdown schema parsers and Vercel serverless functions.</p>
       <p>
@@ -144,9 +163,9 @@ I am a **Python Developer**, **Full-Stack Engineer**, and **Native Android Devel
 ### 📬 Connect With Me
 
 <div align="center">
-  <p>I am open to collaborations on full-stack web/mobile engineering, agentic AI architecture, and high-impact developer tools.</p>
+  <p>I am open to collaborations on full-stack web/mobile engineering, Unity game development, agentic AI architecture, and high-impact developer tools.</p>
   <a href="https://portfolioakshay.in"><img src="https://img.shields.io/badge/Portfolio-portfolioakshay.in-9333ea?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/akshaysinh-rajput-8a575532b/"><img src="https://img.shields.io/badge/LinkedIn-Akshaysinh_Rajput-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/akshaysinh-rajput-170857451/"><img src="https://img.shields.io/badge/LinkedIn-Akshaysinh_Rajput-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:rajput.akshay.dev@gmail.com"><img src="https://img.shields.io/badge/Email-rajput.akshay.dev@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://wa.me/919313840278"><img src="https://img.shields.io/badge/WhatsApp-+91_9313840278-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
 </div>

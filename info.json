@@ -1,0 +1,659 @@
+{
+  "personal": {
+    "fullName": "Akshaysinh Kanaksinh Rajput",
+    "displayName": "Akshaysinh Rajput",
+    "shortName": "Akshay",
+    "title": "Full-Stack, AI Systems & Unity Game Developer | Python, TypeScript, React, PostgreSQL | Kotlin",
+    "tagline": "Building with Logic, Designing Beyond Limits",
+    "bio": "Full-stack engineer, Python/TypeScript developer, and Unity/C# mobile game developer pursuing Master of Computer Applications (MCA) at Gokul Global University. Currently shipping touch-first Android puzzle games at Zoodlego (Wixasis Studio) while architecting 14-agent AI orchestration swarms, B2B React/Node/PostgreSQL monorepos, real-time WebRTC audio services, and native Kotlin Jetpack Compose applications.",
+    "about": "I build high-performance full-stack web platforms (React 18, Node.js/Express, TypeScript, FastAPI, Flask), hybrid 3NF + JSONB PostgreSQL databases, Unity/C# Android puzzle games (Arrow Puzzle, Block Blast), native Android apps with Kotlin and Jetpack Compose, and real-time 14-agent AI systems using LiveKit WebRTC and ChromaDB vector memory.",
+    "availability": "Available for Freelance & Full-time Roles",
+    "status": "Active / Open for Work",
+    "currentRole": "Unity Game Developer (Zoodlego) & Freelance Full-Stack Engineer | MCA Scholar",
+    "location": {
+      "village": "Pali",
+      "taluka": "Unjha",
+      "district": "Mehsana",
+      "state": "Gujarat",
+      "postalCode": "384260",
+      "country": "India",
+      "countryCode": "IN",
+      "formatted": "Pali, Unjha, Mehsana, Gujarat - 384260, India",
+      "googleMapsUrl": "https://maps.google.com/?q=Pali,+Unjha,+Mehsana,+Gujarat+-+384260"
+    }
+  },
+  "contact": {
+    "email": "rajput.akshay.dev@gmail.com",
+    "phone": "+91 9313840278",
+    "formattedPhone": "+91 93138 40278",
+    "whatsapp": "+91 9313840278",
+    "whatsappUrl": "https://wa.me/919313840278",
+    "portfolio": "https://portfolioakshay.in",
+    "portfolioCanonical": "https://www.portfolioakshay.in/"
+  },
+  "socialProfiles": {
+    "github": {
+      "username": "ra901625072-boop",
+      "url": "https://github.com/ra901625072-boop"
+    },
+    "linkedin": {
+      "name": "Akshaysinh Rajput",
+      "url": "https://www.linkedin.com/in/akshaysinh-rajput-170857451/"
+    },
+    "instagram": {
+      "handle": "@akshaysinh_rajput_01",
+      "url": "https://www.instagram.com/akshaysinh_rajput_01/"
+    },
+    "whatsapp": {
+      "display": "+91 9313840278",
+      "url": "https://wa.me/919313840278"
+    }
+  },
+  "spokenLanguages": [
+    {
+      "language": "Gujarati",
+      "proficiency": "Native"
+    },
+    {
+      "language": "Hindi",
+      "proficiency": "Fluent"
+    },
+    {
+      "language": "English",
+      "proficiency": "Professional Working"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Master of Computer Applications (MCA)",
+      "abbreviation": "MCA",
+      "institution": "Gokul Global University",
+      "location": "Sidhpur, Gujarat, India",
+      "period": "2026 - Present",
+      "status": "Pursuing",
+      "score": "In Progress",
+      "highlights": "Advanced postgraduate study in backend systems architecture, distributed database schemas, AI agent orchestration, and enterprise software engineering."
+    },
+    {
+      "degree": "Bachelor of Computer Applications (BCA)",
+      "abbreviation": "BCA",
+      "institution": "Shri Sarvajanik BCA College / Hemchandracharya North Gujarat University (HNGU)",
+      "location": "Mehsana, Gujarat, India",
+      "period": "2023 - 2026",
+      "status": "Completed",
+      "score": "7.8 CGPA (76%)",
+      "highlights": "Comprehensive foundation in software engineering, database management systems (RDBMS), object-oriented programming, data structures, and computer networking."
+    },
+    {
+      "degree": "Higher Secondary School Certificate (12th Standard)",
+      "abbreviation": "HSC (12th)",
+      "institution": "Shri Miradatar Sarvoday Vidyalay",
+      "location": "Gujarat, India",
+      "period": "2021 - 2023",
+      "status": "Completed (2023)",
+      "score": "70%",
+      "highlights": "Senior secondary school education with science/general stream foundational coursework."
+    },
+    {
+      "degree": "Secondary School Certificate (10th Standard)",
+      "abbreviation": "SSC (10th)",
+      "institution": "Shri Miradatar Sarvoday Vidyalay",
+      "location": "Gujarat, India",
+      "period": "2020 - 2021",
+      "status": "Completed (2021)",
+      "score": "72%",
+      "highlights": "Secondary school foundational education in mathematics, science, and languages."
+    }
+  ],
+  "experience": [
+    {
+      "role": "Game Developer (Unity / C#)",
+      "company": "Zoodlego (Wixasis Studio)",
+      "employmentType": "Full-time / Studio",
+      "period": "2026 - Present",
+      "location": "Mehsana, Gujarat, India",
+      "description": "Building touch-first Android puzzle games in Unity and C# at a US-registered mobile game studio operating under Wixasis.",
+      "achievements": [
+        "Built Arrow Puzzle (com.wisaxis.arrowpuzzle, Google Play closed testing) featuring directional pathfinding mechanics, level progression, and HMAC local save integrity.",
+        "Developed Block Blast / Block Puzzle grid-clearing gameplay tuned for Google AdMob (banner, app open, rewarded video) and Google UMP / Play Data Safety compliance."
+      ],
+      "technologies": ["Unity", "C#", "Android", "Google AdMob", "Google Play Console", "UMP Consent"]
+    },
+    {
+      "role": "Freelance Full-Stack Developer",
+      "company": "Self-Employed (Client Solutions)",
+      "employmentType": "Freelance / Contract",
+      "period": "2026 - Present",
+      "location": "Gujarat, India",
+      "description": "Architecting and delivering tailored digital platforms directly addressing real-world community, administrative, and enterprise client needs.",
+      "achievements": [
+        "Architected JHS GLOBAL: 1,900+ file B2B export monorepo with React 18, Node.js/Express, PostgreSQL 16 (3NF + JSONB), RAG lead scoring, and Vitest/Playwright verification.",
+        "Built the Pali CBDC Beneficiary Portal for village Panchayat administration with search response times under 100ms across rural 3G cellular connections.",
+        "Engineered the e-Grocery Mart inventory management system with row-level transaction locks (SELECT FOR UPDATE), slashing inventory leakage by 95%."
+      ],
+      "technologies": ["React", "TypeScript", "Node.js", "Express", "FastAPI", "Flask", "Python", "PostgreSQL", "SQLite", "Render", "Vercel"]
+    },
+    {
+      "role": "Web Development Intern",
+      "company": "Wixasis Pvt. Ltd.",
+      "employmentType": "Internship",
+      "period": "February 2026 - 29 April 2026",
+      "location": "Mehsana, Gujarat, India",
+      "description": "Completed an intensive web engineering internship developing end-to-end web modules, RESTful API endpoints, and AI integrations in collaborative production workflows.",
+      "achievements": [
+        "Engineered full-stack features using Python, Flask, and JavaScript under senior mentorship.",
+        "Integrated AI LLM APIs (OpenRouter LLaMA & Claude) into live web applications.",
+        "Earned formal graduation certification of internship completion on 29 April 2026."
+      ],
+      "technologies": ["Python", "Flask", "SQLAlchemy", "OpenRouter AI", "REST APIs", "JavaScript", "HTML5", "CSS3"]
+    },
+    {
+      "role": "Independent Software & Mobile Developer",
+      "company": "Open Source & Personal R&D",
+      "employmentType": "Independent Developer",
+      "period": "2024 - Present",
+      "location": "Remote / Self-Directed",
+      "description": "Designing and deploying production-grade open-source applications, AI agent frameworks, and native Android applications.",
+      "achievements": [
+        "Engineered JARVIS: real-time voice assistant with 14-agent swarm orchestration, LiveKit WebRTC, and ChromaDB vector memory.",
+        "Created FamDoc: native Jetpack Compose mobile app with multi-account Google Drive storage pooling and local offline vault failover."
+      ],
+      "technologies": ["Kotlin", "Jetpack Compose", "FastAPI", "LiveKit WebRTC", "ChromaDB", "Google Drive API", "Docker"]
+    }
+  ],
+  "servicesOffered": [
+    {
+      "title": "Backend & AI Swarms",
+      "tagline": "High-throughput server architectures, 14-agent swarms, and RAG vector memory pipelines.",
+      "features": [
+        "FastAPI, Flask & Node.js REST Microservices",
+        "14-Agent Autonomous Swarms & LiveKit WebRTC",
+        "ChromaDB, RAG & High-Dimensional Vector Memory Caching"
+      ]
+    },
+    {
+      "title": "Full-Stack, Mobile & Games",
+      "tagline": "React/TypeScript web apps, Unity/C# mobile puzzle games, and native Android applications.",
+      "features": [
+        "React, TypeScript & Tailwind CSS Web Interfaces",
+        "Unity & C# Mobile Puzzle Games (Google AdMob)",
+        "Native Android Development (Kotlin & Jetpack Compose)"
+      ]
+    },
+    {
+      "title": "Cloud & Storage Systems",
+      "tagline": "Hybrid 3NF + JSONB relational schemas, multi-tenant storage pooling, and automated pipelines.",
+      "features": [
+        "PostgreSQL (3NF + JSONB) & SQLite with SQLAlchemy/Sequelize",
+        "Google Drive Multi-Account Quota Pooling",
+        "Docker Containerization, Playwright E2E, Vercel & Render CI/CD"
+      ]
+    }
+  ],
+  "skills": {
+    "summary": "24 verified technologies spanning web backends, TypeScript/React, Unity/C# game dev, native mobile, vector AI, and cloud infrastructure.",
+    "categories": {
+      "languages": [
+        {
+          "name": "Python",
+          "tag": "Primary",
+          "role": "Backends, Automation, Agent Swarms & AI",
+          "level": "Advanced"
+        },
+        {
+          "name": "Kotlin",
+          "tag": "Native",
+          "role": "Android App Development & Jetpack Compose",
+          "level": "Proficient"
+        },
+        {
+          "name": "JavaScript",
+          "tag": "ES6+",
+          "role": "Interactive Web Applications & SPAs",
+          "level": "Proficient"
+        },
+        {
+          "name": "SQL",
+          "tag": "Data",
+          "role": "Queries, Relational Schemas, Indexing & Transactions",
+          "level": "Proficient"
+        },
+        {
+          "name": "HTML5 & CSS3",
+          "tag": "Layouts",
+          "role": "Semantic Markup, Custom Properties, Responsive UI & Animations",
+          "level": "Advanced"
+        },
+        {
+          "name": "TypeScript",
+          "tag": "Typed JS",
+          "role": "Type-Safe Web Frontends, Validation & Node APIs",
+          "level": "Proficient"
+        },
+        {
+          "name": "C#",
+          "tag": "Game Logic",
+          "role": "Unity Gameplay Systems, Pathfinding & Grid Mechanics",
+          "level": "Proficient"
+        }
+      ],
+      "frameworksAndMobile": [
+        {
+          "name": "FastAPI",
+          "tag": "Async",
+          "role": "High-Speed Async REST Microservices & OpenAPI Documentation",
+          "level": "Advanced"
+        },
+        {
+          "name": "Flask",
+          "tag": "Micro",
+          "role": "Modular Web Backends, Jinja2 & Blueprints",
+          "level": "Advanced"
+        },
+        {
+          "name": "Jetpack Compose",
+          "tag": "Modern",
+          "role": "Declarative Android UI Toolkit with Material Design 3",
+          "level": "Proficient"
+        },
+        {
+          "name": "Android SDK",
+          "tag": "Mobile",
+          "role": "Modern Android Architecture (MAD), Coroutines, Retrofit & Biometrics",
+          "level": "Proficient"
+        },
+        {
+          "name": "React",
+          "tag": "Frontend",
+          "role": "Component-Driven UIs, TanStack Query & State Hooks",
+          "level": "Proficient"
+        },
+        {
+          "name": "Node.js & Express",
+          "tag": "Backend",
+          "role": "REST APIs, B2B Monorepos, Sequelize & Zod Validation",
+          "level": "Proficient"
+        },
+        {
+          "name": "Unity",
+          "tag": "Game Engine",
+          "role": "Touch-First Android Puzzle Games, C# & Google AdMob",
+          "level": "Proficient"
+        }
+      ],
+      "databasesAndStorage": [
+        {
+          "name": "PostgreSQL",
+          "tag": "Relational",
+          "role": "Production Relational DB, Supabase Managed Cloud DB & ACID Compliance",
+          "level": "Proficient"
+        },
+        {
+          "name": "SQLite",
+          "tag": "Embedded",
+          "role": "Local Storage, WAL Mode High-Performance Cache & App Data",
+          "level": "Advanced"
+        },
+        {
+          "name": "ChromaDB",
+          "tag": "Vector AI",
+          "role": "Vector Memory, High-Dimensional Embeddings & Semantic Retrieval",
+          "level": "Proficient"
+        },
+        {
+          "name": "Google Drive Storage Pooling",
+          "tag": "Virtual Vault",
+          "role": "Multi-Account Drive Quota Aggregation via OAuth2/REST API",
+          "level": "Advanced"
+        }
+      ],
+      "aiAndRealTime": [
+        {
+          "name": "Multi-Agent Swarm Orchestration",
+          "description": "14 specialized autonomous domain agents connected through asynchronous in-memory event buses with supervisor routing."
+        },
+        {
+          "name": "LiveKit WebRTC",
+          "description": "Bi-directional low-latency audio streaming pipeline enabling sub-500ms voice-to-action interactions."
+        },
+        {
+          "name": "Two-Speed Learning Loops",
+          "description": "Fast-loop instantaneous EMA capability scoring and nightly slow-loop ChromaDB vector memory consolidation."
+        },
+        {
+          "name": "LLM API Integrations",
+          "description": "Google Gemini Multimodal Live API, OpenRouter (Meta LLaMA 3.1 70B, Anthropic Claude 3.5 Sonnet, GPT-4o)."
+        },
+        {
+          "name": "ATS Resume Scoring Engine",
+          "description": "Automated parsing, keyword gap extraction, and CAR (Challenge -> Action -> Result) prompt engineering."
+        }
+      ],
+      "toolsDevOpsCloud": [
+        {
+          "name": "Git",
+          "tag": "VCS",
+          "role": "Version Control, Feature Branching, Rebasing & Merge Workflows"
+        },
+        {
+          "name": "GitHub",
+          "tag": "CI/CD",
+          "role": "Collaborative Development, Issue Tracking & Automated Actions"
+        },
+        {
+          "name": "Docker",
+          "tag": "Containers",
+          "role": "Application Isolation, Dockerfiles & Reproducible Container Builds"
+        },
+        {
+          "name": "Android Studio",
+          "tag": "IDE",
+          "role": "Profiling, Gradle Build Scripts, Emulator & Android SDK Management"
+        },
+        {
+          "name": "Supabase",
+          "tag": "Cloud DB",
+          "role": "Managed PostgreSQL Database, Auth & Edge Integrations"
+        },
+        {
+          "name": "Vercel",
+          "tag": "Serverless",
+          "role": "Edge Deployments, Serverless Functions & Instant Static Hosting"
+        },
+        {
+          "name": "Render",
+          "tag": "Hosting",
+          "role": "Continuous Deployment of Python Web Services, ASGI/WSGI Workers"
+        },
+        {
+          "name": "Vite",
+          "tag": "Bundler",
+          "role": "Modern Frontend Build Tool, Hot Module Replacement (HMR) & Optimization"
+        },
+        {
+          "name": "Chart.js",
+          "tag": "Data Viz",
+          "role": "Interactive Canvas Charts for Sales Analytics & Performance Dashboards"
+        }
+      ]
+    }
+  },
+  "projects": [
+    {
+      "id": 1,
+      "title": "JARVIS Voice Assistant (14-Agent Swarm)",
+      "slug": "jarvis-voice-assistant",
+      "category": "python-ai",
+      "tags": ["Python 3.12", "FastAPI", "LiveKit WebRTC", "Multi-Agent System", "ChromaDB", "SQLite", "Google Gemini API"],
+      "image": "assets/images/multi-agent-automation.jpg",
+      "client": "Personal Project / Open Source",
+      "date": "August 2026",
+      "role": "Lead AI Systems Architect",
+      "demoUrl": "https://github.com/ra901625072-boop/Jarvis-Voice-Assistant",
+      "githubUrl": "https://github.com/ra901625072-boop/Jarvis-Voice-Assistant",
+      "description": "Real-time, voice-first autonomous AI system powered by an orchestration swarm of 14 specialized agents, LiveKit WebRTC audio streaming, and a two-speed learning loop backed by SQLite and ChromaDB vector memory.",
+      "keyFeatures": [
+        "14 specialized domain agents (Supervisor, Coordinator, Planning, Execution, Verification, Recovery, Memory, Browser, Coding, Debugging, Integration, Vision, Interaction, Language)",
+        "Bi-directional WebRTC audio streaming through LiveKit with sub-500ms voice-to-action routing latency",
+        "Two-speed learning loop: Fast loop (instant EMA capability scoring) + Nightly slow loop (ChromaDB memory consolidation & stale rule purging)",
+        "Self-healing recovery agent diagnosing code and system errors with automated rollback",
+        "Model Context Protocol (MCP) tool integration"
+      ],
+      "problemSolved": "Standard conversational LLM assistants suffer from sluggish HTTP audio polling, inability to reliably orchestrate multi-step tool workflows, and loss of behavioral memory across sessions.",
+      "deliverables": [
+        "Multi-agent asynchronous event bus architecture in Python",
+        "Low-latency real-time voice pipeline using LiveKit and Gemini API",
+        "Persistent semantic memory indexing with ChromaDB"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Zoodlego — Arrow Puzzle & Block Blast",
+      "slug": "zoodlego-puzzle-games",
+      "category": "game-mobile",
+      "tags": ["Unity", "C#", "Android", "Directional Pathfinding", "Google AdMob", "Google Play Console"],
+      "image": "assets/images/zoodlego-games.png",
+      "client": "Zoodlego (Wixasis Studio)",
+      "date": "2026 - Present",
+      "role": "Game Developer (Unity / C#)",
+      "demoUrl": "https://ra5951451-commits.github.io/privacy-policy/",
+      "githubUrl": null,
+      "description": "Touch-first Android puzzle games shipped in Unity and C# at Zoodlego (US-registered studio under Wixasis): Arrow Puzzle (Google Play closed testing) and Block Blast grid-clearing puzzle tuned for Google AdMob.",
+      "keyFeatures": [
+        "Arrow Puzzle (com.wisaxis.arrowpuzzle): directional tile pathfinding mechanics, level progression, hint systems, and HMAC-verified local save integrity",
+        "Block Blast / Block Puzzle: 8x8 grid-clearing gameplay, combo scoring, drag-and-drop piece placement, and responsive mobile feedback",
+        "Monetization & Compliance: Google AdMob (banner, app open, rewarded video), Google Play Billing, Google UMP EEA/UK consent, and COPPA/GDPR/Play Data Safety compliance"
+      ],
+      "problemSolved": "Delivers responsive, offline-capable touch-first puzzle gameplay with compliant AdMob monetization and verified Google Play Console readiness.",
+      "deliverables": [
+        "Arrow Puzzle closed testing Android build on Google Play Console",
+        "Block Blast / Block Puzzle Unity C# gameplay and AdMob integration",
+        "Google Play Privacy Policy & Data Safety compliance package"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "JHS GLOBAL (B2B Export & RAG AI Portal)",
+      "slug": "jhs-global",
+      "category": "full-stack",
+      "tags": ["React 18", "Node.js", "Express", "PostgreSQL 16", "Sequelize", "Zod", "RAG AI", "Playwright", "Vitest"],
+      "image": "assets/images/jhs-global.png",
+      "client": "JHS Global (B2B Agro & Specialty Export)",
+      "date": "October 2026",
+      "role": "Full-Stack Systems Architect",
+      "demoUrl": "https://jhs-global.onrender.com",
+      "githubUrl": "https://github.com/ra901625072-boop/JHS-GLOBAL",
+      "description": "1,900+ file React 18, Node.js/Express, and PostgreSQL 16 B2B export monorepo using hybrid 3NF + JSONB schemas, Zod validation, server-side RAG trade assistant, and automated 0–100 lead scoring.",
+      "keyFeatures": [
+        "Hybrid 3NF + JSONB PostgreSQL 16 schema powering 115+ commodities across 3 export divisions with strict RFQ workflows",
+        "Server-side RAG Trade Assistant querying live catalogue specifications plus automated 0–100 lead scoring and quotation draft generation",
+        "Hardened with Vitest integration/client test suites, Playwright E2E visual regression checks, Axe-core WCAG AA audits, and k6 load budgets"
+      ],
+      "problemSolved": "Eliminates manual export RFQ coordination bottlenecks while grounding buyer inquiries in verified product lab specifications without leaking server secrets.",
+      "deliverables": [
+        "Full-stack React 18 + Node.js/Express + PostgreSQL 16 monorepo",
+        "Server-side RAG buyer assistant and staff admin lead triage suite",
+        "Automated Vitest, Playwright E2E, Axe-core, and k6 verification suite"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "FamDoc (Family Keepsake & Document Management Ecosystem)",
+      "slug": "famdoc",
+      "category": "full-stack",
+      "tags": ["Android (Kotlin)", "Jetpack Compose", "FastAPI", "Google Drive API", "PostgreSQL", "Supabase", "Fernet AES"],
+      "image": "assets/images/famdoc.png",
+      "client": "Family & Community Solution",
+      "date": "September 2026",
+      "role": "Full-Stack & Mobile Developer",
+      "demoUrl": "https://famdoc-ten.vercel.app",
+      "githubUrl": "https://github.com/ra901625072-boop/FamDoc",
+      "description": "Enterprise-grade resilient family document platform featuring a native Jetpack Compose Android app, FastAPI backend, multi-account Google Drive storage pooling, and dual-tier failover vault.",
+      "keyFeatures": [
+        "Multi-Account Storage Pooling Engine: Aggregates multiple Google Drive quotas into a single unified virtual vault at zero subscription cost",
+        "Dual-Tier Resilient Storage Pipeline: Direct streaming to cloud with automatic failover to local encrypted disk and background sync queue",
+        "Native Android Application: Built with Kotlin, Jetpack Compose, Material Design 3, Coroutines, and biometric (fingerprint/face) unlock",
+        "Security & Encryption: Fernet AES symmetric encryption for tokens and records, single-session JWT with unique jti claims, role-based access control (Admin/Member)",
+        "Automated release scripts producing signed Android APK/AAB builds"
+      ],
+      "problemSolved": "Families struggle with fragmented cloud subscriptions, privacy risks on unencrypted drives, and lack of multi-account pooling for high-volume record preservation.",
+      "deliverables": [
+        "Native Android APK with biometric protection and offline caching",
+        "FastAPI multi-account Google Drive pooling microservice",
+        "Automated retry synchronization worker for offline uploads"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "WISAXIS AI Resume Maker & ATS Optimizer",
+      "slug": "resume-maker",
+      "category": "full-stack",
+      "tags": ["Python 3.11+", "Flask 3.1", "OpenRouter AI", "LLaMA 3.1", "Claude 3.5", "SQLAlchemy 2.0", "ATS Scorecard"],
+      "image": "assets/images/resume-maker.png",
+      "client": "SaaS Project / Wixasis Internship Initiative",
+      "date": "August 2026",
+      "role": "Full-Stack & AI Engineer",
+      "demoUrl": "https://resume-maker-five-bice.vercel.app",
+      "githubUrl": "https://github.com/ra901625072-boop/Resume-Maker",
+      "description": "Full-stack AI SaaS platform utilizing OpenRouter LLMs (LLaMA 3.1 70B & Claude 3.5 Sonnet), CAR framework bullet generator, interactive career coach chat assistant, and live ATS keyword scoring scorecard.",
+      "keyFeatures": [
+        "CAR Framework Generator: Converts raw job tasks into quantifiable Challenge -> Action -> Result bullets",
+        "Real-Time ATS Scorecard: Evaluates resume content against industry parser algorithms with structured 0–100 scores and keyword gap analysis",
+        "Multi-Turn AI Career Coach Chatbot with sliding context window and per-user token auditing",
+        "Document Parsing: Ingests existing PDF/DOCX resumes and parses them to structured JSON with pdfplumber and python-docx",
+        "Resume Version Snapshot Engine saving up to 20 immutable version diffs with instantaneous rollbacks",
+        "100% Vector-Clean ATS-Compliant PDF export using CSS print media stylesheets (@media print)"
+      ],
+      "problemSolved": "Job seekers frequently fail automated Applicant Tracking System filters due to lack of keyword alignment, vague achievement descriptions, and malformed PDF exports.",
+      "deliverables": [
+        "Full-stack Flask web application deployed on Render and Vercel",
+        "OpenRouter AI multi-model gateway with prompt management",
+        "Vector-clean printable ATS PDF templates"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Pali CBDC Ration & Beneficiary Portal",
+      "slug": "pali-cbdc-portal",
+      "category": "full-stack",
+      "tags": ["Node.js / Express", "FastAPI / Python", "PostgreSQL", "SQLite", "Vercel Serverless", "Audit Logs", "Analytics"],
+      "image": "assets/images/cbdc-pali.png",
+      "client": "Panchayat Office (Pali Village Administration)",
+      "date": "August 2026",
+      "role": "Full-Stack Freelance Developer",
+      "demoUrl": "https://pali-omega.vercel.app",
+      "githubUrl": "https://github.com/ra901625072-boop/pali",
+      "description": "Localized administration portal built for Pali village Panchayat to coordinate and monitor Central Bank Digital Currency (CBDC) beneficiary registrations for 270+ residents with sub-100ms response over rural networks.",
+      "keyFeatures": [
+        "Public Search Portal allowing residents to verify CBDC enrollment status instantly by name or Aadhaar suffix",
+        "Talati Admin Dashboard with role-based authentication and tamper-evident audit logging",
+        "Date-filtered reporting and single-click compliance CSV/Excel spreadsheet generation",
+        "Extreme optimization for rural 3G cellular bandwidth with zero unnecessary third-party runtime assets",
+        "Automated database seeding and schema migrations"
+      ],
+      "problemSolved": "Village administrators (Talatis) struggled to manage CBDC registrations with paper sheets and spreadsheets, causing duplicate entries, data loss, and delays in government reporting.",
+      "deliverables": [
+        "Production portal deployed for 270+ registered rural beneficiaries",
+        "Sub-100ms search lookup speeds on slow networks",
+        "Secure Talati administrative management console"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "e-Grocery Mart (Inventory Ledger & Storefront)",
+      "slug": "glossary-mart",
+      "category": "full-stack",
+      "tags": ["Python", "Flask / FastAPI", "SQLAlchemy", "SQLite", "Chart.js", "Row-Level Locking"],
+      "image": "assets/images/e-grossary.png",
+      "client": "Retail Wholesale Merchant Client",
+      "date": "May 2026",
+      "role": "Full-Stack Freelance Developer",
+      "demoUrl": "https://glossary-mart.onrender.com",
+      "githubUrl": "https://github.com/ra901625072-boop/Glossary-Mart",
+      "description": "Dual-portal inventory management ledger, supplier dashboard, and customer-facing digital storefront with automated low-stock warnings, sales analytics graphs, and concurrency-safe checkouts.",
+      "keyFeatures": [
+        "Dual-Portal Architecture: Customer-facing dynamic catalog/cart and manager-facing inventory ledger",
+        "Database Concurrency Control: Implemented SQLAlchemy SELECT FOR UPDATE row-level locks preventing overselling race conditions in under 5ms",
+        "Real-Time Sales Visualizer: Interactive Chart.js charts breaking down daily/monthly revenue and product margins",
+        "Supplier Directory & Low-Stock Alerts automatically drafting wholesale restock orders",
+        "Reduced inventory leakage by 95% within the first month of deployment"
+      ],
+      "problemSolved": "Wholesale grocery merchant suffered massive inventory shrinkage, inaccurate ledger counts, and checkout stock contention from manual paper tracking.",
+      "deliverables": [
+        "Full-stack dual portal hosted on Render",
+        "95% inventory leakage reduction in 30 days",
+        "Real-time interactive financial reporting graphs"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Personal Developer Portfolio Website",
+      "slug": "developer-portfolio",
+      "category": "frontend",
+      "tags": ["JavaScript (ES6+)", "Vite", "CSS3 Animations", "Glassmorphism", "View Transitions API", "GSAP", "Lenis Scroll"],
+      "image": "public/assets/images/DeadPool-Dark.png",
+      "client": "Personal Portfolio",
+      "date": "2026",
+      "role": "Creator & Frontend Architect",
+      "demoUrl": "https://portfolioakshay.in",
+      "githubUrl": "https://github.com/ra901625072-boop/Portfolio",
+      "description": "High-performance modular portfolio website featuring native browser View Transitions API circular theme toggle, magnetic snapping cursor, dynamic case study modal renderer, timeline scroll tracker, and 60fps canvas space backdrop.",
+      "keyFeatures": [
+        "Circular View Transitions API theme swap with seamless light/dark transition",
+        "Magnetic physics-driven custom cursor snapping to interactive UI elements",
+        "Decoupled dynamic case study modal renderer driven by structured JavaScript data",
+        "Timeline scroll observer illuminating career milestones as they intersect the viewport",
+        "60fps ambient cosmic space starfield canvas animation and Lenis smooth scrolling"
+      ],
+      "problemSolved": "Provides an impactful, modern, accessible, and fast web presence to showcase professional technical achievements to recruiters and clients worldwide.",
+      "deliverables": [
+        "Live production website at portfolioakshay.in",
+        "100% vector-clean printable and embeddable live resume HTML/PDF",
+        "Structured Schema.org Person JSON-LD integration"
+      ]
+    }
+  ],
+  "achievementsAndCertifications": [
+    {
+      "id": 1,
+      "title": "Python Programming Mastery",
+      "issuer": "Independent Software Development",
+      "description": "Demonstrated capacity to structure robust FastAPI & Flask backends, orchestrate 14-agent AI communication swarms, and integrate complex cloud storage APIs.",
+      "category": "Engineering Excellence"
+    },
+    {
+      "id": 2,
+      "title": "Native Android & Jetpack Compose",
+      "issuer": "Mobile Engineering",
+      "description": "Engineered production Android apps using Kotlin, Jetpack Compose, Material Design 3, Coroutine networking, and on-device caching architectures.",
+      "category": "Mobile Development"
+    },
+    {
+      "id": 3,
+      "title": "Web Development Internship Certificate",
+      "issuer": "Wixasis Pvt. Ltd., Mehsana",
+      "date": "29 April 2026",
+      "description": "Earned formal certification following an intensive web engineering internship, delivering functional client-facing web application features and AI integrations.",
+      "category": "Professional Internship"
+    },
+    {
+      "id": 4,
+      "title": "Ethical Hacking & Network Security Certificate",
+      "issuer": "Hemchandracharya North Gujarat University (HNGU)",
+      "description": "Awarded academic certification in security fundamentals, pen-testing techniques, network configuration, and vulnerability analysis.",
+      "category": "Cybersecurity & Academic"
+    },
+    {
+      "id": 5,
+      "title": "Unity Mobile Game Production",
+      "issuer": "Zoodlego (Wixasis Studio)",
+      "description": "Built and shipped touch-first Android puzzle games (Arrow Puzzle in Google Play closed testing & Block Blast) using Unity, C#, directional pathfinding, and Google AdMob.",
+      "category": "Mobile & Game Development"
+    }
+  ],
+  "personalInterests": [
+    "Open Source Software Development",
+    "Unity Mobile Game Development & Puzzle Mechanics",
+    "Modern Native Android & Mobile Architectures",
+    "Agentic AI Swarms & Autonomous Tool Execution",
+    "UI/UX Design, Micro-Interactions & Motion Design",
+    "Distributed Systems, Cloud Storage Pooling & Database Scalability"
+  ],
+  "keyMetrics": {
+    "freelanceProjects": "7+",
+    "projectsBuiltAndDeployed": "7+",
+    "verifiedTechnologies": 24,
+    "dedication": "100%",
+    "bcaCGPA": 7.8,
+    "bcaPercentage": "76%",
+    "bcaScore": "7.8 CGPA (76%)",
+    "ruralBeneficiariesServed": "270+"
+  },
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "generatedAt": "2026-09-30T16:15:00+05:30",
+    "generatedFrom": "Portfolio Website Project Analysis (d:\\portfolio)",
+    "license": "ISC",
+    "author": "Akshaysinh Rajput"
+  }
+}

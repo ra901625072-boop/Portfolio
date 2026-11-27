@@ -2,8 +2,9 @@
 export const PROJECTS_DATA = [
   {
     id: 1,
-    title: "JARVIS 21-Agent Voice Assistant",
+    title: "JARVIS 14-Agent Voice Assistant",
     category: "python-ai",
+    categories: ["python-ai"],
     tags: ["Python", "LiveKit WebRTC", "Multi-Agent System", "ChromaDB", "FastAPI"],
     image: "assets/images/multi-agent-automation.jpg",
     client: "Personal Project / Open Source",
@@ -11,7 +12,7 @@ export const PROJECTS_DATA = [
     role: "Lead AI Systems Architect",
     demoUrl: "https://github.com/ra901625072-boop/Jarvis-Voice-Assistant",
     githubUrl: "https://github.com/ra901625072-boop/Jarvis-Voice-Assistant",
-    description: `A real-time, voice-enabled assistant powered by a 21-agent orchestration swarm, LiveKit WebRTC audio sessions, and a two-speed learning loop backed by SQLite and ChromaDB vector memory.`,
+    description: `A real-time, voice-enabled assistant powered by a 14-agent orchestration swarm, LiveKit WebRTC audio sessions, and a two-speed learning loop backed by SQLite and ChromaDB vector memory.`,
     body: `
       <div class="case-study-section">
         <h4><span class="cs-num">01</span> The Problem</h4>
@@ -20,7 +21,7 @@ export const PROJECTS_DATA = [
 
       <div class="case-study-section">
         <h4><span class="cs-num">02</span> System Architecture & Swarm Design</h4>
-        <p>Engineered a <strong>21-Agent Orchestration Network</strong> where a central <strong>Supervisor Agent</strong> manages real-time session state and delegates work to 20 domain specialists on a high-throughput in-memory event bus (Coordinator, Planning, Execution, Verification, Recovery, Memory, Browser, Coding, Debugging, Integration, Vision, Interaction, and Language).</p>
+        <p>Engineered a <strong>14-Agent Orchestration Network</strong> where a central <strong>Supervisor Agent</strong> manages real-time session state and delegates work to 13 domain specialists on a high-throughput in-memory event bus (Coordinator, Planning, Execution, Verification, Recovery, Memory, Browser, Coding, Debugging, Integration, Vision, Interaction, and Language).</p>
       </div>
 
       <div class="case-study-section">
@@ -40,7 +41,7 @@ export const PROJECTS_DATA = [
       <div class="case-study-section">
         <h4><span class="cs-num">05</span> Key Deliverables & Results</h4>
         <ul>
-          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> 21 coordinated specialist agents operating over non-blocking asynchronous Python message buses.</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> 14 coordinated specialist agents operating over non-blocking asynchronous Python message buses.</li>
           <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Persistent vector memory retrieval via ChromaDB with automated nightly consolidation.</li>
           <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Self-healing recovery agent capable of diagnosing syntax/execution errors and verifying fixes automatically.</li>
         </ul>
@@ -49,8 +50,98 @@ export const PROJECTS_DATA = [
   },
   {
     id: 2,
+    title: "Zoodlego — Arrow Puzzle & Block Blast",
+    category: "game-mobile",
+    categories: ["game-mobile", "frontend"],
+    tags: ["Unity", "C#", "Android", "AdMob"],
+    image: "assets/images/zoodlego-games.png",
+    client: "Zoodlego (Wixasis Studio)",
+    date: "2026 - Present",
+    role: "Game Developer (Unity / C#)",
+    demoUrl: "https://ra5951451-commits.github.io/privacy-policy/",
+    demoLabel: "Play Console Policy",
+    githubUrl: null,
+    description: `Touch-first Android puzzle games shipped in Unity and C# at Zoodlego (US-registered studio under Wixasis): Arrow Puzzle (Google Play closed testing) and Block Blast grid-clearing puzzle tuned for Google AdMob.`,
+    body: `
+      <div class="case-study-section">
+        <h4><span class="cs-num">01</span> Overview & Studio Context</h4>
+        <p>Developed production Android puzzle titles in <strong>Unity and C#</strong> at <strong>Zoodlego</strong>, a US-registered mobile game studio operating under Wixasis (Mehsana office), focusing on tactile mobile feel, crisp 60fps performance, and Google Play policy readiness.</p>
+      </div>
+
+      <div class="case-study-section">
+        <h4><span class="cs-num">02</span> Arrow Puzzle (Directional Pathfinding)</h4>
+        <p>Built <strong>Arrow Puzzle</strong> (<code>com.wisaxis.arrowpuzzle</code>, currently in Google Play closed testing) featuring directional tile pathfinding, chapter progression, hint mechanics, and HMAC-verified local device save integrity with zero cloud-account friction.</p>
+      </div>
+
+      <div class="case-study-section">
+        <h4><span class="cs-num">03</span> Block Blast / Block Puzzle</h4>
+        <p>Engineered <strong>Block Blast</strong> grid-clearing puzzle gameplay in C# with drag-and-drop piece placement, line/column combo detection, procedural piece spawning, and responsive feedback tuned for sustained mobile play sessions.</p>
+      </div>
+
+      <div class="case-study-section">
+        <h4><span class="cs-num">04</span> Monetization & Google Play Compliance</h4>
+        <p>Integrated <strong>Google AdMob</strong> (banner, app-open, and rewarded hint video ads) alongside <strong>Google Play Billing</strong> and Google UMP EEA/UK consent dialogs, meeting strict COPPA, GDPR, CCPA, and Google Play Data Safety disclosures.</p>
+      </div>
+
+      <div class="case-study-section">
+        <h4><span class="cs-num">05</span> Key Deliverables & Results</h4>
+        <ul>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Arrow Puzzle Android release advancing through Google Play Console closed testing.</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Smooth Unity/C# puzzle state architecture with HMAC-protected local save persistence.</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Full AdMob &amp; UMP monetization pipeline with verified Play Store privacy compliance.</li>
+        </ul>
+      </div>
+    `
+  },
+  {
+    id: 3,
+    title: "JHS GLOBAL (B2B Export Portal)",
+    category: "full-stack",
+    categories: ["full-stack", "frontend"],
+    tags: ["React 18", "Node.js", "PostgreSQL 16", "RAG AI"],
+    image: "assets/images/jhs-global.png",
+    client: "JHS Global (B2B Agro & Specialty Export)",
+    date: "October 2026",
+    role: "Full-Stack Systems Architect",
+    demoUrl: "https://jhs-global.onrender.com",
+    githubUrl: "https://github.com/ra901625072-boop/JHS-GLOBAL",
+    description: `1,900+ file B2B export monorepo built with React 18, Node.js/Express, and PostgreSQL 16 (3NF + JSONB), featuring a server-side RAG trade assistant, automated 0–100 lead scoring, and Playwright/Vitest quality gates.`,
+    body: `
+      <div class="case-study-section">
+        <h4><span class="cs-num">01</span> The Problem</h4>
+        <p>International agro, nutraceutical, and specialty chemical exporters need a high-trust digital portal handling complex technical specifications, strict RFQ workflows without public retail pricing, and rapid buyer triage across time zones.</p>
+      </div>
+
+      <div class="case-study-section">
+        <h4><span class="cs-num">02</span> Monorepo & Hybrid PostgreSQL Architecture</h4>
+        <p>Architected a <strong>React 18 + Node.js/Express + PostgreSQL 16</strong> workspace monorepo powered by Sequelize ORM with hybrid <strong>3NF relational normalization + JSONB</strong> dynamic commodity specifications across 115+ export products, Zod validation, Pino logging, and JWT httpOnly cookie rotation.</p>
+      </div>
+
+      <div class="case-study-section">
+        <h4><span class="cs-num">03</span> Server-Side RAG Assistant & Lead Scoring</h4>
+        <p>Implemented a grounded <strong>Retrieval-Augmented Generation (RAG)</strong> buyer assistant querying live PostgreSQL catalogue specs, paired with non-blocking <strong>0–100 inquiry lead scoring</strong>, executive summaries, and commercial quotation draft generation (supporting OpenAI, Gemini, and Claude).</p>
+      </div>
+
+      <div class="case-study-section">
+        <h4><span class="cs-num">04</span> Quality, Accessibility & Load Verification</h4>
+        <p>Hardened the platform with automated <strong>Vitest</strong> backend &amp; frontend test suites (57 server tests across 10 suites, 40 AI evaluation benchmarks, and 69 client tests), <strong>Playwright</strong> E2E visual regression checks, <strong>Axe-core</strong> WCAG AA audits, and <strong>k6</strong> load budgets.</p>
+      </div>
+
+      <div class="case-study-section">
+        <h4><span class="cs-num">05</span> Key Deliverables & Results</h4>
+        <ul>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Full-stack B2B buyer catalogue, multi-product RFQ workflow, and staff admin lead suite.</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Grounded RAG AI trade assistant with automated 0–100 lead triage and zero client secrets.</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> 100% passing Vitest, Playwright E2E, Axe-core accessibility, and k6 performance checks.</li>
+        </ul>
+      </div>
+    `
+  },
+  {
+    id: 4,
     title: "FamDoc (Family Keepsake & Document Ecosystem)",
     category: "full-stack",
+    categories: ["full-stack", "game-mobile"],
     tags: ["Android (Kotlin)", "Jetpack Compose", "FastAPI", "Google Drive API", "PostgreSQL"],
     image: "assets/images/famdoc.png",
     client: "Family & Personal Project",
@@ -91,9 +182,10 @@ export const PROJECTS_DATA = [
     `
   },
   {
-    id: 3,
+    id: 5,
     title: "WISAXIS AI Resume Maker & ATS Optimizer",
     category: "full-stack",
+    categories: ["full-stack", "python-ai", "frontend"],
     tags: ["Python", "Flask", "OpenRouter AI", "ATS Scorecard", "SQLAlchemy"],
     image: "assets/images/resume-maker.png",
     client: "SaaS Project / Internship Initiative",
@@ -135,9 +227,10 @@ export const PROJECTS_DATA = [
     `
   },
   {
-    id: 4,
+    id: 6,
     title: "Pali CBDC Portal",
     category: "full-stack",
+    categories: ["full-stack"],
     tags: ["Node.js", "Express", "Vercel Serverless", "Audit Logs", "Analytics"],
     image: "assets/images/cbdc-pali.png",
     client: "Panchayat Office (Pali)",
@@ -179,9 +272,10 @@ export const PROJECTS_DATA = [
     `
   },
   {
-    id: 5,
-    title: "e-Grossary Mart (Inventory & Storefront)",
+    id: 7,
+    title: "e-Grocery Mart (Inventory & Storefront)",
     category: "full-stack",
+    categories: ["full-stack", "frontend"],
     tags: ["Python", "Flask", "SQLAlchemy", "E-commerce", "Chart.js"],
     image: "assets/images/e-grossary.png",
     client: "Retail Wholesale Client",
@@ -253,5 +347,12 @@ export const ACHIEVEMENTS_DATA = [
     issuer: "HNGU University",
     desc: "Awarded academic certification in security fundamentals, pen-testing techniques, network configuration, and vulnerability analysis.",
     icon: `<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path><path d="M4 22h16"></path><path d="M10 14.66V17c0 .55-.45 1-1 1H4v2h16v-2h-5c-.55 0-1-.45-1-1v-2.34"></path><path d="M12 2a4 4 0 0 1 4 4v7a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"></path></svg>`
+  },
+  {
+    id: 5,
+    title: "Unity Mobile Game Production",
+    issuer: "Zoodlego (Wixasis Studio)",
+    desc: "Shipped touch-first Android puzzle games (Arrow Puzzle in Play Store closed testing & Block Blast) built with Unity, C#, and Google AdMob.",
+    icon: `<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="4"></rect><path d="M6 12h4"></path><path d="M8 10v4"></path><circle cx="15" cy="11" r="1"></circle><circle cx="17" cy="13" r="1"></circle></svg>`
   }
 ];

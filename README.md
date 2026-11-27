@@ -99,5 +99,5 @@ Generates optimized static HTML, CSS, and JS bundles inside the `dist/` director
 
 **Akshaysinh Rajput**
 - 🌐 Portfolio: [portfolioakshay.in](https://portfolioakshay.in)
-- 💼 LinkedIn: [Akshaysinh Rajput](https://www.linkedin.com/in/akshaysinh-rajput-8a575532b/)
+- 💼 LinkedIn: [Akshaysinh Rajput](https://www.linkedin.com/in/akshaysinh-rajput-170857451/)
 - 🐙 GitHub: [@ra901625072-boop](https://github.com/ra901625072-boop)

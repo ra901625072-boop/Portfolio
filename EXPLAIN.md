@@ -120,7 +120,7 @@ portfolio/
 ├── github-readmes/                       # Portfolio project README documentation
 │   ├── CBDC-README.md                    # Pali CBDC Portal documentation
 │   ├── FamDoc-README.md                  # Family Document Manager documentation
-│   ├── Glossary-Mart-README.md           # e-Grossary Mart documentation
+│   ├── Glossary-Mart-README.md           # e-Grocery Mart documentation
 │   ├── Jarvis-README.md                  # Multi-Agent Automation documentation
 │   ├── Resume-Maker-README.md            # Resume Maker documentation
 │   └── ra901625072-boop-README.md        # GitHub profile README
@@ -132,7 +132,7 @@ portfolio/
 │       └── images/
 │           ├── avatar.png                # Developer avatar photograph (168 KB)
 │           ├── cbdc-pali.png             # CBDC Portal project screenshot (322 KB)
-│           ├── e-grossary.png            # e-Grossary Mart screenshot (804 KB)
+│           ├── e-grossary.png            # e-Grocery Mart screenshot (804 KB)
 │           ├── famdoc.png                # FamDoc project screenshot (128 KB)
 │           ├── favicon.svg               # SVG favicon with gradient "A" letter
 │           ├── multi-agent-automation.jpg # Jarvis project screenshot (682 KB)
@@ -389,7 +389,7 @@ flowchart TD
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | Multi-Agent Automation Agent | python-ai | Personal / Open Source | N/A (local) |
 | 2 | Pali CBDC Portal | full-stack | Panchayat Office (Pali) | [pali-omega.vercel.app](https://pali-omega.vercel.app) |
-| 3 | e-Grossary Mart | full-stack | Retail Grocery Client | [glossary-mart.onrender.com](https://glossary-mart.onrender.com) |
+| 3 | e-Grocery Mart | full-stack | Retail Grocery Client | [glossary-mart.onrender.com](https://glossary-mart.onrender.com) |
 | 4 | FamDoc (Family Document Manager) | full-stack | Personal Project | [famdoc-ten.vercel.app](https://famdoc-ten.vercel.app) |
 | 5 | Resume Maker | frontend | Student Project | [resume-maker-five-bice.vercel.app](https://resume-maker-five-bice.vercel.app) |
 
@@ -603,7 +603,7 @@ Page loads → initVisitorCounter()
 | Platform | URL | Context |
 | :--- | :--- | :--- |
 | GitHub | `https://github.com/ra901625072-boop` | Profile, project repositories |
-| LinkedIn | `https://www.linkedin.com/in/akshaysinh-rajput-8a575532b/` | Professional profile |
+| LinkedIn | `https://www.linkedin.com/in/akshaysinh-rajput-170857451/` | Professional profile |
 | Instagram | `https://www.instagram.com/akshaysinh_rajput_01/` | Personal social |
 | WhatsApp | `https://wa.me/919313840278` | Direct messaging |
 

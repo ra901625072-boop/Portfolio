@@ -5,7 +5,7 @@
   --font-mono: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace;
 
   /* Fluid Modular Typographic Hierarchy Tokens */
-  --font-size-display: clamp(2.75rem, 5.5vw + 0.5rem, 4.5rem);
+  --font-size-display: clamp(2.35rem, 3.8vw, 3.4rem);
   --font-size-h1: clamp(2rem, 3.5vw + 0.5rem, 3.125rem);
   --font-size-h2: clamp(1.4rem, 2vw + 0.25rem, 1.875rem);
   --font-size-h3: clamp(1.15rem, 1.4vw + 0.2rem, 1.375rem);
@@ -61,10 +61,10 @@
   --space-star-glow: rgba(255, 255, 255, 0.85);
   --space-rim-glow: rgba(255, 255, 255, 0.08);
 
-  /* Gradients */
-  --grad-primary: linear-gradient(135deg, #e5383b 0%, #b91c1c 100%);
+  /* Gradients (oklch for richer interpolation, srgb fallback) */
+  --grad-primary: linear-gradient(135deg in oklch, #e5383b 0%, #b91c1c 100%);
   --grad-surface: linear-gradient(145deg, rgba(255, 255, 255, 0.04) 0%, rgba(255, 255, 255, 0.01) 100%);
-  --grad-accent: linear-gradient(135deg, var(--text-primary) 0%, var(--text-secondary) 100%);
+  --grad-accent: linear-gradient(135deg in oklch, var(--text-primary) 0%, var(--text-secondary) 100%);
   --grad-glow: radial-gradient(circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(229, 56, 59, 0.12) 0%, rgba(255, 255, 255, 0.01) 40%, transparent 70%);
 
   /* Border and Radius System */
@@ -147,9 +147,9 @@ body.light-mode {
   --space-star-glow: rgba(27, 67, 50, 0.22);
   --space-rim-glow: rgba(45, 106, 79, 0.06);
 
-  --grad-primary: linear-gradient(135deg, #2d6a4f 0%, #1b4332 100%);
+  --grad-primary: linear-gradient(135deg in oklch, #2d6a4f 0%, #1b4332 100%);
   --grad-surface: linear-gradient(145deg, rgba(45, 106, 79, 0.04) 0%, rgba(216, 243, 220, 0.02) 100%);
-  --grad-accent: linear-gradient(135deg, var(--text-primary) 0%, var(--text-secondary) 100%);
+  --grad-accent: linear-gradient(135deg in oklch, var(--text-primary) 0%, var(--text-secondary) 100%);
   --border-light: rgba(45, 106, 79, 0.12);
   --border-subtle: rgba(45, 106, 79, 0.06);
   --border-hover: rgba(45, 106, 79, 0.4);
@@ -327,7 +327,7 @@ a {
 /* Initial hidden state is applied via gsap.set() in animations.js */
 /* These rules are retained only as a no-JS fallback */
 .reveal {
-  will-change: transform, opacity;
+  /* will-change applied dynamically via JS only during active transitions */
 }
 
 
@@ -356,7 +356,8 @@ a {
   position: relative;
   overflow: hidden;
   content-visibility: auto;
-  contain-intrinsic-size: auto 500px;
+  contain-intrinsic-block-size: auto 40rem;
+  container-type: inline-size;
 }
 
 .section-header {
@@ -405,7 +406,7 @@ a {
 }
 
 .section-title {
-  font-size: var(--font-size-h1);
+  font-size: var(--font-size-h2);
   font-weight: 800;
   background: var(--grad-primary);
   -webkit-background-clip: text;
@@ -442,13 +443,13 @@ a {
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border-radius: var(--radius-md);
+  corner-shape: squircle;
   padding: 2.5rem;
   border: 1px solid var(--border-light);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), var(--shadow-sm);
+  box-shadow: var(--shadow-xs);
   overflow: hidden;
   transition: var(--trans-normal), border-color var(--trans-fast), box-shadow var(--trans-fast);
   transform-style: preserve-3d;
-  will-change: transform;
 }
 
 .glass-card::before {
@@ -469,7 +470,7 @@ a {
 @media (hover: hover) {
   .glass-card:hover {
     border-color: var(--border-hover);
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16), 0 20px 45px -12px var(--color-primary-glow);
+    box-shadow: var(--shadow-sm), 0 0 0 1px var(--border-hover);
   }
 
   .glass-card:hover::before {
@@ -755,7 +756,6 @@ body.light-mode .space-nebula-backdrop::after {
   filter: blur(95px);
   transform: translateZ(0);
   opacity: 0.7;
-  will-change: transform, opacity;
   pointer-events: none;
 }
 
@@ -765,28 +765,15 @@ body.light-mode .space-nebula-backdrop::after {
   top: -10%;
   left: -10%;
   background: radial-gradient(circle, var(--space-nebula-1) 0%, transparent 70%);
-  transform: translateY(calc(var(--space-scroll-offset, 0px) * -0.5)) translateZ(0);
-  animation: drift-nebula-1 28s ease-in-out infinite alternate;
+  transform: translateZ(0);
 }
 
 .space-nebula-cloud.nebula-2 {
-  width: clamp(400px, 50vw, 850px);
-  height: clamp(400px, 50vw, 850px);
-  bottom: 10%;
-  right: -15%;
-  background: radial-gradient(circle, var(--space-nebula-2) 0%, transparent 70%);
-  transform: translateY(calc(var(--space-scroll-offset, 0px) * -0.9)) translateZ(0);
-  animation: drift-nebula-2 34s ease-in-out infinite alternate;
+  display: none;
 }
 
 .space-nebula-cloud.nebula-3 {
-  width: clamp(300px, 40vw, 600px);
-  height: clamp(300px, 40vw, 600px);
-  top: 45%;
-  left: 20%;
-  background: radial-gradient(circle, var(--space-nebula-3) 0%, transparent 70%);
-  transform: translateY(calc(var(--space-scroll-offset, 0px) * -0.7)) translateZ(0);
-  animation: drift-nebula-3 24s ease-in-out infinite alternate;
+  display: none;
 }
 
 .space-stardust-haze {
@@ -830,7 +817,7 @@ body.light-mode .space-stardust-haze {
   -webkit-mask-image: radial-gradient(circle 350px at var(--global-mouse-x, 50%) var(--global-mouse-y, 50%), black 20%, rgba(0, 0, 0, 0.2) 60%, transparent 100%);
   pointer-events: none;
   z-index: 0;
-  transition: opacity 0.4s ease;
+  transition: opacity 0.4s var(--ease-out-expo);
 }
 
 .bg-glow-orb {
@@ -842,7 +829,7 @@ body.light-mode .space-stardust-haze {
   filter: blur(50px);
   transform: translateZ(0);
   pointer-events: none;
-  animation: float-glow 22s ease-in-out infinite alternate;
+  animation: float-glow 22s var(--ease-in-out-smooth) infinite alternate;
 }
 
 @keyframes float-glow {
@@ -1224,19 +1211,11 @@ header,
               box-shadow 0.45s var(--ease-out-expo);
 }
 
-/* GPU composite hints for fluid 60fps card & button interactions */
+/* GPU composite hints — applied selectively to avoid GPU memory bloat */
 .btn,
 .btn-secondary,
-.glass-card,
-.project-card,
-.spotlight-card,
-.tab-btn,
-.filter-btn,
 .social-circle,
-.contact-detail-card,
-.scroll-top-btn,
-.hero-avatar-card {
-  will-change: transform;
+.scroll-top-btn {
   backface-visibility: hidden;
   -webkit-backface-visibility: hidden;
 }
@@ -1279,15 +1258,68 @@ header,
 }
 
 /* --- ACCESSIBILITY: REDUCED MOTION --- */
+/* Per-animation reduced-motion alternatives (avoids blanket disable which can be more jarring) */
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-delay: -1ms !important;
-    animation-duration: 1ms !important;
-    animation-iteration-count: 1 !important;
-    background-attachment: scroll !important;
+  html {
     scroll-behavior: auto !important;
-    transition-duration: 0s !important;
-    transition-delay: 0s !important;
+  }
+
+  /* Disable ambient decorative animations */
+  .space-nebula-cloud,
+  .bg-glow-orb,
+  .hero-floating-badge.badge-float-1,
+  .hero-floating-badge.badge-float-2,
+  .hero-floating-badge.badge-float-3 {
+    animation: none !important;
+  }
+
+  /* Instant state for reveals */
+  .reveal,
+  .reveal-stagger > * {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  /* Reduce scroll indicator to static */
+  .scroll-indicator::after {
+    animation: none !important;
+  }
+
+  /* Keep theme transitions but make them instant */
+  .preloader {
+    display: none !important;
+  }
+
+  /* Typing cursor reduced */
+  .typing-cursor {
+    animation: none !important;
+    opacity: 1 !important;
+  }
+
+  /* Shimmer loading disabled */
+  .shimmer-wrapper::after {
+    animation: none !important;
+  }
+
+  /* Radar ping on hero badge */
+  .hero-badge .live-status-dot::after,
+  .hero-badge span::after {
+    animation: none !important;
+  }
+
+  /* Section subtitle shimmer */
+  .section-subtitle::after {
+    animation: none !important;
+  }
+
+  /* Space canvas hidden */
+  .space-backdrop-canvas {
+    opacity: 0.3 !important;
+  }
+
+  /* Infinity canvas hidden */
+  .hero-infinity-canvas {
+    display: none !important;
   }
 }
 
@@ -1298,6 +1330,60 @@ header,
 
 
 
+/* --- CSS SCROLL-DRIVEN ANIMATION (Progressive Enhancement) --- */
+/* Native CSS reveals for browsers supporting animation-timeline: view() */
+/* Falls back gracefully to GSAP for older browsers */
+@supports (animation-timeline: view()) {
+  .section-header .section-subtitle,
+  .section-header .section-title,
+  .section-header .section-desc {
+    animation: css-reveal-up 0.6s var(--ease-out-expo) both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 35%;
+  }
 
+  @keyframes css-reveal-up {
+    from {
+      opacity: 0;
+      transform: translateY(1.5rem);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+/* --- CONTAINER QUERY RESPONSIVE COMPONENTS --- */
+/* Service cards adapt within their container, not just viewport */
+@container (max-width: 380px) {
+  .service-card {
+    padding: 1.5rem;
+  }
+
+  .service-icon {
+    width: 44px;
+    height: 44px;
+    margin-bottom: 1rem;
+  }
+
+  .service-features li {
+    font-size: var(--font-size-small);
+  }
+}
+
+/* Skill cards compact within narrow containers */
+@container (max-width: 500px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+  }
+}
+
+@container (max-width: 340px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
 
 

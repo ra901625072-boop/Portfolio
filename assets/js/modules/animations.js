@@ -318,14 +318,23 @@ function initScrollReveals() {
       once: true,
       onEnter: () => {
         const isMobile = window.innerWidth <= 768;
+        // Cap total stagger sequence to ≤200ms (Motion Design §7: Anti-Slop)
+        const maxStaggerTime = 0.2; // 200ms total
+        const perItemStagger = Math.min(
+          isMobile ? DURATION.stagger * 0.5 : DURATION.stagger,
+          maxStaggerTime / Math.max(children.length - 1, 1)
+        );
         gsap.to(children, {
           opacity: 1,
           y: 0,
           scale: 1,
           duration: DURATION.reveal,
           ease: EASE.back,
-          stagger: isMobile ? DURATION.stagger * 0.5 : DURATION.stagger,
-          clearProps: "transform,opacity",
+          stagger: perItemStagger,
+          clearProps: "transform,opacity,will-change",
+          onStart: () => {
+            children.forEach(c => c.style.willChange = 'transform, opacity');
+          },
         });
       }
     });
@@ -367,6 +376,9 @@ export function animateSkillsBars() {
   const cards = activePane.querySelectorAll(".skill-card");
   if (cards.length === 0) return;
 
+  // Cap stagger to 200ms total (Motion Design §7)
+  const perItemStagger = Math.min(0.06, 0.2 / Math.max(cards.length - 1, 1));
+
   gsap.fromTo(cards, 
     { opacity: 0, y: 16, scale: 0.96 },
     {
@@ -374,7 +386,7 @@ export function animateSkillsBars() {
       y: 0,
       scale: 1,
       duration: DURATION.reveal,
-      stagger: 0.06,
+      stagger: perItemStagger,
       ease: EASE.expo,
       clearProps: "transform"
     }
@@ -436,14 +448,16 @@ class TextTyper {
       this.txt = fullWord.substring(0, this.txt.length + 1);
     }
 
-    this.element.innerHTML = `${this.txt}<span class="typing-cursor">|</span>`;
+    // Use non-breaking space when empty to preserve font ascent/descent metrics
+    // This completely eliminates Chromium's background-clip: text empty-box glitch (red line)
+    this.element.textContent = this.txt || '\u00A0';
 
     let typeSpeed = 100;
     if (this.isDeleting) {
-      typeSpeed = 50; // faster deleting
+      typeSpeed = 45; // smooth, crisp deleting
     } else {
-      // Simulate real human typing rhythm
-      typeSpeed = 80 + Math.random() * 80;
+      // Natural human typing rhythm
+      typeSpeed = 75 + Math.random() * 65;
     }
 
     if (!this.isDeleting && this.txt === fullWord) {
@@ -452,7 +466,7 @@ class TextTyper {
     } else if (this.isDeleting && this.txt === '') {
       this.isDeleting = false;
       this.wordIndex++;
-      typeSpeed = 400;
+      typeSpeed = 350;
     }
 
     setTimeout(() => this.type(), typeSpeed);
@@ -1079,8 +1093,10 @@ function initHeroEntrance() {
           // Start the infinite float animations after entrance completes
           const badge1 = document.querySelector(".badge-1");
           const badge2 = document.querySelector(".badge-2");
+          const badge3 = document.querySelector(".badge-3");
           if (badge1) badge1.classList.add("badge-float-1");
           if (badge2) badge2.classList.add("badge-float-2");
+          if (badge3) badge3.classList.add("badge-float-3");
         }
       },
       0.45
@@ -1122,12 +1138,6 @@ export function initAnimations() {
   initTimelineScrollHighlight();
   initNavIndicator();
 
-  // Initialize infinity canvas after preloader completes and site entrance begins
-  if (document.body.classList.contains("site-loaded")) {
-    initInfinityAnimation();
-  } else {
-    document.addEventListener("site-loaded", () => {
-      initInfinityAnimation();
-    }, { once: true });
-  }
+  // Infinity canvas removed — consolidated to single starfield canvas
+  // to reduce GPU composite layers (Motion Design §5: Performance)
 }

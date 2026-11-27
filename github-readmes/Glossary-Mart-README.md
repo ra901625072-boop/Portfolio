@@ -1,4 +1,4 @@
-# e-Grossary Mart 🛒📦
+# e-Grocery Mart 🛒📦
 
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.95%2B-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
 [![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?logo=sqlite&logoColor=white)](https://sqlite.org)
