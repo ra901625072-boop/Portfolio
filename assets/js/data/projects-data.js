@@ -1,6 +1,51 @@
 // --- PROJECT & CASES DATA ---
 export const PROJECTS_DATA = [
   {
+    id: 8,
+    title: "Any Code — Local-First AI Coding IDE",
+    category: "python-ai",
+    categories: ["python-ai", "full-stack", "frontend"],
+    tags: ["TypeScript", "Electron", "React", "Monaco", "SQLite", "MCP"],
+    image: "assets/images/any-code.png",
+    client: "Open Source (MIT License)",
+    date: "December 2026",
+    role: "Creator & Systems Engineer",
+    demoUrl: "https://github.com/ra901625072-boop/Any-Code",
+    demoLabel: "GitHub Repository",
+    githubUrl: "https://github.com/ra901625072-boop/Any-Code",
+    description: `Open-source desktop AI coding IDE and agent uniting 18+ local and cloud model presets across 3 protocol adapters, a 9-preset MCP Hub, and Git-ref undo checkpoints with zero telemetry.`,
+    body: `
+      <div class="case-study-section">
+        <h4><span class="cs-num">01</span> The Problem</h4>
+        <p>Developers using AI coding tools often get locked into a single cloud provider, lose privacy over local source trees, or risk destructive shell edits with weak rollback controls. Any Code brings local and cloud models into one sandboxed desktop IDE.</p>
+      </div>
+
+      <div class="case-study-section">
+        <h4><span class="cs-num">02</span> Isolated 4-Layer Architecture</h4>
+        <p>Structured as a pnpm TypeScript monorepo (99.6% TypeScript, 67 commits to v1.0.0) where <code>@anycode/agent-core</code> has zero Electron, React, or DOM imports and accesses files, shell, Git, and the OS keychain strictly through audited port interfaces.</p>
+      </div>
+
+      <div class="case-study-section">
+        <h4><span class="cs-num">03</span> Multi-Provider Routing &amp; MCP Hub</h4>
+        <p>Unified <strong>18+ model presets</strong> (Ollama, LM Studio, vLLM, OpenAI, Anthropic, Gemini, OpenRouter, Groq, DeepSeek, and more) across <strong>3 protocol adapters</strong> (<code>openai-compatible</code>, <code>anthropic</code>, <code>google</code>) with multi-key rotation and automatic failover. Includes a 1-click <strong>MCP Hub</strong> (9 presets + custom stdio/HTTP/SSE + OS keychain secrets) and open standards support (<code>AGENTS.md</code>, <code>SKILL.md</code>, <code>hooks.json</code>).</p>
+      </div>
+
+      <div class="case-study-section">
+        <h4><span class="cs-num">04</span> Security &amp; Recovery</h4>
+        <p>Hardened Electron shell (<code>contextIsolation: true</code>, <code>nodeIntegration: false</code>, <code>sandbox: true</code>, strict CSP, electronFuses), <strong>12-rule command blocklist</strong>, <strong>700+ fuzz-tested path-guard cases</strong>, 4 permission modes (Plan, Ask, Auto-edit, Full-auto), WAL-mode SQLite storage, and hidden Git-ref undo checkpoints.</p>
+      </div>
+
+      <div class="case-study-section">
+        <h4><span class="cs-num">05</span> Key Deliverables &amp; Results</h4>
+        <ul>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Dual Conversation &harr; IDE mode with Monaco Editor, diff review, xterm.js terminal, and loopback-only Live Preview.</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> 9 built-in tools, 9 MCP presets, and 18+ local/cloud model presets with zero telemetry.</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> MIT-licensed v1.0.0 release built across 67 commits with Windows, macOS, and Linux packaging scripts.</li>
+        </ul>
+      </div>
+    `
+  },
+  {
     id: 1,
     title: "JARVIS 14-Agent Voice Assistant",
     category: "python-ai",
@@ -12,11 +57,11 @@ export const PROJECTS_DATA = [
     role: "Lead AI Systems Architect",
     demoUrl: "https://github.com/ra901625072-boop/Jarvis-Voice-Assistant",
     githubUrl: "https://github.com/ra901625072-boop/Jarvis-Voice-Assistant",
-    description: `A real-time, voice-enabled assistant powered by a 14-agent orchestration swarm, LiveKit WebRTC audio sessions, and a two-speed learning loop backed by SQLite and ChromaDB vector memory.`,
+    description: `A real-time, voice-first AI assistant coordinating 14 specialized agents over LiveKit WebRTC audio sessions with a two-speed learning loop backed by SQLite and ChromaDB vector memory.`,
     body: `
       <div class="case-study-section">
         <h4><span class="cs-num">01</span> The Problem</h4>
-        <p>Standard LLM assistants struggle with continuous hands-free voice interactions, multi-step system workflows, and persistent memory across execution sessions. The challenge was building an autonomous, self-healing system capable of routing commands across specialized domain agents with sub-500ms voice latency.</p>
+        <p>Standard LLM assistants struggle with continuous hands-free voice interactions, multi-step system workflows, and persistent memory across execution sessions. The goal was building an assistant capable of routing commands across specialized domain agents over WebRTC audio with MCP tool support.</p>
       </div>
 
       <div class="case-study-section">
@@ -50,45 +95,45 @@ export const PROJECTS_DATA = [
   },
   {
     id: 2,
-    title: "Zoodlego — Arrow Puzzle & Block Blast",
+    title: "Zoodlego — Tap Arrows & Blast Shapes",
     category: "game-mobile",
     categories: ["game-mobile", "frontend"],
-    tags: ["Unity", "C#", "Android", "AdMob"],
+    tags: ["Unity", "C#", "Android", "AdMob", "Google UMP"],
     image: "assets/images/zoodlego-games.png",
-    client: "Zoodlego (Wixasis Studio)",
-    date: "2026 - Present",
-    role: "Game Developer (Unity / C#)",
-    demoUrl: "https://ra5951451-commits.github.io/privacy-policy/",
-    demoLabel: "Play Console Policy",
+    client: "Zoodlego (Co-Founded Studio)",
+    date: "Nov 2026 - Present",
+    role: "Co-Founder & Unity Game Developer",
+    demoUrl: "https://www.zoodlego.com/",
+    demoLabel: "Visit Zoodlego",
     githubUrl: null,
-    description: `Touch-first Android puzzle games shipped in Unity and C# at Zoodlego (US-registered studio under Wixasis): Arrow Puzzle (Google Play closed testing) and Block Blast grid-clearing puzzle tuned for Google AdMob.`,
+    description: `Touch-first Android puzzle games built in Unity and C# at Zoodlego (founded Nov 2026, Wyoming, USA): Zoodlego: Tap Arrows (Google Play closed test track) and Blast Shapes: ZoodleGo across a 5-game studio pipeline.`,
     body: `
       <div class="case-study-section">
-        <h4><span class="cs-num">01</span> Overview & Studio Context</h4>
-        <p>Developed production Android puzzle titles in <strong>Unity and C#</strong> at <strong>Zoodlego</strong>, a US-registered mobile game studio operating under Wixasis (Mehsana office), focusing on tactile mobile feel, crisp 60fps performance, and Google Play policy readiness.</p>
+        <h4><span class="cs-num">01</span> Overview &amp; Studio Context</h4>
+        <p>Co-founded <strong>Zoodlego</strong> (founded November 4, 2026; Wyoming, USA), an Android-first independent mobile game studio with a 4-person team and a 5-title pipeline spanning puzzle, 3D arcade, and atmospheric platformer genres.</p>
       </div>
 
       <div class="case-study-section">
-        <h4><span class="cs-num">02</span> Arrow Puzzle (Directional Pathfinding)</h4>
-        <p>Built <strong>Arrow Puzzle</strong> (<code>com.wisaxis.arrowpuzzle</code>, currently in Google Play closed testing) featuring directional tile pathfinding, chapter progression, hint mechanics, and HMAC-verified local device save integrity with zero cloud-account friction.</p>
+        <h4><span class="cs-num">02</span> Zoodlego: Tap Arrows (Directional Puzzle)</h4>
+        <p>Built core puzzle logic and UI for <strong>Zoodlego: Tap Arrows</strong> (<code>com.wisaxis.arrowpuzzle</code>, in Google Play Closed Test Track) featuring interlocking directional arrow pathfinding, handcrafted logic stages, local device save integrity checks, and In-App Review support.</p>
       </div>
 
       <div class="case-study-section">
-        <h4><span class="cs-num">03</span> Block Blast / Block Puzzle</h4>
-        <p>Engineered <strong>Block Blast</strong> grid-clearing puzzle gameplay in C# with drag-and-drop piece placement, line/column combo detection, procedural piece spawning, and responsive feedback tuned for sustained mobile play sessions.</p>
+        <h4><span class="cs-num">03</span> Blast Shapes: ZoodleGo (Grid Block Puzzle)</h4>
+        <p>Engineered <strong>Blast Shapes: ZoodleGo</strong> (<code>com.zoodlego.blockblast</code>, Coming Soon to Google Play) in Unity and C# with grid-clearing combo mechanics, unlockable skins, daily streaks, and local gameplay persistence using Unity PlayerPrefs.</p>
       </div>
 
       <div class="case-study-section">
-        <h4><span class="cs-num">04</span> Monetization & Google Play Compliance</h4>
-        <p>Integrated <strong>Google AdMob</strong> (banner, app-open, and rewarded hint video ads) alongside <strong>Google Play Billing</strong> and Google UMP EEA/UK consent dialogs, meeting strict COPPA, GDPR, CCPA, and Google Play Data Safety disclosures.</p>
+        <h4><span class="cs-num">04</span> Monetization &amp; Google Play Compliance</h4>
+        <p>Integrated <strong>Google AdMob</strong> (banner, native, app-open, rewarded, and rewarded interstitial formats) alongside <strong>Google UMP</strong> consent flows across both builds to meet GDPR, CCPA, COPPA, and Google Play Data Safety requirements.</p>
       </div>
 
       <div class="case-study-section">
-        <h4><span class="cs-num">05</span> Key Deliverables & Results</h4>
+        <h4><span class="cs-num">05</span> Key Deliverables &amp; Results</h4>
         <ul>
-          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Arrow Puzzle Android release advancing through Google Play Console closed testing.</li>
-          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Smooth Unity/C# puzzle state architecture with HMAC-protected local save persistence.</li>
-          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Full AdMob &amp; UMP monetization pipeline with verified Play Store privacy compliance.</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Zoodlego: Tap Arrows live on the Google Play Console Closed Test Track.</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Blast Shapes: ZoodleGo prepared for Google Play release with Unity PlayerPrefs save state.</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Full AdMob &amp; UMP consent integration across 2 Android builds in a 5-game studio pipeline.</li>
         </ul>
       </div>
     `
@@ -105,34 +150,34 @@ export const PROJECTS_DATA = [
     role: "Full-Stack Systems Architect",
     demoUrl: "https://jhs-global.onrender.com",
     githubUrl: "https://github.com/ra901625072-boop/JHS-GLOBAL",
-    description: `1,900+ file B2B export monorepo built with React 18, Node.js/Express, and PostgreSQL 16 (3NF + JSONB), featuring a server-side RAG trade assistant, automated 0–100 lead scoring, and Playwright/Vitest quality gates.`,
+    description: `Full-stack B2B agro and specialty export platform built with React 18, Node.js/Express, and PostgreSQL 16 (3NF + JSONB), serving 102 listed products across 10 categories with HS-code search, quote basket, and an AI trade assistant.`,
     body: `
       <div class="case-study-section">
         <h4><span class="cs-num">01</span> The Problem</h4>
-        <p>International agro, nutraceutical, and specialty chemical exporters need a high-trust digital portal handling complex technical specifications, strict RFQ workflows without public retail pricing, and rapid buyer triage across time zones.</p>
+        <p>International agro, nutraceutical, and specialty exporters need a reliable digital portal handling technical product specifications, structured quote inquiries without public retail pricing, and rapid buyer triage across time zones.</p>
       </div>
 
       <div class="case-study-section">
-        <h4><span class="cs-num">02</span> Monorepo & Hybrid PostgreSQL Architecture</h4>
-        <p>Architected a <strong>React 18 + Node.js/Express + PostgreSQL 16</strong> workspace monorepo powered by Sequelize ORM with hybrid <strong>3NF relational normalization + JSONB</strong> dynamic commodity specifications across 115+ export products, Zod validation, Pino logging, and JWT httpOnly cookie rotation.</p>
+        <h4><span class="cs-num">02</span> Monorepo &amp; Hybrid PostgreSQL Architecture</h4>
+        <p>Built a <strong>React 18 + Node.js/Express + PostgreSQL 16</strong> workspace monorepo powered by Sequelize ORM with hybrid <strong>3NF relational normalization + JSONB</strong> commodity specifications covering <strong>102 listed products across 10 priority categories</strong> (9 numbered divisions plus custom COA sourcing), Zod validation, Pino logging, and JWT httpOnly cookie rotation.</p>
       </div>
 
       <div class="case-study-section">
-        <h4><span class="cs-num">03</span> Server-Side RAG Assistant & Lead Scoring</h4>
-        <p>Implemented a grounded <strong>Retrieval-Augmented Generation (RAG)</strong> buyer assistant querying live PostgreSQL catalogue specs, paired with non-blocking <strong>0–100 inquiry lead scoring</strong>, executive summaries, and commercial quotation draft generation (supporting OpenAI, Gemini, and Claude).</p>
+        <h4><span class="cs-num">03</span> Buyer Catalogue, RFQ Flow &amp; RAG Assistant</h4>
+        <p>Implemented multi-page routing (<code>/products</code>, <code>/quality</code>, <code>/export-process</code>, <code>/sample-request</code>, <code>/faq</code>, <code>/contact</code>), search by ingredient or HS code, a Quote Basket, a 5-field inquiry workflow (48-hour proforma turnaround), and a server-side <strong>RAG AI Trade Assistant</strong>.</p>
       </div>
 
       <div class="case-study-section">
-        <h4><span class="cs-num">04</span> Quality, Accessibility & Load Verification</h4>
-        <p>Hardened the platform with automated <strong>Vitest</strong> backend &amp; frontend test suites (57 server tests across 10 suites, 40 AI evaluation benchmarks, and 69 client tests), <strong>Playwright</strong> E2E visual regression checks, <strong>Axe-core</strong> WCAG AA audits, and <strong>k6</strong> load budgets.</p>
+        <h4><span class="cs-num">04</span> Testing &amp; Accessibility Checks</h4>
+        <p>Added automated <strong>Vitest</strong> integration and client tests, <strong>Playwright</strong> E2E visual checks, <strong>Axe-core</strong> WCAG AA accessibility audits, and <strong>k6</strong> load test budgets.</p>
       </div>
 
       <div class="case-study-section">
-        <h4><span class="cs-num">05</span> Key Deliverables & Results</h4>
+        <h4><span class="cs-num">05</span> Key Deliverables &amp; Results</h4>
         <ul>
-          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Full-stack B2B buyer catalogue, multi-product RFQ workflow, and staff admin lead suite.</li>
-          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Grounded RAG AI trade assistant with automated 0–100 lead triage and zero client secrets.</li>
-          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> 100% passing Vitest, Playwright E2E, Axe-core accessibility, and k6 performance checks.</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> 102 listed export products across 10 categories with HS-code search and quote basket.</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Grounded server-side RAG AI trade assistant and statutory credentials (APEDA, FSSAI, FIEO, Spices Board, IEC).</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Automated Vitest, Playwright E2E, Axe-core, and k6 verification suite.</li>
         </ul>
       </div>
     `
@@ -262,9 +307,9 @@ export const PROJECTS_DATA = [
       </div>
 
       <div class="case-study-section">
-        <h4><span class="cs-num">05</span> Key Deliverables & Results</h4>
+        <h4><span class="cs-num">05</span> Key Deliverables &amp; Results</h4>
         <ul>
-          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Public search endpoint returning beneficiary status under 100ms over rural 3G networks.</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Lightweight public search portal built for slow rural cellular networks.</li>
           <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Secure administrative authentication dashboard with role authorization and audit logging.</li>
           <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Date-filtered export validation engine generating official compliance spreadsheets for 270+ village beneficiaries.</li>
         </ul>
@@ -303,15 +348,15 @@ export const PROJECTS_DATA = [
       <div class="case-study-section">
         <h4><span class="cs-num">04</span> Technical Challenges & Solutions</h4>
         <p><strong>Challenge:</strong> Inventory race conditions where multiple customers checked out the last item concurrently, causing database lock issues.</p>
-        <p><strong>Solution:</strong> Implemented database transaction locks (<code>SELECT FOR UPDATE</code>) using SQLAlchemy. When a customer adds items to a checkout session, the database locks the stock row, validates count availability, commits the decrement, and unlocks the row in under 5ms, avoiding overselling.</p>
+        <p><strong>Solution:</strong> Implemented database transaction checks using SQLAlchemy sessions so stock availability is validated before decrementing inventory during checkout.</p>
       </div>
 
       <div class="case-study-section">
-        <h4><span class="cs-num">05</span> Key Deliverables & Results</h4>
+        <h4><span class="cs-num">05</span> Key Deliverables &amp; Results</h4>
         <ul>
           <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Automatic low-stock highlighting dashboard generating re-order spreadsheets.</li>
-          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Dynamic, interactive charts visualising daily sales revenues and product categories.</li>
-          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Reduced inventory leakage by 95% within the first month of system deployment.</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Interactive Chart.js dashboards visualising daily sales revenues and product categories.</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Dual-portal storefront and supplier ledger deployed on Render for a wholesale grocery client.</li>
         </ul>
       </div>
     `
@@ -322,9 +367,9 @@ export const PROJECTS_DATA = [
 export const ACHIEVEMENTS_DATA = [
   {
     id: 1,
-    title: "Python Programming Mastery",
+    title: "Python & TypeScript Engineering",
     issuer: "Independent Software Dev",
-    desc: "Demonstrated capacity to structure robust FastAPI & Flask backends, orchestrate 14-agent AI communication swarms, and integrate complex cloud storage APIs.",
+    desc: "Built FastAPI/Flask backends, Electron/TypeScript AI tooling (Any Code), 14-agent voice pipelines, and cloud storage APIs across 13 public GitHub repositories.",
     icon: `<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>`
   },
   {
@@ -351,8 +396,8 @@ export const ACHIEVEMENTS_DATA = [
   {
     id: 5,
     title: "Unity Mobile Game Production",
-    issuer: "Zoodlego (Wixasis Studio)",
-    desc: "Shipped touch-first Android puzzle games (Arrow Puzzle in Play Store closed testing & Block Blast) built with Unity, C#, and Google AdMob.",
+    issuer: "Zoodlego (Co-Founded Studio)",
+    desc: "Built Android puzzle games in Unity and C# (Zoodlego: Tap Arrows in Google Play closed testing & Blast Shapes: ZoodleGo) with AdMob and UMP compliance.",
     icon: `<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="4"></rect><path d="M6 12h4"></path><path d="M8 10v4"></path><circle cx="15" cy="11" r="1"></circle><circle cx="17" cy="13" r="1"></circle></svg>`
   }
 ];

@@ -4,235 +4,336 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
-<title>Akshaysinh Rajput - Resume</title>
+<title>Akshaysinh_Rajput_Resume</title>
 <style>
   :root {
     --transition-timing: cubic-bezier(0.16, 1, 0.3, 1);
+
+    /* Default (Light card, white paper, forest-green accents) */
+    --outer-bg: #0b0d12;
+    --sheet-bg: #ffffff;
+    --sheet-shadow: 0 24px 60px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(255, 255, 255, 0.08);
+    --text-primary: #111827;
+    --text-secondary: #1f2937;
+    --text-muted: #4b5563;
+    --accent: #1f5a3e;
+    --rule: #1f5a3e;
+    --link: #111827;
+    --link-hover: #1f5a3e;
+    --toolbar-bg: rgba(18, 18, 24, 0.88);
+    --toolbar-border: rgba(255, 255, 255, 0.14);
+    --toolbar-fg: #e2e8f0;
+    --toolbar-hover-bg: rgba(255, 255, 255, 0.12);
+    --toolbar-hover-fg: #ffffff;
+    --toolbar-divider: rgba(255, 255, 255, 0.2);
   }
-  
-  html, body { 
-    margin: 0; 
-    padding: 0; 
-    background: #000000; 
+
+  body.dark-theme {
+    --outer-bg: #f4f6f8;
+    --sheet-bg: #090d16;
+    --sheet-shadow: 0 24px 55px rgba(15, 23, 42, 0.22), 0 0 0 1px rgba(225, 45, 51, 0.28);
+    --text-primary: #f8fafc;
+    --text-secondary: #e2e8f0;
+    --text-muted: #94a3b8;
+    --accent: #e12d33;
+    --rule: #e12d33;
+    --link: #f1f5f9;
+    --link-hover: #ff5c61;
+    --toolbar-bg: rgba(255, 255, 255, 0.94);
+    --toolbar-border: rgba(15, 23, 42, 0.14);
+    --toolbar-fg: #0f172a;
+    --toolbar-hover-bg: rgba(225, 45, 51, 0.1);
+    --toolbar-hover-fg: #e12d33;
+    --toolbar-divider: rgba(15, 23, 42, 0.14);
+  }
+
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
     min-height: 100%;
-    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: var(--outer-bg);
+    color: var(--text-primary);
+    font-family: Calibri, 'Segoe UI', Arial, Helvetica, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
   }
 
-  .page-wrap { 
-    display: flex; 
-    justify-content: center; 
-    align-items: flex-start; 
-    min-height: 100vh; 
-    padding: 24px 16px; 
-    box-sizing: border-box; 
-  }
-
-  svg { 
-    width: 210mm; 
-    max-width: 95vw; 
-    height: auto; 
-    background: #ffffff; 
-    border-radius: 4px;
-    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.85); 
-  }
-  
-  svg a text,
-  svg a tspan {
-    text-decoration: none !important;
-    cursor: pointer;
-  }
-
-  svg a:hover text,
-  svg a:hover tspan {
-    opacity: 0.75;
-  }
-  
   @media screen {
-    body, svg, svg * {
-      transition: fill 0.4s var(--transition-timing), 
-                  stroke 0.4s var(--transition-timing), 
-                  background-color 0.4s var(--transition-timing), 
-                  background 0.4s var(--transition-timing), 
-                  box-shadow 0.4s var(--transition-timing),
-                  border-color 0.4s var(--transition-timing);
-    }
-
-    /* === LIGHT MODE: WHITE CARD + BLACK PAGE BACKGROUND === */
-    body.light-theme {
-      background: #000000 !important;
-    }
-    body.light-theme svg {
-      background: #ffffff !important;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.9), 0 0 0 1px rgba(255, 255, 255, 0.1) !important;
-    }
-    body.light-theme svg > rect:first-of-type {
-      fill: #ffffff !important;
-    }
-    body.light-theme svg text[fill="#0284C7" i],
-    body.light-theme svg text[fill="#1E40AF" i],
-    body.light-theme svg text[fill="#1f4e5f" i] {
-      fill: #2d6a4f !important;
-    }
-    body.light-theme svg line[stroke="#0284C7" i],
-    body.light-theme svg line[stroke="#1E40AF" i],
-    body.light-theme svg line[stroke="#1f4e5f" i] {
-      stroke: #2d6a4f !important;
-      stroke-width: 1.4px !important;
-    }
-    body.light-theme svg text[fill="#333333"] {
-      fill: #1E293B !important;
-    }
-    body.light-theme svg text[fill="#222222"] {
-      fill: #334155 !important;
-    }
-    body.light-theme svg text[fill="#555555"],
-    body.light-theme svg tspan[fill="#555555"] {
-      fill: #64748B !important;
-    }
-    body.light-theme svg tspan[fill="#888888"] {
-      fill: #94A3B8 !important;
-    }
-    body.light-theme svg tspan[fill="#222222"] {
-      fill: #334155 !important;
-    }
-    body.light-theme svg tspan[font-weight="bold"] {
-      fill: #0F172A !important;
-    }
-    /* Black link color without underline */
-    body.light-theme svg a text,
-    body.light-theme svg a tspan {
-      fill: #000000 !important;
-      text-decoration: none !important;
-      font-weight: 500 !important;
-    }
-    body.light-theme svg circle {
-      fill: #0284C7 !important;
-    }
-    body.light-theme svg rect[fill="#0284C7" i],
-    body.light-theme svg rect[fill="#1E40AF" i],
-    body.light-theme svg rect[fill="#1f4e5f" i] {
-      fill: #0284C7 !important;
-      stroke: #0284C7 !important;
-      stroke-width: 1px !important;
-    }
-    body.light-theme svg rect[fill="#F0F9FF" i],
-    body.light-theme svg rect[fill="#F0F7FF" i],
-    body.light-theme svg rect[fill="#f5f7f8" i] {
-      fill: #F0F9FF !important;
-    }
-    body.light-theme svg text[fill="#ffffff" i] {
-      fill: #ffffff !important;
-    }
-    body.light-theme svg rect[stroke="#BFBFBF" i] {
-      stroke: #CBD5E1 !important;
-    }
-    body.light-theme .resume-toolbar {
-      background: rgba(18, 18, 24, 0.85);
-      border: 1px solid rgba(255, 255, 255, 0.15);
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
-    }
-    body.light-theme .toolbar-btn {
-      color: #CBD5E1;
-    }
-    body.light-theme .toolbar-btn:hover {
-      background: rgba(2, 132, 199, 0.2);
-      color: #38BDF8;
-    }
-    body.light-theme .toolbar-divider {
-      background: rgba(255, 255, 255, 0.2);
-    }
-
-    /* === DARK MODE: DARK CARD + WHITE PAGE BACKGROUND (RED ACCENTS) === */
-    body.dark-theme {
-      background: #F8FAFC !important;
-    }
-    body.dark-theme svg {
-      background: #090D16 !important;
-      box-shadow: 0 24px 55px rgba(15, 23, 42, 0.22), 0 0 0 1px rgba(225, 45, 51, 0.25) !important;
-    }
-    body.dark-theme svg > rect:first-of-type {
-      fill: #090D16 !important;
-    }
-    body.dark-theme svg text[fill="#0284C7" i],
-    body.dark-theme svg text[fill="#1E40AF" i],
-    body.dark-theme svg text[fill="#1f4e5f" i] {
-      fill: #E12D33 !important;
-    }
-    body.dark-theme svg line[stroke="#0284C7" i],
-    body.dark-theme svg line[stroke="#1E40AF" i],
-    body.dark-theme svg line[stroke="#1f4e5f" i] {
-      stroke: #E12D33 !important;
-      stroke-width: 1.4px !important;
-    }
-    body.dark-theme svg text[fill="#333333"] {
-      fill: #F8FAFC !important;
-    }
-    body.dark-theme svg text[fill="#222222"] {
-      fill: #CBD5E1 !important;
-    }
-    body.dark-theme svg text[fill="#555555"],
-    body.dark-theme svg tspan[fill="#555555"] {
-      fill: #94A3B8 !important;
-    }
-    body.dark-theme svg tspan[fill="#888888"] {
-      fill: #475569 !important;
-    }
-    body.dark-theme svg tspan[fill="#222222"] {
-      fill: #CBD5E1 !important;
-    }
-    body.dark-theme svg tspan[font-weight="bold"] {
-      fill: #FFFFFF !important;
-    }
-    /* Red link color without underline */
-    body.dark-theme svg a text,
-    body.dark-theme svg a tspan {
-      fill: #E12D33 !important;
-      text-decoration: none !important;
-      font-weight: 500 !important;
-    }
-    body.dark-theme svg circle {
-      fill: #E12D33 !important;
-    }
-    body.dark-theme svg rect[fill="#0284C7" i],
-    body.dark-theme svg rect[fill="#1E40AF" i],
-    body.dark-theme svg rect[fill="#1f4e5f" i] {
-      fill: #1A0406 !important;
-      stroke: #E12D33 !important;
-      stroke-width: 1px !important;
-    }
-    body.dark-theme svg rect[fill="#F0F9FF" i],
-    body.dark-theme svg rect[fill="#F0F7FF" i],
-    body.dark-theme svg rect[fill="#f5f7f8" i] {
-      fill: #14090B !important;
-    }
-    body.dark-theme svg text[fill="#ffffff" i] {
-      fill: #ffffff !important;
-    }
-    body.dark-theme svg rect[stroke="#BFBFBF" i] {
-      stroke: rgba(225, 45, 51, 0.3) !important;
-    }
-    body.dark-theme .resume-toolbar {
-      background: rgba(255, 255, 255, 0.95);
-      border: 1px solid rgba(15, 23, 42, 0.15);
-      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.12);
-    }
-    body.dark-theme .toolbar-btn {
-      color: #0F172A;
-    }
-    body.dark-theme .toolbar-btn:hover {
-      background: rgba(225, 45, 51, 0.12);
-      color: #E12D33;
-    }
-    body.dark-theme .toolbar-divider {
-      background: rgba(15, 23, 42, 0.15);
+    body,
+    .resume-sheet,
+    .resume-sheet * {
+      transition:
+        background-color 0.35s var(--transition-timing),
+        color 0.35s var(--transition-timing),
+        border-color 0.35s var(--transition-timing),
+        box-shadow 0.35s var(--transition-timing);
     }
   }
 
-  /* === FLOATING TOOLBAR (SHOWN ONLY ON STANDALONE RESUME PAGE) === */
+  .page-wrap {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 28px 16px;
+  }
+
+  /* Reference A4 canvas at 96dpi (794 x 1123 px) for predictable 1-page density */
+  .resume-sheet {
+    width: 794px;
+    min-height: 1123px;
+    background: var(--sheet-bg);
+    box-shadow: var(--sheet-shadow);
+    border-radius: 3px;
+    padding: 28px 42px 26px;
+    color: var(--text-primary);
+    font-size: 11.4px;
+    line-height: 1.33;
+    transform-origin: top center;
+  }
+
+  /* === EMBEDDED IN PORTFOLIO IFRAME === */
+  html.in-iframe,
+  body.in-iframe {
+    overflow: hidden;
+    background: var(--sheet-bg);
+  }
+
   body.in-iframe .resume-toolbar {
     display: none !important;
   }
 
+  body.in-iframe .page-wrap {
+    display: block;
+    min-height: 0;
+    padding: 0;
+    margin: 0;
+  }
+
+  body.in-iframe .resume-sheet {
+    border-radius: 0;
+    box-shadow: none;
+    height: 1123px;
+    transform-origin: top left;
+  }
+
+  /* === HEADER === */
+  .doc-header {
+    text-align: center;
+    padding-bottom: 8px;
+    border-bottom: 1.8px solid var(--rule);
+    margin-bottom: 12px;
+  }
+
+  .doc-name {
+    margin: 0 0 4px;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 0.9px;
+    line-height: 1.12;
+    color: var(--accent);
+    text-transform: uppercase;
+  }
+
+  .doc-contact {
+    margin: 0;
+    font-size: 10.6px;
+    line-height: 1.5;
+    color: var(--text-muted);
+  }
+
+  .doc-contact a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  .doc-contact a:hover {
+    color: var(--link-hover);
+    text-decoration: underline;
+  }
+
+  .sep {
+    margin: 0 6px;
+    color: var(--text-muted);
+    opacity: 0.7;
+  }
+
+  /* === SECTIONS === */
+  .section {
+    margin-top: 11px;
+  }
+
+  .section:first-of-type {
+    margin-top: 0;
+  }
+
+  .section-title {
+    margin: 0 0 5px;
+    padding-bottom: 2px;
+    border-bottom: 1.25px solid var(--rule);
+    font-size: 11.8px;
+    font-weight: 700;
+    letter-spacing: 0.75px;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
+  /* === ENTRIES (EDUCATION, EXPERIENCE, PROJECTS, CERTIFICATIONS) === */
+  .entry {
+    margin-bottom: 7px;
+  }
+
+  .entry:last-child {
+    margin-bottom: 0;
+  }
+
+  .entry-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+  }
+
+  .entry-primary {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--text-primary);
+  }
+
+  .entry-primary .entry-tools {
+    font-weight: 400;
+    font-size: 11px;
+    color: var(--text-muted);
+  }
+
+  .entry-primary .pipe {
+    color: var(--text-muted);
+    font-weight: 400;
+    margin: 0 5px;
+  }
+
+  .entry-meta {
+    font-size: 10.9px;
+    color: var(--text-muted);
+    white-space: nowrap;
+    flex-shrink: 0;
+    text-align: right;
+  }
+
+  .entry-meta a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  .entry-meta a:hover {
+    color: var(--link-hover);
+    text-decoration: underline;
+  }
+
+  .entry-sub {
+    font-size: 11.4px;
+    font-style: italic;
+    color: var(--text-secondary);
+    margin-top: 1px;
+  }
+
+  .entry-detail {
+    margin: 2px 0 0;
+    font-size: 11.1px;
+    color: var(--text-secondary);
+    line-height: 1.38;
+  }
+
+  .entry-detail strong {
+    color: var(--text-primary);
+    font-weight: 700;
+  }
+
+  /* === BULLET LISTS === */
+  .bullets {
+    margin: 2.5px 0 0;
+    padding-left: 16px;
+    list-style-type: disc;
+  }
+
+  .bullets li {
+    margin-bottom: 2px;
+    font-size: 10.95px;
+    line-height: 1.33;
+    color: var(--text-secondary);
+    padding-left: 1px;
+  }
+
+  .bullets li:last-child {
+    margin-bottom: 0;
+  }
+
+  .bullets li::marker {
+    color: var(--accent);
+  }
+
+  /* === SKILLS === */
+  .skills-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .skills-list li {
+    margin-bottom: 2.5px;
+    font-size: 11.1px;
+    line-height: 1.34;
+    color: var(--text-secondary);
+  }
+
+  .skills-list li:last-child {
+    margin-bottom: 0;
+  }
+
+  .skills-list strong {
+    color: var(--text-primary);
+    font-weight: 700;
+  }
+
+  /* === CERTIFICATIONS === */
+  .cert-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 3px;
+    font-size: 11.1px;
+    color: var(--text-secondary);
+  }
+
+  .cert-row:last-child {
+    margin-bottom: 0;
+  }
+
+  .cert-row strong {
+    color: var(--text-primary);
+    font-weight: 700;
+  }
+
+  .cert-issuer {
+    color: var(--text-secondary);
+    font-weight: 400;
+  }
+
+  .cert-date {
+    font-size: 10.9px;
+    color: var(--text-muted);
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  /* === FLOATING TOOLBAR (STANDALONE ONLY) === */
   .resume-toolbar {
     position: fixed;
     top: 20px;
@@ -241,11 +342,13 @@
     align-items: center;
     gap: 6px;
     z-index: 1000;
+    background: var(--toolbar-bg);
+    border: 1px solid var(--toolbar-border);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     border-radius: 9999px;
     padding: 5px 8px;
-    transition: all 0.3s ease;
   }
 
   .toolbar-btn {
@@ -259,67 +362,190 @@
     cursor: pointer;
     padding: 0;
     border-radius: 50%;
-    transition: all 0.2s ease;
+    color: var(--toolbar-fg);
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
     user-select: none;
   }
 
   .toolbar-btn:hover {
-    transform: scale(1.08);
+    background: var(--toolbar-hover-bg);
+    color: var(--toolbar-hover-fg);
+    transform: scale(1.06);
   }
 
   .toolbar-btn svg {
     width: 18px;
     height: 18px;
-    box-shadow: none !important;
-    background: transparent !important;
   }
 
   .toolbar-divider {
     width: 1px;
     height: 18px;
     margin: 0 2px;
+    background: var(--toolbar-divider);
   }
 
-  /* Icons toggle */
   .sun-icon { display: none; }
   .moon-icon { display: block; }
-
   body.light-theme .sun-icon { display: block; }
   body.light-theme .moon-icon { display: none; }
 
+  /* === STANDALONE MOBILE === */
+  @media screen and (max-width: 830px) {
+    body:not(.in-iframe) .page-wrap {
+      padding: 16px 8px 32px;
+      overflow-x: hidden;
+    }
+    body:not(.in-iframe) .resume-sheet {
+      width: 100%;
+      min-height: auto;
+      padding: 24px 18px;
+    }
+    body:not(.in-iframe) .entry-row,
+    body:not(.in-iframe) .cert-row {
+      flex-direction: column;
+      gap: 2px;
+    }
+    body:not(.in-iframe) .entry-meta,
+    body:not(.in-iframe) .cert-date {
+      text-align: left;
+      white-space: normal;
+      word-break: break-all;
+    }
+    body:not(.in-iframe) .doc-name {
+      font-size: 22px;
+    }
+    body:not(.in-iframe) .resume-toolbar {
+      top: auto;
+      bottom: 16px;
+      right: 16px;
+    }
+  }
+
+  /* === PRINT / SAVE AS PDF (STRICT 1-PAGE CLEAN ATS OUTPUT) === */
   @media print {
     @page {
-      size: A4;
-      margin: 0;
+      size: A4 portrait;
+      margin: 10mm 11mm;
     }
-    html, body {
+
+    html,
+    body,
+    body.light-theme,
+    body.dark-theme,
+    body.in-iframe {
       background: #ffffff !important;
+      color: #111827 !important;
+      overflow: visible !important;
       height: auto !important;
     }
-    .page-wrap {
-      padding: 0 !important;
-      margin: 0 !important;
-      display: block !important;
-    }
+
     .resume-toolbar {
       display: none !important;
     }
-    svg {
-      width: 100% !important;
-      max-width: 100% !important;
-      box-shadow: none !important;
-      border: none !important;
-      margin: 0 !important;
+
+    .page-wrap {
+      display: block !important;
       padding: 0 !important;
+      margin: 0 !important;
+      min-height: 0 !important;
+    }
+
+    .resume-sheet {
+      width: 100% !important;
+      min-height: 0 !important;
+      height: auto !important;
+      padding: 0 !important;
+      margin: 0 !important;
+      border-radius: 0 !important;
+      box-shadow: none !important;
+      background: #ffffff !important;
+      color: #111827 !important;
+      transform: none !important;
+      font-size: 10.3pt !important;
+      line-height: 1.32 !important;
+    }
+
+    .doc-header {
+      padding-bottom: 6pt !important;
+      margin-bottom: 10pt !important;
+      border-bottom: 1.4pt solid #1f5a3e !important;
+    }
+
+    .doc-name {
+      font-size: 20pt !important;
+      color: #1f5a3e !important;
+      margin-bottom: 3pt !important;
+    }
+
+    .doc-contact,
+    .entry-meta,
+    .cert-date,
+    .entry-tools,
+    .pipe,
+    .sep {
+      color: #374151 !important;
+    }
+
+    .doc-contact a,
+    .entry-meta a {
+      color: #111827 !important;
+      text-decoration: none !important;
+    }
+
+    .section {
+      margin-top: 10pt !important;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .section-title {
+      font-size: 9.8pt !important;
+      color: #1f5a3e !important;
+      border-bottom: 1pt solid #1f5a3e !important;
+      margin-bottom: 4.5pt !important;
+      padding-bottom: 2pt !important;
+    }
+
+    .entry {
+      margin-bottom: 6.5pt !important;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .entry-primary,
+    .entry-detail strong,
+    .skills-list strong,
+    .cert-row strong {
+      color: #111827 !important;
+    }
+
+    .entry-sub,
+    .entry-detail,
+    .bullets li,
+    .skills-list li,
+    .cert-row,
+    .cert-issuer {
+      color: #1f2937 !important;
+    }
+
+    .bullets li {
+      font-size: 9.2pt !important;
+      line-height: 1.32 !important;
+      margin-bottom: 2pt !important;
+    }
+
+    .bullets li::marker {
+      color: #1f5a3e !important;
     }
   }
 </style>
 </head>
 <body>
 
-<div class="resume-toolbar" id="resume-toolbar" aria-label="Resume controls">
+<div class="resume-toolbar" id="resume-toolbar" aria-label="Document controls">
   <button class="toolbar-btn" id="theme-toggle-btn" title="Toggle Theme" aria-label="Toggle theme">
-    <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <circle cx="12" cy="12" r="5"></circle>
       <line x1="12" y1="1" x2="12" y2="3"></line>
       <line x1="12" y1="21" x2="12" y2="23"></line>
@@ -330,15 +556,15 @@
       <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
       <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
     </svg>
-    <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
     </svg>
   </button>
-  
+
   <div class="toolbar-divider"></div>
 
-  <button class="toolbar-btn" id="print-btn" title="Print / Save as PDF" aria-label="Print / Save as PDF" onclick="window.print()">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <button class="toolbar-btn" id="print-btn" title="Print or Save as PDF" aria-label="Print or save as PDF" onclick="window.print()">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <polyline points="6 9 6 2 18 2 18 9"></polyline>
       <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
       <rect x="6" y="14" width="12" height="8"></rect>
@@ -347,116 +573,181 @@
 </div>
 
 <div class="page-wrap">
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="100%" viewBox="0 0 794 1123" preserveAspectRatio="xMidYMid meet" font-family="Calibri, Arial, sans-serif">
-<rect x="0" y="0" width="794" height="1123" fill="#FFFFFF" />
-<text x="397" y="42" font-family="Calibri, Arial, sans-serif" font-size="24" font-weight="bold" fill="#0284C7" text-anchor="middle" letter-spacing="1.0">AKSHAYSINH KANAKSINH RAJPUT</text>
-<text x="397" y="62" font-family="Calibri, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#333333" text-anchor="middle" letter-spacing="0.5">Python &amp; Full-Stack Developer  |  Android (Kotlin)  |  Web Applications</text>
-<text x="397" y="82" font-family="Calibri, Arial, sans-serif" font-size="11" text-anchor="middle"><tspan fill="#555555">+91 9313840278</tspan><tspan fill="#888888">   •   </tspan><a href="mailto:rajput.akshay.dev@gmail.com"><tspan fill="#000000">rajput.akshay.dev@gmail.com</tspan></a><tspan fill="#888888">   •   </tspan><tspan fill="#555555">Pali, Mehsana, Gujarat - 384260</tspan><tspan fill="#888888">   •   </tspan><a href="https://github.com/ra901625072-boop" target="_blank"><tspan fill="#000000">github.com/ra901625072-boop</tspan></a></text>
-<line x1="44" y1="92" x2="750" y2="92" stroke="#0284C7" stroke-width="2" />
-<text x="44" y="120" font-family="Calibri, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0284C7" text-anchor="start" letter-spacing="0.5">ABOUT ME</text>
-<a href="https://portfolioakshay.in" target="_blank"><text x="750" y="120" text-anchor="end" font-family="Calibri, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#000000" letter-spacing="0.3">portfolioakshay.in</text></a>
-<line x1="44" y1="126" x2="750" y2="126" stroke="#0284C7" stroke-width="1.6" />
-<text x="44" y="142" font-family="Calibri, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="start">MCA student and developer passionate about building reliable web services, native Android apps, and responsive user interfaces.</text>
-<text x="44" y="157" font-family="Calibri, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="start">Practical experience with Python (FastAPI, Flask), Node.js, Kotlin &amp; Jetpack Compose, relational databases, and real-time WebRTC audio.</text>
-<text x="44" y="196" font-family="Calibri, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0284C7" text-anchor="start" letter-spacing="0.5">SKILLS</text>
-<line x1="44" y1="202" x2="750" y2="202" stroke="#0284C7" stroke-width="1.6" />
-<text x="44" y="218"><tspan font-family="Calibri, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#222222">Languages: </tspan><tspan font-family="Calibri, Arial, sans-serif" font-size="11.5" fill="#222222">Python, Kotlin, JavaScript, SQL, HTML/CSS</tspan></text>
-<text x="44" y="233"><tspan font-family="Calibri, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#222222">Frameworks &amp; Libraries: </tspan><tspan font-family="Calibri, Arial, sans-serif" font-size="11.5" fill="#222222">FastAPI, Flask, Jetpack Compose, Android SDK, React</tspan></text>
-<text x="44" y="248"><tspan font-family="Calibri, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#222222">Databases: </tspan><tspan font-family="Calibri, Arial, sans-serif" font-size="11.5" fill="#222222">PostgreSQL, SQLite, ChromaDB</tspan></text>
-<text x="44" y="263"><tspan font-family="Calibri, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#222222">Tools &amp; DevOps: </tspan><tspan font-family="Calibri, Arial, sans-serif" font-size="11.5" fill="#222222">Git, GitHub, Docker, Android Studio, Supabase, Vercel, Render</tspan></text>
-<text x="44" y="302" font-family="Calibri, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0284C7" text-anchor="start" letter-spacing="0.5">PROJECTS</text>
-<line x1="44" y1="308" x2="750" y2="308" stroke="#0284C7" stroke-width="1.6" />
+  <main class="resume-sheet" id="resume-sheet">
 
-<text x="44" y="330"><tspan font-family="Calibri, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#222222">JARVIS Voice Assistant</tspan><tspan font-family="Calibri, Arial, sans-serif" font-size="11" font-style="italic" fill="#555555">   |   Tech: Python, LiveKit WebRTC, ChromaDB, Gemini API</tspan></text>
-<a href="https://github.com/ra901625072-boop/Jarvis-Voice-Assistant" target="_blank"><text x="750" y="330" text-anchor="end" font-family="Calibri, Arial, sans-serif" font-size="11" fill="#000000">github.com/ra901625072-boop/Jarvis-Voice-Assistant</text></a>
-<text x="44" y="345" font-family="Calibri, Arial, sans-serif" font-size="11.5" fill="#222222" text-anchor="start">Hands-free voice assistant using LiveKit WebRTC for real-time audio, Gemini multimodal streaming, and ChromaDB for vector memory recall.</text>
+    <header class="doc-header">
+      <h1 class="doc-name">Akshaysinh Rajput</h1>
+      <p class="doc-contact">
+        Mehsana, Gujarat<span class="sep">|</span>
+        <a href="tel:+919313840278">+91 93138 40278</a><span class="sep">|</span>
+        <a href="mailto:rajput.akshay.dev@gmail.com">rajput.akshay.dev@gmail.com</a><span class="sep">|</span>
+        <a href="https://www.linkedin.com/in/akshaysinh-rajput-170857451/" target="_blank" rel="noopener noreferrer">LinkedIn</a><span class="sep">|</span>
+        <a href="https://github.com/ra901625072-boop" target="_blank" rel="noopener noreferrer">github.com/ra901625072-boop</a><span class="sep">|</span>
+        <a href="https://portfolioakshay.in" target="_blank" rel="noopener noreferrer">portfolioakshay.in</a>
+      </p>
+    </header>
 
-<text x="44" y="372"><tspan font-family="Calibri, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#222222">FamDoc — Family Document Platform</tspan><tspan font-family="Calibri, Arial, sans-serif" font-size="11" font-style="italic" fill="#555555">   |   Tech: Kotlin, Jetpack Compose, FastAPI, Google Drive API</tspan></text>
-<a href="https://famdoc-ten.vercel.app/" target="_blank"><text x="750" y="372" text-anchor="end" font-family="Calibri, Arial, sans-serif" font-size="11" fill="#000000">famdoc-ten.vercel.app</text></a>
-<text x="44" y="387" font-family="Calibri, Arial, sans-serif" font-size="11.5" fill="#222222" text-anchor="start">Document backup system featuring a native Jetpack Compose Android app and FastAPI backend with multi-account Google Drive storage pooling.</text>
+    <section class="section" aria-labelledby="sec-education">
+      <h2 class="section-title" id="sec-education">Education</h2>
 
-<text x="44" y="414"><tspan font-family="Calibri, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#222222">WISAXIS AI Resume Maker &amp; ATS Optimizer</tspan><tspan font-family="Calibri, Arial, sans-serif" font-size="11" font-style="italic" fill="#555555">   |   Tech: Python, Flask, SQLAlchemy, OpenRouter AI</tspan></text>
-<a href="https://resume-maker-five-bice.vercel.app/" target="_blank"><text x="750" y="414" text-anchor="end" font-family="Calibri, Arial, sans-serif" font-size="11" fill="#000000">resume-maker-five-bice.vercel.app</text></a>
-<text x="44" y="429" font-family="Calibri, Arial, sans-serif" font-size="11.5" fill="#222222" text-anchor="start">Full-stack web application built with Flask and OpenRouter API, featuring live ATS score evaluation, version history, and PDF export.</text>
+      <article class="entry">
+        <div class="entry-row">
+          <div class="entry-primary">Gokul Global University</div>
+          <div class="entry-meta">Sidhpur, India</div>
+        </div>
+        <div class="entry-row">
+          <div class="entry-sub">Master of Computer Applications (MCA)</div>
+          <div class="entry-meta">2026 &ndash; Present</div>
+        </div>
+        <p class="entry-detail"><strong>Relevant coursework:</strong> Backend Systems Architecture, Database Design, AI Systems, Software Engineering</p>
+      </article>
 
-<text x="44" y="456"><tspan font-family="Calibri, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#222222">Pali CBDC Portal</tspan><tspan font-family="Calibri, Arial, sans-serif" font-size="11" font-style="italic" fill="#555555">   |   Tech: Node.js, Express, JavaScript, Data Analytics</tspan></text>
-<a href="https://pali-omega.vercel.app/" target="_blank"><text x="750" y="456" text-anchor="end" font-family="Calibri, Arial, sans-serif" font-size="11" fill="#000000">pali-omega.vercel.app</text></a>
-<text x="44" y="471" font-family="Calibri, Arial, sans-serif" font-size="11.5" fill="#222222" text-anchor="start">Local administration portal for tracking village CBDC enrollment, featuring search lookups, audit logging, and date-filtered exports.</text>
+      <article class="entry">
+        <div class="entry-row">
+          <div class="entry-primary">Hemchandracharya North Gujarat University (HNGU)</div>
+          <div class="entry-meta">Mehsana, India</div>
+        </div>
+        <div class="entry-row">
+          <div class="entry-sub">Bachelor of Computer Applications (BCA)</div>
+          <div class="entry-meta">2023 &ndash; 2026</div>
+        </div>
+        <p class="entry-detail"><strong>Relevant coursework:</strong> Data Structures, Database Management Systems, Object-Oriented Programming, Computer Networking</p>
+      </article>
+    </section>
 
-<text x="44" y="498"><tspan font-family="Calibri, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#222222">e-Grocery Mart (Inventory &amp; Storefront)</tspan><tspan font-family="Calibri, Arial, sans-serif" font-size="11" font-style="italic" fill="#555555">   |   Tech: Python, Flask, SQLAlchemy, Chart.js</tspan></text>
-<a href="https://glossary-mart.onrender.com/" target="_blank"><text x="750" y="498" text-anchor="end" font-family="Calibri, Arial, sans-serif" font-size="11" fill="#000000">glossary-mart.onrender.com</text></a>
-<text x="44" y="513" font-family="Calibri, Arial, sans-serif" font-size="11.5" fill="#222222" text-anchor="start">Wholesale grocery &amp; retail web app using Flask and SQLAlchemy with row-level locking (SELECT FOR UPDATE) and sales analytics charts.</text>
+    <section class="section" aria-labelledby="sec-experience">
+      <h2 class="section-title" id="sec-experience">Experience</h2>
 
-<text x="44" y="552" font-family="Calibri, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0284C7" text-anchor="start" letter-spacing="0.5">EXPERIENCE</text>
-<line x1="44" y1="558" x2="750" y2="558" stroke="#0284C7" stroke-width="1.6" />
-<text x="44" y="575"><tspan font-family="Calibri, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#222222">Web Development Intern — Wixasis Pvt. Ltd., Mehsana</tspan></text>
-<circle cx="49" cy="587" r="1.8" fill="#0284C7" />
-<text x="66" y="591" font-family="Calibri, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="start">Developed full-stack web modules and REST endpoints using Python and JavaScript; collaborated with senior developers on client projects.</text>
-<text x="44" y="614" font-family="Calibri, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="start">Freelance Developer &amp; UI/UX (7+ Projects)</text>
-<circle cx="49" cy="626" r="1.8" fill="#0284C7" />
-<text x="66" y="630" font-family="Calibri, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="start">Built customized web solutions for local clients, including the Pali Gram Panchayat CBDC tracker and the e-Grocery inventory system.</text>
-<text x="44" y="653" font-family="Calibri, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="start">Independent Projects &amp; Mobile Development</text>
-<circle cx="49" cy="665" r="1.8" fill="#0284C7" />
-<text x="66" y="669" font-family="Calibri, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="start">Designed and published full-stack and Android applications including the FamDoc mobile app (Kotlin/Compose) and JARVIS voice assistant.</text>
+      <article class="entry">
+        <div class="entry-row">
+          <div class="entry-primary">Zoodlego</div>
+          <div class="entry-meta">Remote, USA</div>
+        </div>
+        <div class="entry-row">
+          <div class="entry-sub">Co-Founder &amp; Unity Game Developer</div>
+          <div class="entry-meta">Nov 2026 &ndash; Present</div>
+        </div>
+        <ul class="bullets">
+          <li>Built gameplay logic, UI, and save-integrity checks in Unity and C# for 2 Android puzzle titles (Zoodlego: Tap Arrows in Google Play closed testing and Blast Shapes: ZoodleGo) across a 5-game pipeline.</li>
+          <li>Integrated Google AdMob (banner, native, app-open, rewarded) and Google UMP consent SDKs across 2 builds to comply with GDPR, CCPA, and Play Data Safety requirements.</li>
+          <li>Coordinated puzzle design, testing, and Android release packaging with a 4-person studio team.</li>
+        </ul>
+      </article>
 
-<text x="44" y="708" font-family="Calibri, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0284C7" text-anchor="start" letter-spacing="0.5">EDUCATION</text>
-<line x1="44" y1="714" x2="750" y2="714" stroke="#0284C7" stroke-width="1.6" />
-<rect x="44" y="728" width="706" height="26" fill="#0284C7" />
-<text x="52" y="745" font-family="Calibri, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Course / School</text>
-<text x="162" y="745" font-family="Calibri, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Institution</text>
-<text x="512" y="745" font-family="Calibri, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Year</text>
-<text x="635" y="745" font-family="Calibri, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Score</text>
-<rect x="44" y="728" width="706" height="26" fill="none" stroke="#BFBFBF" stroke-width="0.75" />
-<text x="52" y="771" font-family="Calibri, Arial, sans-serif" font-size="11.5" fill="#222222" text-anchor="start">MCA</text>
-<text x="162" y="771" font-family="Calibri, Arial, sans-serif" font-size="11.5" fill="#222222" text-anchor="start">Gokul Global University</text>
-<text x="512" y="771" font-family="Calibri, Arial, sans-serif" font-size="11.5" fill="#222222" text-anchor="start">Pursuing</text>
-<text x="635" y="771" font-family="Calibri, Arial, sans-serif" font-size="11.5" fill="#222222" text-anchor="start">-</text>
-<rect x="44" y="754" width="706" height="26" fill="none" stroke="#BFBFBF" stroke-width="0.75" />
-<rect x="44" y="780" width="706" height="26" fill="#F0F9FF" />
-<text x="52" y="797" font-family="Calibri, Arial, sans-serif" font-size="11.5" fill="#222222" text-anchor="start">BCA</text>
-<text x="162" y="797" font-family="Calibri, Arial, sans-serif" font-size="11.5" fill="#222222" text-anchor="start">Shri Sarvajanik / Mahesana (HNGU)</text>
-<text x="512" y="797" font-family="Calibri, Arial, sans-serif" font-size="11.5" fill="#222222" text-anchor="start">2026</text>
-<text x="635" y="797" font-family="Calibri, Arial, sans-serif" font-size="11.5" fill="#222222" text-anchor="start">7.8 CGPA (76%)</text>
-<rect x="44" y="780" width="706" height="26" fill="none" stroke="#BFBFBF" stroke-width="0.75" />
-<text x="52" y="823" font-family="Calibri, Arial, sans-serif" font-size="11.5" fill="#222222" text-anchor="start">12th</text>
-<text x="162" y="823" font-family="Calibri, Arial, sans-serif" font-size="11.5" fill="#222222" text-anchor="start">Shri Miradatar Sarvoday Vidyalay</text>
-<text x="512" y="823" font-family="Calibri, Arial, sans-serif" font-size="11.5" fill="#222222" text-anchor="start">2023</text>
-<text x="635" y="823" font-family="Calibri, Arial, sans-serif" font-size="11.5" fill="#222222" text-anchor="start">70%</text>
-<rect x="44" y="806" width="706" height="26" fill="none" stroke="#BFBFBF" stroke-width="0.75" />
-<rect x="44" y="832" width="706" height="26" fill="#F0F9FF" />
-<text x="52" y="849" font-family="Calibri, Arial, sans-serif" font-size="11.5" fill="#222222" text-anchor="start">10th</text>
-<text x="162" y="849" font-family="Calibri, Arial, sans-serif" font-size="11.5" fill="#222222" text-anchor="start">Shri Miradatar Sarvoday Vidyalay</text>
-<text x="512" y="849" font-family="Calibri, Arial, sans-serif" font-size="11.5" fill="#222222" text-anchor="start">2021</text>
-<text x="635" y="849" font-family="Calibri, Arial, sans-serif" font-size="11.5" fill="#222222" text-anchor="start">72%</text>
-<rect x="44" y="832" width="706" height="26" fill="none" stroke="#BFBFBF" stroke-width="0.75" />
+      <article class="entry">
+        <div class="entry-row">
+          <div class="entry-primary">Independent Freelance Developer</div>
+          <div class="entry-meta">Gujarat, India</div>
+        </div>
+        <div class="entry-row">
+          <div class="entry-sub">Full-Stack Engineer</div>
+          <div class="entry-meta">May 2026 &ndash; Present</div>
+        </div>
+        <ul class="bullets">
+          <li>Built the Pali CBDC beneficiary portal using Node.js, Express, and Vercel serverless functions, supporting status lookup, audit logs, and CSV exports for 270+ village residents.</li>
+          <li>Delivered the e-Grocery Mart storefront and inventory ledger in Python (FastAPI, SQLAlchemy, SQLite) with Chart.js sales views, supplier tracking, and low-stock alerts for 1 wholesale client.</li>
+        </ul>
+      </article>
 
-<text x="44" y="888" font-family="Calibri, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0284C7" text-anchor="start" letter-spacing="0.5">ACHIEVEMENTS</text>
-<line x1="44" y1="894" x2="750" y2="894" stroke="#0284C7" stroke-width="1.6" />
-<circle cx="49" cy="906" r="1.8" fill="#0284C7" />
-<text x="66" y="910" font-family="Calibri, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="start">Built and published multiple production-grade web &amp; Android applications using Python, Kotlin, and JavaScript.</text>
-<circle cx="49" cy="927" r="1.8" fill="#0284C7" />
-<text x="66" y="931" font-family="Calibri, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="start">Completed Web Development Internship at Wixasis Pvt. Ltd. with formal certificate of completion.</text>
-<circle cx="49" cy="948" r="1.8" fill="#0284C7" />
-<text x="66" y="952" font-family="Calibri, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="start">Awarded Academic Certificate in Ethical Hacking &amp; Network Security by HNGU.</text>
+      <article class="entry">
+        <div class="entry-row">
+          <div class="entry-primary">Wixasis Pvt. Ltd.</div>
+          <div class="entry-meta">Mehsana, Gujarat</div>
+        </div>
+        <div class="entry-row">
+          <div class="entry-sub">Web Development Intern</div>
+          <div class="entry-meta">Feb 2026 &ndash; Apr 2026</div>
+        </div>
+        <ul class="bullets">
+          <li>Developed full-stack web modules and REST APIs using Python, Flask, SQLAlchemy, and JavaScript under senior engineering mentorship.</li>
+          <li>Integrated OpenRouter LLM APIs (LLaMA 3.1, Claude) into the AI Resume Maker workflow with PDF/DOCX parsing via pdfplumber and python-docx and print-ready vector PDF export.</li>
+        </ul>
+      </article>
+    </section>
 
-<text x="44" y="992" font-family="Calibri, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0284C7" text-anchor="start" letter-spacing="0.5">ADDITIONAL INFORMATION</text>
-<line x1="44" y1="998" x2="750" y2="998" stroke="#0284C7" stroke-width="1.6" />
-<text x="44" y="1014"><tspan font-family="Calibri, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222222">Interests: </tspan><tspan font-family="Calibri, Arial, sans-serif" font-size="12" fill="#222222">Open Source Development, Mobile App Development, UI/UX Design, Tech Exploration</tspan></text>
-<text x="44" y="1030"><tspan font-family="Calibri, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222222">Languages: </tspan><tspan font-family="Calibri, Arial, sans-serif" font-size="12" fill="#222222">Gujarati (Native), Hindi (Fluent), English (Professional Working)</tspan></text>
-</svg>
+    <section class="section" aria-labelledby="sec-projects">
+      <h2 class="section-title" id="sec-projects">Projects</h2>
+
+      <article class="entry">
+        <div class="entry-row">
+          <div class="entry-primary">Any Code<span class="pipe">|</span><span class="entry-tools">TypeScript, Electron, React, Monaco, SQLite, MCP</span></div>
+          <div class="entry-meta"><a href="https://github.com/ra901625072-boop/Any-Code" target="_blank" rel="noopener noreferrer">github.com/ra901625072-boop/Any-Code</a></div>
+        </div>
+        <ul class="bullets">
+          <li>Local-first desktop AI coding IDE uniting 18+ local and cloud model presets across 3 protocol adapters with a 9-preset MCP Hub and Git-ref undo checkpoints.</li>
+          <li>Isolated agent core from UI across 4 layers with 12 command-blocklist rules, 700+ fuzz-tested path-guard cases, and 67 commits to v1.0.0.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-row">
+          <div class="entry-primary">JHS Global<span class="pipe">|</span><span class="entry-tools">React 18, Node.js, Express, PostgreSQL 16, RAG</span></div>
+          <div class="entry-meta"><a href="https://github.com/ra901625072-boop/JHS-GLOBAL" target="_blank" rel="noopener noreferrer">github.com/ra901625072-boop/JHS-GLOBAL</a></div>
+        </div>
+        <ul class="bullets">
+          <li>End-to-end B2B agro and specialty export web platform with HS-code search, quote basket, 5-field inquiry workflow, and an interactive AI trade assistant.</li>
+          <li>Structured 102 listed products across 10 categories using a hybrid 3NF + JSONB PostgreSQL schema with Zod validation and Vitest/Playwright checks.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-row">
+          <div class="entry-primary">FamDoc<span class="pipe">|</span><span class="entry-tools">Kotlin, Jetpack Compose, FastAPI, PostgreSQL, Drive API</span></div>
+          <div class="entry-meta"><a href="https://github.com/ra901625072-boop/FamDoc" target="_blank" rel="noopener noreferrer">github.com/ra901625072-boop/FamDoc</a></div>
+        </div>
+        <ul class="bullets">
+          <li>Native Android family document vault and FastAPI backend pooling multiple Google Drive accounts with encrypted local failover and background sync.</li>
+          <li>Secured 2-role access (Admin, Member) with biometric unlock, single-session JWT (jti), and Fernet token encryption.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-row">
+          <div class="entry-primary">JARVIS Voice Assistant<span class="pipe">|</span><span class="entry-tools">Python, FastAPI, LiveKit, ChromaDB</span></div>
+          <div class="entry-meta"><a href="https://github.com/ra901625072-boop/Jarvis-Voice-Assistant" target="_blank" rel="noopener noreferrer">github.com/ra901625072-boop/Jarvis-Voice-Assistant</a></div>
+        </div>
+        <ul class="bullets">
+          <li>Voice-first AI assistant routing tasks across 14 specialized agents (1 supervisor, 13 domain workers) over LiveKit WebRTC with ChromaDB memory and MCP support.</li>
+          <li>Implemented a 2-speed learning loop pairing per-call EMA capability scoring with nightly memory consolidation in SQLite and ChromaDB.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="section" aria-labelledby="sec-skills">
+      <h2 class="section-title" id="sec-skills">Technical Skills</h2>
+      <ul class="skills-list">
+        <li><strong>Languages:</strong> Python, TypeScript, JavaScript, C#, Kotlin, SQL, HTML5, CSS3</li>
+        <li><strong>Frameworks:</strong> React, Node.js, Express, FastAPI, Flask, Electron, Unity, Jetpack Compose, Android SDK, SQLAlchemy, Sequelize</li>
+        <li><strong>Tools and Cloud:</strong> PostgreSQL, SQLite, ChromaDB, LiveKit WebRTC, MCP, Docker, Git, GitHub, Google AdMob, Playwright, Vitest, Vercel, Render, Supabase</li>
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="sec-certifications">
+      <h2 class="section-title" id="sec-certifications">Certifications</h2>
+      <div class="cert-row">
+        <div><strong>Web Development Internship Certificate</strong> | <span class="cert-issuer">Wixasis Pvt. Ltd.</span></div>
+        <div class="cert-date">Apr 2026</div>
+      </div>
+      <div class="cert-row">
+        <div><strong>Ethical Hacking &amp; Network Security Certificate</strong> | <span class="cert-issuer">Hemchandracharya North Gujarat University (HNGU)</span></div>
+        <div class="cert-date"></div>
+      </div>
+    </section>
+
+  </main>
 </div>
 
 <script>
-  // Hide toolbar if embedded inside portfolio iframe
-  const isEmbedded = (window.self !== window.top) || new URLSearchParams(window.location.search).get('embedded') === 'true';
+  const isEmbedded = (window.self !== window.top) || new URLSearchParams(window.location.search).get("embedded") === "true";
   if (isEmbedded) {
-    document.body.classList.add('in-iframe');
-    const tb = document.getElementById('resume-toolbar');
-    if (tb) tb.style.display = 'none';
+    document.documentElement.classList.add("in-iframe");
+    document.body.classList.add("in-iframe");
+    const tb = document.getElementById("resume-toolbar");
+    if (tb) tb.style.display = "none";
   }
 
   function applyTheme(themeName) {
-    if (themeName === 'light') {
+    if (themeName === "light") {
       document.body.classList.add("light-theme");
       document.body.classList.remove("dark-theme");
     } else {
@@ -465,29 +756,25 @@
     }
   }
 
-  // Determine initial theme: URL param > localStorage > system preference
   const urlParams = new URLSearchParams(window.location.search);
-  const paramTheme = urlParams.get('theme');
-  let currentTheme = 'light'; // Default to light-theme (white card with black background)
+  const paramTheme = urlParams.get("theme");
+  let currentTheme = "light";
 
-  if (paramTheme === 'light' || paramTheme === 'dark') {
+  if (paramTheme === "light" || paramTheme === "dark") {
     currentTheme = paramTheme;
   } else {
     try {
-      const saved = localStorage.getItem('portfolio-theme') || localStorage.getItem('theme');
-      if (saved === 'light' || saved === 'dark') {
+      const saved = localStorage.getItem("portfolio-theme") || localStorage.getItem("theme");
+      if (saved === "light" || saved === "dark") {
         currentTheme = saved;
-      } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
-        currentTheme = 'dark';
+      } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+        currentTheme = "dark";
       }
-    } catch (e) {
-      // fallback
-    }
+    } catch (e) {}
   }
 
   applyTheme(currentTheme);
 
-  // Toggle button handler
   const toggleBtn = document.getElementById("theme-toggle-btn");
   if (toggleBtn) {
     toggleBtn.addEventListener("click", () => {
@@ -500,12 +787,28 @@
     });
   }
 
-  // Listen to postMessage from parent portfolio page if embedded in iframe
   window.addEventListener("message", (event) => {
-    if (event.data && typeof event.data === 'object' && event.data.type === 'THEME_CHANGE') {
+    if (event.data && typeof event.data === "object" && event.data.type === "THEME_CHANGE") {
       applyTheme(event.data.theme);
     }
   });
+
+  // Scale exact 794x1123 A4 sheet to fill the portfolio iframe cleanly without clipping
+  function fitEmbeddedSheet() {
+    if (!isEmbedded) return;
+    const sheet = document.getElementById("resume-sheet");
+    if (!sheet) return;
+    const scale = window.innerWidth / 794;
+    sheet.style.transform = `scale(${scale})`;
+  }
+
+  if (isEmbedded) {
+    fitEmbeddedSheet();
+    window.addEventListener("resize", fitEmbeddedSheet);
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(fitEmbeddedSheet);
+    }
+  }
 </script>
 </body>
 </html>
