@@ -863,15 +863,15 @@ function runLogoTakeover(preloader, preloaderLogo, callback) {
   document.body.style.overflow = "";
 
   // Play the takeover translation with a crisp, fluid Apple-style transition
-  navLogo.style.transition = "transform 0.75s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.5s ease-out";
+  navLogo.style.transition = "transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease-out";
   navLogo.style.transform = "translate3d(0, 0, 0) scale(1)";
 
   // Trigger callback (site-loaded event) early to choreograph page entrance with the logo takeover
   if (callback) {
-    setTimeout(callback, 260); // Sweet spot: page reveals briskly mid-takeover
+    setTimeout(callback, 120);
   }
 
-  // Remove preloader curtain after it has fully faded out
+  // Remove preloader curtain after it has faded out
   setTimeout(() => {
     preloader.remove();
     // Clean inline transformation styles
@@ -881,7 +881,7 @@ function runLogoTakeover(preloader, preloaderLogo, callback) {
     navLogo.style.zIndex = "";
     // Notify all modules that layout positions have settled post-preloader
     window.dispatchEvent(new CustomEvent("recalc-offsets"));
-  }, 800);
+  }, 460);
 }
 
 // --- INITIALIZE PRELOADER LOGIC (Logo Typing with Staggered Character Slide-Up) ---
@@ -919,7 +919,7 @@ function initPreloader(callback) {
   preloaderLogo.appendChild(dotNode);
 
   const isMobile = window.innerWidth <= 768;
-  const duration = isMobile ? 360 : 520; // Crisp 520ms reveal on desktop, 360ms on mobile
+  const duration = isMobile ? 180 : 240; // Fast brand reveal to keep LCP snappy
   const start = performance.now();
 
   function updateProgress(now) {
@@ -954,7 +954,7 @@ function initPreloader(callback) {
       dotNode.style.transform = "scale(1)";
       setTimeout(() => {
         runLogoTakeover(preloader, preloaderLogo, callback);
-      }, 100);
+      }, 40);
     }
   }
 

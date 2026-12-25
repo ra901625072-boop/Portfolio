@@ -149,7 +149,7 @@ export function renderProjects(filterValue = "all") {
       <div class="project-img-container shimmer-wrapper">
         <picture>
           <source srcset="${project.image.replace(/\.(png|jpg|jpeg)$/, '.webp')}" type="image/webp">
-          <img src="${project.image}" alt="${project.title}" loading="lazy" onload="this.closest('.shimmer-wrapper').classList.add('loaded')">
+          <img src="${project.image}" alt="${project.title}" loading="lazy" width="1000" height="560" decoding="async">
         </picture>
       </div>
       <div class="project-card-content">
@@ -435,7 +435,7 @@ export function openCaseStudy(projectId) {
     <div class="modal-cover-wrapper shimmer-wrapper">
       <picture>
         <source srcset="${project.image.replace(/\.(png|jpg|jpeg)$/, '.webp')}" type="image/webp">
-        <img src="${project.image}" alt="${project.title}" class="modal-cover-img" onload="this.closest('.shimmer-wrapper').classList.add('loaded')">
+        <img src="${project.image}" alt="${project.title}" class="modal-cover-img" width="1000" height="560" decoding="async">
       </picture>
     </div>
     <div class="modal-content-inner">

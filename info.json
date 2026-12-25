@@ -3,6 +3,16 @@
     "fullName": "Akshaysinh Kanaksinh Rajput",
     "displayName": "Akshaysinh Rajput",
     "shortName": "Akshay",
+    "alternateNames": [
+      "Akshay",
+      "Akshay Rajput",
+      "Rajput Akshay",
+      "Akshaysinh Rajput",
+      "Akshaysinh Kanaksinh Rajput",
+      "Akshay Pali",
+      "Rajput Akshay Pali",
+      "Akshay Rajput Pali"
+    ],
     "title": "Full-Stack, AI Systems & Unity Game Developer | TypeScript, Python, React, PostgreSQL | Kotlin",
     "tagline": "Building with Logic, Designing Beyond Limits",
     "bio": "Full-stack engineer, AI tool builder, and Unity/C# mobile game developer pursuing Master of Computer Applications (MCA) at Gokul Global University. Co-founder of Zoodlego (Tap Arrows and Blast Shapes) and creator of Any Code, an MIT-licensed local-first AI coding IDE built with TypeScript, Electron, and React.",
@@ -28,7 +38,7 @@
     "formattedPhone": "+91 93138 40278",
     "whatsapp": "+91 9313840278",
     "whatsappUrl": "https://wa.me/919313840278",
-    "portfolio": "https://portfolioakshay.in",
+    "portfolio": "https://www.portfolioakshay.in/",
     "portfolioCanonical": "https://www.portfolioakshay.in/"
   },
   "socialProfiles": {
@@ -595,16 +605,16 @@
       ]
     },
     {
-      "id": 8,
+      "id": 9,
       "title": "Personal Developer Portfolio Website",
       "slug": "developer-portfolio",
       "category": "frontend",
       "tags": ["JavaScript (ES6+)", "Vite", "CSS3 Animations", "Glassmorphism", "View Transitions API", "GSAP", "Lenis Scroll"],
-      "image": "public/assets/images/DeadPool-Dark.png",
+      "image": "assets/images/DeadPool-Dark.png",
       "client": "Personal Portfolio",
       "date": "2026",
       "role": "Creator & Frontend Architect",
-      "demoUrl": "https://portfolioakshay.in",
+      "demoUrl": "https://www.portfolioakshay.in/",
       "githubUrl": "https://github.com/ra901625072-boop/Portfolio",
       "description": "High-performance modular portfolio website featuring native browser View Transitions API circular theme toggle, magnetic snapping cursor, dynamic case study modal renderer, timeline scroll tracker, and 60fps canvas space backdrop.",
       "keyFeatures": [
@@ -679,8 +689,8 @@
     "ruralBeneficiariesServed": "270+"
   },
   "metadata": {
-    "schemaVersion": "1.1.0",
-    "generatedAt": "2026-12-23T09:56:00+05:30",
+    "schemaVersion": "1.2.0",
+    "generatedAt": "2026-12-25T19:55:00+05:30",
     "generatedFrom": "Portfolio Website Project Analysis & Live Source Audit (d:\\portfolio)",
     "license": "ISC",
     "author": "Akshaysinh Rajput"

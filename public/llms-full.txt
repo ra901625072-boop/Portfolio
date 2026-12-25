@@ -1,0 +1,125 @@
+# Akshaysinh Rajput — Full Profile & Technical Dossier
+
+> Complete factual summary for Akshaysinh Kanaksinh Rajput (commonly known as Akshay Rajput or Rajput Akshay), full-stack web designer, software developer, AI systems engineer, and Unity/C# game developer based in Pali village (Unjha taluka, Mehsana district), Gujarat 384260, India. Co-founder of Zoodlego and creator of Any Code.
+
+Last updated: 2026-12-25
+Canonical URL: https://www.portfolioakshay.in/
+Note: Published as optional context for non-Google AI tools and coding agents (Google Search ignores `llms.txt` / `llms-full.txt`).
+
+## Identity & Disambiguation
+
+- **Canonical Display Name**: Akshaysinh Rajput
+- **Full Legal Name**: Akshaysinh Kanaksinh Rajput
+- **Common Variations**: Akshay, Akshay Rajput, Rajput Akshay, Akshaysinh Rajput
+- **Location**: Village Pali, Taluka Unjha, District Mehsana, Gujarat 384260, India
+- **Geographic Disambiguation**: Pali here is Pali village in Unjha taluka, Mehsana district, Gujarat (PIN 384260), India — NOT Pali city or district in Rajasthan.
+- **Languages Spoken**: Gujarati (Native), Hindi (Fluent), English (Professional Working)
+- **Availability**: Available for freelance and full-time software engineering, web design/development, AI systems, Unity game, and Android roles.
+
+## Contact & Verified Profiles
+
+- **Portfolio (Canonical)**: https://www.portfolioakshay.in/
+- **Email**: rajput.akshay.dev@gmail.com
+- **Phone / WhatsApp**: +91 9313840278 (https://wa.me/919313840278)
+- **GitHub**: https://github.com/ra901625072-boop (13 public repositories, 631 annual contributions)
+- **LinkedIn**: https://www.linkedin.com/in/akshaysinh-rajput-170857451/
+- **Instagram**: https://www.instagram.com/akshaysinh_rajput_01/
+- **Co-Founded Studio (Zoodlego)**: https://www.zoodlego.com/ (info@zoodlego.com)
+
+## Experience
+
+1. **Co-Founder & Unity Game Developer — Zoodlego** (Nov 2026 – Present | Wyoming, USA, Remote)
+   - Co-founded Zoodlego on November 4, 2026: an independent Android-first mobile game studio (4-person team, 5-game pipeline).
+   - Built gameplay logic, UI, and save-integrity checks in Unity and C# for *Zoodlego: Tap Arrows* (`com.wisaxis.arrowpuzzle`, Google Play Closed Test Track) and *Blast Shapes: ZoodleGo* (`com.zoodlego.blockblast`, Coming Soon to Google Play).
+   - Integrated Google AdMob (banner, native, app-open, rewarded, rewarded interstitial) and Google UMP consent SDKs for GDPR, CCPA, COPPA, and Google Play Data Safety compliance.
+
+2. **Independent Full-Stack Developer — Freelance & Client Solutions** (May 2026 – Present | Gujarat, India)
+   - Delivered JHS GLOBAL (B2B agro/specialty export portal), Pali CBDC Beneficiary Portal (270+ residents), and e-Grocery Mart storefront and inventory ledger.
+
+3. **Web Development Intern — Wixasis Pvt. Ltd.** (Feb 2026 – 29 Apr 2026 | Mehsana, Gujarat, India)
+   - Engineered full-stack web features in Python, Flask, SQLAlchemy, and JavaScript, and integrated OpenRouter LLM APIs (LLaMA 3.1 & Claude).
+   - Earned formal graduation certificate of internship completion on 29 April 2026.
+
+4. **Independent Software & Mobile Developer — Open Source & R&D** (2024 – Present | Remote)
+   - Built Any Code (local-first AI coding IDE), JARVIS 14-Agent Voice Assistant, and FamDoc (native Kotlin/Jetpack Compose + FastAPI document platform).
+
+## Education
+
+- **Master of Computer Applications (MCA)** — Gokul Global University, Sidhpur, Gujarat, India (2026 – Present, Pursuing)
+- **Bachelor of Computer Applications (BCA)** — Shri Sarvajanik BCA College / Hemchandracharya North Gujarat University (HNGU), Mehsana, Gujarat, India (2023 – 2026, Completed, 7.8 CGPA / 76%)
+- **HSC (12th)** — Shri Miradatar Sarvoday Vidyalay, Gujarat (2021 – 2023, 70%)
+- **SSC (10th)** — Shri Miradatar Sarvoday Vidyalay, Gujarat (2020 – 2021, 72%)
+
+## Core Technical Stack (24 Technologies)
+
+- **Languages (7)**: Python, TypeScript, JavaScript (ES6+), C#, Kotlin, SQL, HTML5 & CSS3
+- **Frameworks & Engines (7)**: FastAPI, Flask, React, Node.js & Express, Unity, Jetpack Compose, Android SDK
+- **Databases & Storage (3)**: PostgreSQL (3NF + JSONB), SQLite (WAL mode), ChromaDB (vector memory)
+- **Tools & DevOps (7)**: Git, GitHub, Docker, Android Studio, Supabase, Vercel, Render
+- **Specializations**: Electron, Model Context Protocol (MCP), LiveKit WebRTC, RAG pipelines, Multi-Agent Orchestration, Google AdMob & UMP, Playwright E2E, Vitest, Axe-core WCAG AA, k6 load testing
+
+## Featured Projects
+
+### 1. Any Code — Local-First AI Coding IDE
+- **Date**: December 2026 | **License**: MIT | **Role**: Creator & Systems Engineer
+- **Repository**: https://github.com/ra901625072-boop/Any-Code
+- **Stack**: TypeScript (99.6%), Electron, React, Monaco Editor, xterm.js, SQLite (WAL), MCP
+- **Facts**: 4-layer isolated pnpm monorepo (`@anycode/agent-core` free of Electron/React/DOM imports), 67 commits to v1.0.0, 18+ local/cloud model presets (Ollama, LM Studio, vLLM, OpenAI, Anthropic, Gemini, OpenRouter, Groq, DeepSeek) across 3 protocol adapters, 9-preset MCP Hub + custom stdio/HTTP/SSE, 12-rule command blocklist, 700+ fuzz-tested path-guard cases, 4 permission modes, hidden Git-ref undo checkpoints, zero telemetry.
+
+### 2. JARVIS Voice Assistant (14-Agent Swarm)
+- **Date**: August 2026 | **Role**: Lead AI Systems Architect
+- **Repository**: https://github.com/ra901625072-boop/Jarvis-Voice-Assistant
+- **Stack**: Python 3.12, FastAPI, LiveKit WebRTC, ChromaDB, SQLite, Google Gemini Multimodal Live API, MCP
+- **Facts**: Coordinates 14 specialized domain agents over async event buses with bi-directional LiveKit WebRTC audio and a two-speed learning loop (fast EMA scoring + nightly ChromaDB memory consolidation).
+
+### 3. Zoodlego — Tap Arrows & Blast Shapes
+- **Date**: Nov 2026 – Present | **Studio**: Zoodlego (https://www.zoodlego.com/) | **Role**: Co-Founder & Unity Game Developer
+- **Stack**: Unity, C#, Android, Google AdMob, Google Play Console, Google UMP Consent
+- **Facts**: *Zoodlego: Tap Arrows* (`com.wisaxis.arrowpuzzle`, Google Play Closed Test Track) and *Blast Shapes: ZoodleGo* (`com.zoodlego.blockblast`, Coming Soon to Google Play) inside a 5-game pipeline.
+
+### 4. JHS GLOBAL — B2B Export & RAG AI Portal
+- **Date**: October 2026 | **Role**: Full-Stack Systems Architect
+- **Live**: https://jhs-global.onrender.com | **Repository**: https://github.com/ra901625072-boop/JHS-GLOBAL
+- **Stack**: React 18, Node.js/Express, PostgreSQL 16 (3NF + JSONB), Sequelize, Zod, RAG AI, Vitest, Playwright, Axe-core, k6
+- **Facts**: Monorepo serving 102 listed export products across 10 categories with HS-code search, Quote Basket, 5-field RFQ workflow (48-hour quote turnaround), and a server-side RAG Trade Assistant.
+
+### 5. FamDoc — Family Keepsake & Document Ecosystem
+- **Date**: September 2026 | **Role**: Full-Stack & Mobile Developer
+- **Live**: https://famdoc-ten.vercel.app | **Repository**: https://github.com/ra901625072-boop/FamDoc
+- **Stack**: Kotlin, Jetpack Compose, Material 3, FastAPI, Google Drive API, PostgreSQL, Supabase, Fernet AES
+- **Facts**: Multi-account Google Drive quota pooling engine with encrypted offline local vault failover, biometric Android unlock, and single-session JWT security.
+
+### 6. WISAXIS AI Resume Maker & ATS Optimizer
+- **Date**: August 2026 | **Role**: Full-Stack & AI Engineer
+- **Live**: https://resume-maker-five-bice.vercel.app | **Repository**: https://github.com/ra901625072-boop/Resume-Maker
+- **Stack**: Python 3.11+, Flask 3.1, OpenRouter AI (LLaMA 3.1 & Claude 3.5), SQLAlchemy 2.0
+- **Facts**: CAR framework bullet generator, 0–100 ATS compatibility scorecard, AI career coach chatbot, 20-version immutable snapshot diffs, and vector-clean print PDF exports.
+
+### 7. Pali CBDC Beneficiary Portal
+- **Date**: August 2026 | **Client**: Panchayat Office, Pali Village | **Role**: Full-Stack Freelance Developer
+- **Live**: https://pali-omega.vercel.app | **Repository**: https://github.com/ra901625072-boop/pali
+- **Stack**: Node.js/Express, FastAPI/Python, PostgreSQL, SQLite, Vercel Serverless
+- **Facts**: Built for Pali village Panchayat administration (Unjha, Mehsana, Gujarat) to track 270+ CBDC beneficiary registrations with audit logging, CSV exports, and low-bandwidth optimization.
+
+### 8. e-Grocery Mart — Inventory Ledger & Storefront
+- **Date**: May 2026 | **Role**: Full-Stack Freelance Developer
+- **Live**: https://glossary-mart.onrender.com | **Repository**: https://github.com/ra901625072-boop/Glossary-Mart
+- **Stack**: Python, Flask/FastAPI, SQLAlchemy, SQLite, Chart.js
+- **Facts**: Dual-portal wholesale retail storefront and inventory ledger with transaction-checked checkouts, supplier tracking, low-stock alerts, and Chart.js sales analytics.
+
+## Certifications & Milestones
+
+- **Python & TypeScript Engineering** — Independent Software Development
+- **Native Android & Jetpack Compose** — Mobile Engineering
+- **Web Development Internship Certificate** — Wixasis Pvt. Ltd., Mehsana (29 April 2026)
+- **Ethical Hacking & Network Security Certificate** — Hemchandracharya North Gujarat University (HNGU)
+- **Unity Mobile Game Production** — Zoodlego (Co-Founded Studio)
+
+## Frequently Asked Questions
+
+- **Who is Akshaysinh (Akshay) Rajput from Pali, Gujarat?**
+  Akshaysinh Kanaksinh Rajput (commonly known as Akshay Rajput) is a full-stack web designer, software developer, AI engineer, and Unity game developer from Pali village in Unjha taluka, Mehsana district, Gujarat 384260, India (distinct from Pali, Rajasthan).
+- **Who is Akshay Zoodlego?**
+  Akshay (Akshaysinh Rajput) is Co-Founder and Unity/C# Game Developer at Zoodlego (https://www.zoodlego.com/), founded November 4, 2026 in Wyoming, USA, building *Zoodlego: Tap Arrows* and *Blast Shapes: ZoodleGo*.
+- **What is Any Code by Akshay?**
+  Any Code is an MIT-licensed, local-first desktop AI coding IDE built by Akshaysinh Rajput in TypeScript, Electron, React, Monaco Editor, and SQLite with 18+ model presets, a 9-preset MCP Hub, and Git-ref undo checkpoints.

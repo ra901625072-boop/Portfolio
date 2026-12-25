@@ -588,7 +588,8 @@ body.light-mode .avatar-card-overlay {
   letter-spacing: 0.02em;
 }
 
-.hero-floating-badge h4 {
+.hero-floating-badge h4,
+.hero-floating-badge .badge-title {
   font-family: var(--font-heading);
   font-size: 1.15rem;
   font-weight: 700;
@@ -3244,11 +3245,13 @@ footer {
     height: 17px;
   }
 
-  .hero-floating-badge h4 {
+  .hero-floating-badge h4,
+  .hero-floating-badge .badge-title {
     font-size: 0.98rem;
   }
 
   .badge-2 h4,
+  .badge-2 .badge-title,
   .badge-3 h4 {
     font-size: 0.9rem;
   }
@@ -5031,6 +5034,99 @@ body.light-mode textarea:-webkit-autofill:focus {
   -webkit-box-shadow: 0 0 0px 1000px #ffffff inset !important;
   box-shadow: 0 0 0px 1000px #ffffff inset !important;
   transition: background-color 5000s ease-in-out 0s;
+}
+
+/* --- QUICK FACTS & FAQ SECTION --- */
+.faq-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.faq-card {
+  padding: 1.65rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.faq-question {
+  font-family: var(--font-heading);
+  font-size: 1.08rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.faq-answer {
+  font-size: 0.94rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.faq-answer a {
+  color: var(--color-primary-light);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.faq-answer a:hover {
+  color: var(--text-primary);
+}
+
+body.light-mode .faq-answer a {
+  color: var(--color-primary);
+}
+
+.faq-meta-updated {
+  margin-top: 1.75rem;
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.project-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 0.65rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--color-primary-light);
+  text-decoration: none;
+}
+
+.project-card-link:hover {
+  text-decoration: underline;
+}
+
+body.light-mode .project-card-link {
+  color: var(--color-primary);
+}
+
+.footer-nap {
+  margin-top: 0.35rem;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.footer-nap a {
+  color: var(--text-secondary);
+  text-decoration: none;
+}
+
+.footer-nap a:hover {
+  color: var(--color-primary-light);
+  text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+  .faq-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 
