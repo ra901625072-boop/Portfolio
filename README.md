@@ -1,103 +1,74 @@
-﻿<div align="center">
+﻿# Akshaysinh Rajput — Developer Portfolio
 
-# ✨ Akshaysinh Rajput — Developer Portfolio Website
+Official portfolio website of **Akshaysinh Kanaksinh Rajput** (commonly known as **Akshay Rajput**), a full-stack web designer, software developer, AI systems engineer, and Unity/C# game developer based in **Pali village, Unjha taluka, Mehsana district, Gujarat 384260, India** (distinct from Pali, Rajasthan). Co-founder of [Zoodlego](https://www.zoodlego.com/) and creator of [Any Code](https://github.com/ra901625072-boop/Any-Code).
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Live_Site-portfolioakshay.in-9333ea?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Site" />
-  <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/CSS3_Animations-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-</p>
+Live site: **[https://www.portfolioakshay.in/](https://www.portfolioakshay.in/)**
 
-<p align="center">
-  <b>Modern, High-Performance Personal Portfolio with Circular View Transitions, Magnetic Cursor, Dynamic Case Studies, and Timeline Scroll Tracking</b>
-</p>
+![Akshaysinh Rajput — Full-Stack, Web, AI & Unity Game Developer](public/assets/images/og-image.png)
 
-<p align="center">
-  <a href="https://portfolioakshay.in">
-    <img src="https://raw.githubusercontent.com/ra901625072-boop/Portfolio/main/public/assets/images/DeadPool-Dark.png" alt="Portfolio Dark Mode" width="85%" style="border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);" />
-  </a>
-</p>
+## Featured Projects
 
-</div>
+| Project | Stack | Links |
+|---|---|---|
+| **Any Code — Local-First AI Coding IDE** | TypeScript, Electron, React, Monaco, SQLite, MCP | [GitHub](https://github.com/ra901625072-boop/Any-Code) |
+| **JARVIS 14-Agent Voice Assistant** | Python, LiveKit WebRTC, ChromaDB, FastAPI | [GitHub](https://github.com/ra901625072-boop/Jarvis-Voice-Assistant) |
+| **Zoodlego — Tap Arrows & Blast Shapes** | Unity, C#, Android, AdMob, Google UMP | [Studio](https://www.zoodlego.com/) |
+| **JHS GLOBAL (B2B Export Portal)** | React 18, Node.js, Express, PostgreSQL 16, RAG | [Live](https://jhs-global.onrender.com) · [GitHub](https://github.com/ra901625072-boop/JHS-GLOBAL) |
+| **FamDoc** | Kotlin, Jetpack Compose, FastAPI, Google Drive API | [Live](https://famdoc-ten.vercel.app) · [GitHub](https://github.com/ra901625072-boop/FamDoc) |
+| **WISAXIS AI Resume Maker & ATS Optimizer** | Python, Flask, OpenRouter AI, SQLAlchemy | [Live](https://resume-maker-five-bice.vercel.app) · [GitHub](https://github.com/ra901625072-boop/Resume-Maker) |
+| **Pali CBDC Beneficiary Portal** | Node.js, Express, Vercel Serverless | [Live](https://pali-omega.vercel.app) · [GitHub](https://github.com/ra901625072-boop/pali) |
+| **e-Grocery Mart** | Python, Flask, SQLAlchemy, SQLite, Chart.js | [Live](https://glossary-mart.onrender.com) · [GitHub](https://github.com/ra901625072-boop/Glossary-Mart) |
 
----
+## Design & Technical Highlights
 
-## 🌟 Live Demo
+- **Swiss Editorial Design System**: Matte warm carbon dark theme (`#0e0e0d`) and archival paper light theme (`#f5f3ee`), `Archivo` / `IBM Plex Sans` / `IBM Plex Mono` typography, `1px` hairline layout grids, and WCAG AA+ verified contrast across both themes.
+- **Static-First SEO, AEO & GEO**: All primary content, project entries, credentials, and FAQ answers are rendered directly in initial HTML (`index.html`), paired with a connected Schema.org `@graph` (`WebSite`, `ProfilePage`, `Person`, `Organization`, `SoftwareApplication`, `VideoGame`, `SoftwareSourceCode`, `WebApplication`, `ItemList`), `robots.txt` with explicit search vs. training crawler policies, `sitemap.xml`, `llms.txt`, `llms-full.txt`, and `index.md`.
+- **Accessibility & Performance**: Roving `tabindex` keyboard tabs, `Escape`-dismissible modal/drawer with focus restoration, `aria-describedby`/`aria-invalid` inline validation, `prefers-reduced-motion` support, and lightweight Vite production output (`dist/assets/index.css` ~36 kB / ~7 kB gzipped).
+- **Security Headers**: Strict CSP, HSTS (`max-age=63072000; includeSubDomains`), `X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy`, and `Permissions-Policy` configured in `vercel.json`.
 
-Visit the live production website: **[portfolioakshay.in](https://portfolioakshay.in)**
+## Repository Structure
 
----
-
-## ✨ Core Interactive Features
-
-- 🌗 **Circular View Transitions Theme Swap:** Seamless circular expansion animation on toggling Light and Dark themes utilizing the native browser View Transitions API with CSS fallbacks.
-- 🧲 **Magnetic Snapping Cursor:** Custom smooth mouse follower and dot that snaps magnetically to interactive buttons, social links, and call-to-actions.
-- 📑 **Dynamic Case Study Modal:** Modular project filtering and detailed pop-up case study views rendered dynamically from decoupled data modules (`projects-data.js`).
-- ⏱️ **Timeline Progress Scroller:** An interactive vertical progress bar tracking real-time scroll depth in the Professional Journey timeline, illuminating checkpoints as they intersect the viewport.
-- 📬 **Asynchronous Contact Form:** Integrated asynchronous form dispatch and metric visitor analytics.
-
----
-
-## 📁 Repository Structure
-
-```
+```text
 portfolio/
 ├── assets/
 │   ├── css/
-│   │   ├── main.css              # Global tokens, HSL color variables, typography, layout grid
-│   │   └── sections.css          # Section-specific styles (hero, about, projects, contact)
-│   ├── docs/                     # Downloadable interactive and printable CV formats
-│   ├── images/                   # Optimized project visual screenshots
+│   │   ├── main.css              # Design tokens, typography, buttons, reduced-motion rules
+│   │   └── sections.css          # Editorial section layouts, matrices, modal, drawer, forms
 │   └── js/
 │       ├── data/
-│       │   └── projects-data.js  # Project & milestone metadata records
+│       │   └── projects-data.js  # Project case studies & milestones data
 │       ├── modules/
-│       │   ├── animations.js     # Timeline scroll observer & cursor physics
-│       │   └── projects.js       # Dynamic portfolio filter & modal logic
-│       └── app.js                # Core entry point bootstrapping modules
-├── public/                       # Static public distribution assets
-├── index.html                    # Semantic HTML5 root structure
-├── vite.config.js                # Vite bundling & development server configuration
-└── package.json                  # Node.js developer dependencies & scripts
+│       │   ├── animations.js     # Subtle GSAP scroll reveals & counters
+│       │   └── projects.js       # Editorial project grid, filters, accessible modal
+│       └── app.js                # Navigation, theme toggle, tabs, form validation, Lenis
+├── public/
+│   ├── assets/                   # Optimized images (.webp + fallbacks) & resume HTML/PDF
+│   ├── index.md                  # Markdown summary for agentic discovery
+│   ├── llms.txt                  # Concise summary (optional non-Google AI context)
+│   ├── llms-full.txt             # Full structured dossier (optional non-Google AI context)
+│   ├── robots.txt                # Search, AI search citability & training policies
+│   └── sitemap.xml               # XML sitemap for canonical URL
+├── index.html                    # Semantic HTML5 entry & JSON-LD @graph
+├── vercel.json                   # Security headers & MIME rules
+└── vite.config.js                # Vite build configuration
 ```
 
----
+## Local Development
 
-## 🚀 Local Development Setup
-
-### 1. Prerequisites
-- [Node.js](https://nodejs.org/) (v18+)
-- `npm`
-
-### 2. Installation
 ```bash
-# Clone the repository
 git clone https://github.com/ra901625072-boop/Portfolio.git
 cd Portfolio
-
-# Install dependencies
 npm install
+npm run dev      # Start local dev server
+npm run build    # Build production bundle into dist/
+npm run preview  # Preview dist/ locally
 ```
 
-### 3. Start Development Server
-```bash
-npm run dev
-```
-Open `http://localhost:5173` to view the site with Hot Module Replacement (HMR).
+## Contact
 
-### 4. Production Build
-```bash
-npm run build
-```
-Generates optimized static HTML, CSS, and JS bundles inside the `dist/` directory.
-
----
-
-## 👨‍💻 Author
-
-**Akshaysinh Rajput**
-- 🌐 Portfolio: [portfolioakshay.in](https://portfolioakshay.in)
-- 💼 LinkedIn: [Akshaysinh Rajput](https://www.linkedin.com/in/akshaysinh-rajput-170857451/)
-- 🐙 GitHub: [@ra901625072-boop](https://github.com/ra901625072-boop)
+- **Portfolio**: [https://www.portfolioakshay.in/](https://www.portfolioakshay.in/)
+- **Email**: [rajput.akshay.dev@gmail.com](mailto:rajput.akshay.dev@gmail.com)
+- **Phone / WhatsApp**: [+91 9313840278](https://wa.me/919313840278)
+- **LinkedIn**: [akshaysinh-rajput-170857451](https://www.linkedin.com/in/akshaysinh-rajput-170857451/)
+- **GitHub**: [@ra901625072-boop](https://github.com/ra901625072-boop)
+- **Instagram**: [@akshaysinh_rajput_01](https://www.instagram.com/akshaysinh_rajput_01/)

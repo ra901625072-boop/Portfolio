@@ -2,7 +2,7 @@
 
 > Complete factual summary for Akshaysinh Kanaksinh Rajput (commonly known as Akshay Rajput or Rajput Akshay), full-stack web designer, software developer, AI systems engineer, and Unity/C# game developer based in Pali village (Unjha taluka, Mehsana district), Gujarat 384260, India. Co-founder of Zoodlego and creator of Any Code.
 
-Last updated: 2026-12-25
+Last updated: 2026-12-26
 Canonical URL: https://www.portfolioakshay.in/
 Note: Published as optional context for non-Google AI tools and coding agents (Google Search ignores `llms.txt` / `llms-full.txt`).
 

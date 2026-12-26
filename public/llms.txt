@@ -1,34 +1,26 @@
 # Akshaysinh Rajput — Portfolio
 
-> Official portfolio of Akshaysinh Kanaksinh Rajput (commonly known as Akshay Rajput or Rajput Akshay), a full-stack web designer, software developer, AI systems engineer, and Unity/C# mobile game developer based in Pali village (Unjha taluka, Mehsana district), Gujarat 384260, India. Co-founder of Zoodlego and creator of Any Code.
+> Official portfolio of Akshaysinh Kanaksinh Rajput (commonly known as Akshay Rajput or Rajput Akshay), a full-stack web designer, software developer, AI systems engineer, and Unity/C# mobile game developer based in Pali village (Unjha taluka, Mehsana district), Gujarat 384260, India (distinct from Pali, Rajasthan). Co-founder of Zoodlego and creator of Any Code.
 
-Note: This file is provided as a concise factual summary for non-Google AI tools and coding agents (Google Search does not use `llms.txt`).
+Roles: Full-Stack Developer, Web Designer & Web Developer, AI Systems Developer, Unity/C# Game Developer, Native Android Developer (Kotlin & Jetpack Compose), Co-Founder at Zoodlego. Education: MCA (2026–Present, pursuing) at Gokul Global University, Sidhpur; BCA (2023–2026, 7.8 CGPA / 76%) from Shri Sarvajanik BCA College / HNGU, Mehsana. Contact: rajput.akshay.dev@gmail.com | +91 9313840278. Last updated: 2026-12-26. Optional context file for non-Google AI tools and coding agents (Google Search ignores `llms.txt`).
 
 ## Primary Pages & Profiles
 
-- [Portfolio Home](https://www.portfolioakshay.in/): Canonical portfolio covering biography, services, 24 core technologies, experience, 8 featured projects, certifications, FAQ, and contact details.
-- [Full Machine-Readable Dossier](https://www.portfolioakshay.in/llms-full.txt): Complete structured facts covering Akshaysinh Rajput's education, work history, projects, Zoodlego games, skills, and FAQs.
+- [Portfolio Home](https://www.portfolioakshay.in/): Canonical portfolio covering biography, capabilities, 24 core technologies, experience, 8 featured projects, credentials, FAQ, and contact details.
+- [Markdown Portfolio Summary](https://www.portfolioakshay.in/index.md): Content-equivalent Markdown representation of the portfolio homepage.
+- [Full Machine-Readable Dossier](https://www.portfolioakshay.in/llms-full.txt): Complete structured facts covering education, work history, projects, Zoodlego games, skills, and FAQs.
 - [GitHub Profile](https://github.com/ra901625072-boop): 13 public repositories including Any Code, JARVIS Voice Assistant, JHS GLOBAL, FamDoc, Resume Maker, Pali CBDC Portal, and Glossary-Mart.
 - [LinkedIn Profile](https://www.linkedin.com/in/akshaysinh-rajput-170857451/): Professional profile for Akshaysinh Rajput.
-- [Instagram Profile](https://www.instagram.com/akshaysinh_rajput_01/): @akshaysinh_rajput_01.
-- [Zoodlego Studio](https://www.zoodlego.com/): Co-founded independent Android-first mobile game studio (founded November 4, 2026; Wyoming, USA).
+- [Instagram Profile](https://www.instagram.com/akshaysinh_rajput_01/): Social profile @akshaysinh_rajput_01.
+- [WhatsApp Contact](https://wa.me/919313840278): Direct WhatsApp message link (+91 9313840278).
 
 ## Flagship Projects
 
 - [Any Code — Local-First AI Coding IDE](https://github.com/ra901625072-boop/Any-Code): MIT-licensed desktop AI coding IDE built in TypeScript, Electron, React, Monaco Editor, and SQLite with 18+ local/cloud model presets, 3 protocol adapters, a 9-preset MCP Hub, and Git-ref undo checkpoints.
-- [Zoodlego: Tap Arrows & Blast Shapes: ZoodleGo](https://www.zoodlego.com/): Touch-first Android puzzle games built in Unity and C# with Google AdMob and UMP consent compliance.
+- [Zoodlego: Tap Arrows & Blast Shapes: ZoodleGo](https://www.zoodlego.com/): Co-founded independent Android-first mobile game studio (founded November 4, 2026; Wyoming, USA) shipping Unity and C# puzzle games with Google AdMob and UMP consent compliance.
 - [JARVIS Voice Assistant (14-Agent Swarm)](https://github.com/ra901625072-boop/Jarvis-Voice-Assistant): Real-time voice AI assistant using Python, FastAPI, LiveKit WebRTC, ChromaDB vector memory, and MCP tools.
 - [JHS GLOBAL B2B Export Portal](https://jhs-global.onrender.com): Full-stack React 18, Node.js/Express, and PostgreSQL 16 (3NF + JSONB) B2B export monorepo serving 102 products across 10 categories with a server-side RAG AI trade assistant.
 - [FamDoc](https://famdoc-ten.vercel.app): Family document management ecosystem with native Kotlin/Jetpack Compose Android app, FastAPI backend, and multi-account Google Drive storage pooling.
 - [WISAXIS AI Resume Maker & ATS Optimizer](https://resume-maker-five-bice.vercel.app): Python/Flask AI SaaS using OpenRouter LLMs (LLaMA 3.1 & Claude 3.5), CAR framework bullets, and real-time ATS scoring.
 - [Pali CBDC Beneficiary Portal](https://pali-omega.vercel.app): Localized village Panchayat portal serving 270+ residents in Pali, Unjha, Mehsana, Gujarat.
 - [e-Grocery Mart](https://glossary-mart.onrender.com): Dual-portal retail storefront and inventory ledger built with Python, Flask/FastAPI, SQLAlchemy, SQLite, and Chart.js.
-
-## Quick Facts
-
-- **Full Name**: Akshaysinh Kanaksinh Rajput (also known as Akshay, Akshay Rajput, Rajput Akshay, Akshaysinh Rajput)
-- **Location**: Pali, Unjha, Mehsana, Gujarat 384260, India (distinct from Pali, Rajasthan)
-- **Roles**: Full-Stack Developer, Web Designer & Web Developer, AI Systems Developer, Unity/C# Game Developer, Native Android Developer (Kotlin & Jetpack Compose), Co-Founder at Zoodlego
-- **Education**: MCA (2026–Present, pursuing) at Gokul Global University, Sidhpur; BCA (2023–2026, 7.8 CGPA / 76%) from Shri Sarvajanik BCA College / HNGU, Mehsana
-- **Contact**: rajput.akshay.dev@gmail.com | +91 9313840278 | https://wa.me/919313840278
-- **Last Updated**: 2026-12-25
