@@ -299,6 +299,11 @@ body.light-mode .theme-toggle-btn .moon-icon {
   justify-self: end;
 }
 
+.hero-avatar-frame {
+  margin: 0;
+  width: 100%;
+}
+
 .hero-avatar-card {
   width: 100%;
   aspect-ratio: 1 / 1;
@@ -307,6 +312,14 @@ body.light-mode .theme-toggle-btn .moon-icon {
   border: 1px solid var(--border-light);
   background-color: var(--bg-surface);
   margin: 0;
+}
+
+.hero-portrait-caption {
+  font-family: var(--font-mono);
+  font-size: var(--text-micro);
+  color: var(--text-muted);
+  letter-spacing: 0.02em;
+  margin-top: 0.65rem;
 }
 
 .hero-avatar-card picture {

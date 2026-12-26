@@ -1,7 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.portfolioakshay.in/</loc>
     <lastmod>2026-12-26</lastmod>
+    <image:image>
+      <image:loc>https://www.portfolioakshay.in/assets/images/akshaysinh-rajput-portrait.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.portfolioakshay.in/assets/images/og-image.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.portfolioakshay.in/assets/images/any-code.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.portfolioakshay.in/assets/images/multi-agent-automation.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.portfolioakshay.in/assets/images/zoodlego-games.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.portfolioakshay.in/assets/images/jhs-global.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.portfolioakshay.in/assets/images/famdoc.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.portfolioakshay.in/assets/images/resume-maker.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.portfolioakshay.in/assets/images/cbdc-pali.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.portfolioakshay.in/assets/images/e-grossary.png</image:loc>
+    </image:image>
   </url>
 </urlset>
