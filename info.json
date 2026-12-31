@@ -56,7 +56,7 @@
     },
     "zoodlego": {
       "name": "Zoodlego",
-      "url": "https://www.zoodlego.com/"
+      "url": "https://zoodlego.com/"
     },
     "whatsapp": {
       "display": "+91 9313840278",
@@ -126,12 +126,19 @@
       "employmentType": "Co-Founder / Studio",
       "period": "Nov 2026 - Present",
       "location": "Wyoming, USA (Remote)",
-      "description": "Building Android puzzle games in Unity and C# at Zoodlego (founded November 4, 2026), an Android-first independent game studio with a 4-person team and a 5-game pipeline.",
+      "description": "Building Android puzzle games in Unity and C# at Zoodlego (founded November 4, 2026), an Android-first independent game studio with a 4-person team, 4 games live on Google Play, and 1 in development.",
       "achievements": [
-        "Built gameplay logic, UI, and save-integrity checks in Unity and C# for Zoodlego: Tap Arrows (com.wisaxis.arrowpuzzle, Google Play Closed Test Track) and Blast Shapes: ZoodleGo (com.zoodlego.blockblast, Unity PlayerPrefs).",
-        "Integrated Google AdMob (banner, native, app-open, rewarded, rewarded interstitial) and Google UMP consent SDKs across 2 Android builds for GDPR, CCPA, COPPA, and Play Data Safety compliance."
+        "Built gameplay logic, UI, and save-integrity checks in Unity and C# for Zoodlego: Tap Arrows (com.wisaxis.arrowpuzzle, live on Google Play) and Blast Shapes: ZoodleGo (com.zoodlego.blockblast, live on Google Play).",
+        "Integrated Google AdMob (banner, native, app-open, rewarded, rewarded interstitial) and Google UMP consent SDKs across both Android builds for GDPR, CCPA, COPPA, and Play Data Safety compliance."
       ],
-      "technologies": ["Unity", "C#", "Android", "Google AdMob", "Google Play Console", "UMP Consent"]
+      "technologies": [
+        "Unity",
+        "C#",
+        "Android",
+        "Google AdMob",
+        "Google Play Console",
+        "UMP Consent"
+      ]
     },
     {
       "role": "Independent Full-Stack Developer",
@@ -141,11 +148,23 @@
       "location": "Gujarat, India",
       "description": "Building full-stack web applications and client platforms across export trade, civic administration, and wholesale retail.",
       "achievements": [
-        "Built JHS GLOBAL: full-stack B2B export monorepo with React 18, Node.js/Express, PostgreSQL 16 (3NF + JSONB) serving 102 listed products across 10 categories with HS-code search, quote basket, RAG trade assistant, and Vitest/Playwright checks.",
-        "Built the Pali CBDC Beneficiary Portal for village Panchayat administration with status lookup, audit logs, and CSV exports for 270+ residents.",
-        "Built e-Grocery Mart storefront and inventory ledger in Python (FastAPI, SQLAlchemy, SQLite) with Chart.js sales views, supplier tracking, and low-stock alerts."
+        "Built JHS GLOBAL: full-stack B2B export monorepo with React 18, Node.js/Express, PostgreSQL 16 (3NF + JSONB) serving 104 live products across 10 categories with HS-code search, quote basket, RAG trade assistant, and Vitest/Playwright checks.",
+        "Built the Pali CBDC Beneficiary Portal using Node.js, Express, and Vercel Serverless with structured JSON storage, audit logs, and exports for 270 residents.",
+        "Built e-Grocery Mart storefront and inventory ERP in Python (Flask 3.0, Flask-SQLAlchemy, SQLite) with Chart.js sales views, ReportLab PDF invoices, and low-stock alerts."
       ],
-      "technologies": ["React", "TypeScript", "Node.js", "Express", "FastAPI", "Flask", "Python", "PostgreSQL", "SQLite", "Render", "Vercel"]
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "FastAPI",
+        "Flask",
+        "Python",
+        "PostgreSQL",
+        "SQLite",
+        "Render",
+        "Vercel"
+      ]
     },
     {
       "role": "Web Development Intern",
@@ -156,10 +175,19 @@
       "description": "Completed an intensive web engineering internship developing end-to-end web modules, RESTful API endpoints, and AI integrations in collaborative production workflows.",
       "achievements": [
         "Engineered full-stack features using Python, Flask, and JavaScript under senior mentorship.",
-        "Integrated AI LLM APIs (OpenRouter LLaMA & Claude) into live web applications.",
+        "Integrated AI LLM APIs (OpenRouter multi-tier fallback routing) into live web applications.",
         "Earned formal graduation certification of internship completion on 29 April 2026."
       ],
-      "technologies": ["Python", "Flask", "SQLAlchemy", "OpenRouter AI", "REST APIs", "JavaScript", "HTML5", "CSS3"]
+      "technologies": [
+        "Python",
+        "Flask",
+        "SQLAlchemy",
+        "OpenRouter AI",
+        "REST APIs",
+        "JavaScript",
+        "HTML5",
+        "CSS3"
+      ]
     },
     {
       "role": "Independent Software & Mobile Developer",
@@ -172,7 +200,15 @@
         "Engineered JARVIS: real-time voice assistant with 14-agent swarm orchestration, LiveKit WebRTC, and ChromaDB vector memory.",
         "Created FamDoc: native Jetpack Compose mobile app with multi-account Google Drive storage pooling and local offline vault failover."
       ],
-      "technologies": ["Kotlin", "Jetpack Compose", "FastAPI", "LiveKit WebRTC", "ChromaDB", "Google Drive API", "Docker"]
+      "technologies": [
+        "Kotlin",
+        "Jetpack Compose",
+        "FastAPI",
+        "LiveKit WebRTC",
+        "ChromaDB",
+        "Google Drive API",
+        "Docker"
+      ]
     }
   ],
   "servicesOffered": [
@@ -336,7 +372,7 @@
         },
         {
           "name": "LLM API Integrations",
-          "description": "Google Gemini Multimodal Live API, OpenRouter (Meta LLaMA 3.1 70B, Anthropic Claude 3.5 Sonnet, GPT-4o)."
+          "description": "Google GenAI API and OpenRouter multi-tier fallback routing across cloud and open-weight models."
         },
         {
           "name": "ATS Resume Scoring Engine",
@@ -394,106 +430,104 @@
   },
   "projects": [
     {
+      "id": 2,
+      "title": "Zoodlego — Tap Arrows & Blast Shapes",
+      "slug": "zoodlego-puzzle-games",
+      "category": "game-mobile",
+      "tags": [
+        "Unity",
+        "C#",
+        "Android",
+        "Google AdMob",
+        "Google Play Console",
+        "Google UMP"
+      ],
+      "image": "assets/images/zoodlego-logo-card.png",
+      "client": "Zoodlego (Co-Founded Studio)",
+      "date": "Nov 2026 - Present",
+      "role": "Co-Founder & Unity Game Developer",
+      "demoUrl": "https://zoodlego.com/",
+      "githubUrl": null,
+      "description": "Touch-first Android puzzle games built in Unity and C# and published live on Google Play at Zoodlego (founded Nov 4, 2026; Wyoming, USA): Tap Arrows and Blast Shapes inside a studio lineup of 4 live games and 1 in development.",
+      "keyFeatures": [
+        "Zoodlego: Tap Arrows (com.wisaxis.arrowpuzzle, live on Google Play): 100 handcrafted directional path puzzles, local save integrity checks, and In-App Review",
+        "Blast Shapes: ZoodleGo (com.zoodlego.blockblast, live on Google Play): 10x10 block puzzle with 100 levels, Endless mode, smart hints, combos, unlockable skins, and Unity PlayerPrefs persistence",
+        "Monetization & Compliance: Google AdMob (banner, native, app-open, rewarded, rewarded interstitial) and Google UMP consent for GDPR/CCPA/COPPA/Data Safety"
+      ],
+      "problemSolved": "Delivers responsive, offline-capable touch-first puzzle gameplay with compliant AdMob monetization live on Google Play.",
+      "deliverables": [
+        "Zoodlego: Tap Arrows live on Google Play",
+        "Blast Shapes: ZoodleGo live on Google Play",
+        "Privacy policy and Play Data Safety compliance across studio lineup"
+      ]
+    },
+    {
+      "id": 1,
+      "title": "JARVIS: 14 Agents (Voice Assistant Swarm)",
+      "slug": "jarvis-voice-assistant",
+      "category": "python-ai",
+      "tags": [
+        "Python 3.12",
+        "FastAPI",
+        "LiveKit WebRTC",
+        "Multi-Agent System",
+        "ChromaDB",
+        "SQLite",
+        "Google GenAI",
+        "MCP"
+      ],
+      "image": "assets/images/multi-agent-automation.jpg",
+      "client": "Personal Project / Open Source",
+      "date": "Jun – Sep 2026",
+      "role": "Lead AI Systems Architect",
+      "demoUrl": "https://github.com/ra901625072-boop/Jarvis-Voice-Assistant",
+      "githubUrl": "https://github.com/ra901625072-boop/Jarvis-Voice-Assistant",
+      "description": "Real-time, voice-first AI assistant (91.3% Python, 18 commits) coordinating 14 specialized agents over LiveKit WebRTC audio streaming with a two-speed learning loop backed by SQLite and ChromaDB vector memory.",
+      "keyFeatures": [
+        "14 specialized domain agents (Supervisor, Coordinator, Planning, Execution, Verification, Recovery, Memory, Browser, Coding, Debugging, Integration, Vision, Interaction, Language)",
+        "Bi-directional WebRTC audio streaming through LiveKit (livekit-agents) with Google GenAI",
+        "Two-speed learning loop: Fast loop (instant EMA capability scoring) + Nightly slow loop (ChromaDB memory consolidation & stale rule purging)",
+        "Self-healing recovery agent diagnosing code and system errors with automated verification",
+        "Model Context Protocol (MCP) tool integration"
+      ],
+      "problemSolved": "Standard conversational LLM assistants suffer from sluggish HTTP audio polling, inability to reliably orchestrate multi-step tool workflows, and loss of behavioral memory across sessions.",
+      "deliverables": [
+        "Multi-agent asynchronous event bus architecture in Python",
+        "Low-latency real-time voice pipeline using LiveKit and Google GenAI",
+        "Persistent semantic memory indexing with ChromaDB and smoke/E2E test scripts"
+      ]
+    },
+    {
       "id": 8,
       "title": "Any Code — Local-First AI Coding IDE",
       "slug": "any-code",
       "category": "python-ai",
-      "tags": ["TypeScript", "Electron", "React", "Monaco Editor", "SQLite", "MCP"],
+      "tags": [
+        "TypeScript",
+        "Electron",
+        "React",
+        "Monaco Editor",
+        "SQLite",
+        "MCP"
+      ],
       "image": "assets/images/any-code.png",
       "client": "Open Source (MIT License)",
-      "date": "December 2026",
+      "date": "Dec 2026",
       "role": "Creator & Systems Engineer",
       "demoUrl": "https://github.com/ra901625072-boop/Any-Code",
       "githubUrl": "https://github.com/ra901625072-boop/Any-Code",
-      "description": "Open-source local-first desktop AI coding IDE and agent uniting 18+ local and cloud model presets across 3 protocol adapters, a 9-preset MCP Hub, and Git-ref undo checkpoints with zero telemetry.",
+      "description": "MIT-licensed local-first desktop AI coding IDE and agent uniting 18+ local and cloud model presets across 3 protocol adapters, a 9-preset MCP Hub, and Git-ref undo checkpoints with zero telemetry.",
       "keyFeatures": [
-        "4-layer isolated pnpm TypeScript monorepo (99.6% TypeScript, 67 commits to v1.0.0) keeping @anycode/agent-core free of Electron/React/DOM imports",
+        "4-layer isolated pnpm TypeScript monorepo (99.6% TypeScript, 67 commits, v1.0.0 codebase) keeping @anycode/agent-core free of Electron/React/DOM imports",
         "18+ local/cloud provider presets (Ollama, LM Studio, vLLM, OpenAI, Anthropic, Gemini, OpenRouter, Groq, DeepSeek) via 3 protocol adapters with failover",
         "9-preset MCP Hub plus custom stdio/HTTP/SSE, OS keychain secret injection, and AGENTS.md / SKILL.md / hooks.json support",
         "Hardened Electron shell, 12-rule command blocklist, 700+ fuzz-tested path-guard cases, 4 permission modes, and hidden Git-ref undo checkpoints"
       ],
       "problemSolved": "Gives developers a private, multi-provider desktop AI coding IDE with strict local safety boundaries and 1-click rollback instead of single-vendor lock-in.",
       "deliverables": [
-        "MIT-licensed desktop IDE v1.0.0 with Windows, macOS, and Linux packaging scripts",
+        "MIT-licensed v1.0.0 codebase with CI checks and Windows, macOS, and Linux packaging scripts",
         "Monaco Editor, diff review, xterm.js terminal, and loopback-only Live Preview",
         "9 built-in tools, WAL-mode SQLite storage, and zero telemetry"
-      ]
-    },
-    {
-      "id": 1,
-      "title": "JARVIS Voice Assistant (14-Agent Swarm)",
-      "slug": "jarvis-voice-assistant",
-      "category": "python-ai",
-      "tags": ["Python 3.12", "FastAPI", "LiveKit WebRTC", "Multi-Agent System", "ChromaDB", "SQLite", "Google Gemini API"],
-      "image": "assets/images/multi-agent-automation.jpg",
-      "client": "Personal Project / Open Source",
-      "date": "August 2026",
-      "role": "Lead AI Systems Architect",
-      "demoUrl": "https://github.com/ra901625072-boop/Jarvis-Voice-Assistant",
-      "githubUrl": "https://github.com/ra901625072-boop/Jarvis-Voice-Assistant",
-      "description": "Real-time, voice-first AI assistant coordinating 14 specialized agents over LiveKit WebRTC audio streaming with a two-speed learning loop backed by SQLite and ChromaDB vector memory.",
-      "keyFeatures": [
-        "14 specialized domain agents (Supervisor, Coordinator, Planning, Execution, Verification, Recovery, Memory, Browser, Coding, Debugging, Integration, Vision, Interaction, Language)",
-        "Bi-directional WebRTC audio streaming through LiveKit with Gemini Multimodal Live API",
-        "Two-speed learning loop: Fast loop (instant EMA capability scoring) + Nightly slow loop (ChromaDB memory consolidation & stale rule purging)",
-        "Self-healing recovery agent diagnosing code and system errors with automated rollback",
-        "Model Context Protocol (MCP) tool integration"
-      ],
-      "problemSolved": "Standard conversational LLM assistants suffer from sluggish HTTP audio polling, inability to reliably orchestrate multi-step tool workflows, and loss of behavioral memory across sessions.",
-      "deliverables": [
-        "Multi-agent asynchronous event bus architecture in Python",
-        "Low-latency real-time voice pipeline using LiveKit and Gemini API",
-        "Persistent semantic memory indexing with ChromaDB"
-      ]
-    },
-    {
-      "id": 2,
-      "title": "Zoodlego — Tap Arrows & Blast Shapes",
-      "slug": "zoodlego-puzzle-games",
-      "category": "game-mobile",
-      "tags": ["Unity", "C#", "Android", "Google AdMob", "Google Play Console", "Google UMP"],
-      "image": "assets/images/zoodlego-games.png",
-      "client": "Zoodlego (Co-Founded Studio)",
-      "date": "Nov 2026 - Present",
-      "role": "Co-Founder & Unity Game Developer",
-      "demoUrl": "https://www.zoodlego.com/",
-      "githubUrl": null,
-      "description": "Touch-first Android puzzle games built in Unity and C# at Zoodlego (founded Nov 4, 2026; Wyoming, USA): Zoodlego: Tap Arrows (Google Play closed test track) and Blast Shapes: ZoodleGo across a 5-game pipeline.",
-      "keyFeatures": [
-        "Zoodlego: Tap Arrows (com.wisaxis.arrowpuzzle): directional arrow pathfinding, handcrafted logic stages, local save integrity checks, and In-App Review",
-        "Blast Shapes: ZoodleGo (com.zoodlego.blockblast): geometric grid-clearing puzzle, unlockable skins, daily streaks, and Unity PlayerPrefs persistence",
-        "Monetization & Compliance: Google AdMob (banner, native, app-open, rewarded, rewarded interstitial) and Google UMP consent for GDPR/CCPA/COPPA/Data Safety"
-      ],
-      "problemSolved": "Delivers responsive, offline-capable touch-first puzzle gameplay with compliant AdMob monetization and verified Google Play Console readiness.",
-      "deliverables": [
-        "Zoodlego: Tap Arrows Android build on Google Play Closed Test Track",
-        "Blast Shapes: ZoodleGo Unity C# gameplay and AdMob integration",
-        "Privacy policy and Play Data Safety compliance across studio pipeline"
-      ]
-    },
-    {
-      "id": 3,
-      "title": "JHS GLOBAL (B2B Export & RAG AI Portal)",
-      "slug": "jhs-global",
-      "category": "full-stack",
-      "tags": ["React 18", "Node.js", "Express", "PostgreSQL 16", "Sequelize", "Zod", "RAG AI", "Playwright", "Vitest"],
-      "image": "assets/images/jhs-global.png",
-      "client": "JHS Global (B2B Agro & Specialty Export)",
-      "date": "October 2026",
-      "role": "Full-Stack Systems Architect",
-      "demoUrl": "https://jhs-global.onrender.com",
-      "githubUrl": "https://github.com/ra901625072-boop/JHS-GLOBAL",
-      "description": "Full-stack React 18, Node.js/Express, and PostgreSQL 16 B2B export monorepo using hybrid 3NF + JSONB schemas, serving 102 listed products across 10 priority categories with HS-code search, quote basket, and an AI trade assistant.",
-      "keyFeatures": [
-        "Hybrid 3NF + JSONB PostgreSQL 16 schema powering 102 listed products across 10 priority categories (9 numbered divisions plus custom COA sourcing)",
-        "Multi-page buyer catalogue, HS-code search, Quote Basket, 5-field inquiry workflow (48-hour quote turnaround), and server-side RAG Trade Assistant",
-        "Automated Vitest integration/client test suites, Playwright E2E visual checks, Axe-core WCAG AA audits, and k6 load budgets"
-      ],
-      "problemSolved": "Eliminates manual export RFQ coordination bottlenecks while grounding buyer inquiries in verified product lab specifications without leaking server secrets.",
-      "deliverables": [
-        "Full-stack React 18 + Node.js/Express + PostgreSQL 16 monorepo",
-        "Server-side RAG buyer assistant and staff admin lead triage suite",
-        "Automated Vitest, Playwright E2E, Axe-core, and k6 verification suite"
       ]
     },
     {
@@ -501,26 +535,71 @@
       "title": "FamDoc (Family Keepsake & Document Management Ecosystem)",
       "slug": "famdoc",
       "category": "full-stack",
-      "tags": ["Android (Kotlin)", "Jetpack Compose", "FastAPI", "Google Drive API", "PostgreSQL", "Supabase", "Fernet AES"],
+      "tags": [
+        "Kotlin",
+        "Jetpack Compose",
+        "React 19",
+        "TypeScript",
+        "FastAPI",
+        "Supabase PostgreSQL",
+        "Google Drive API",
+        "Fernet AES"
+      ],
       "image": "assets/images/famdoc.png",
       "client": "Family & Community Solution",
-      "date": "September 2026",
+      "date": "Jun – Nov 2026",
       "role": "Full-Stack & Mobile Developer",
       "demoUrl": "https://famdoc-ten.vercel.app",
       "githubUrl": "https://github.com/ra901625072-boop/FamDoc",
-      "description": "Enterprise-grade resilient family document platform featuring a native Jetpack Compose Android app, FastAPI backend, multi-account Google Drive storage pooling, and dual-tier failover vault.",
+      "description": "Cross-platform family document platform (204 commits) combining a native Kotlin/Jetpack Compose Android app, React 19 + TypeScript web SPA, FastAPI backend on Railway, Supabase PostgreSQL, and multi-account Google Drive storage pooling.",
       "keyFeatures": [
-        "Multi-Account Storage Pooling Engine: Aggregates multiple Google Drive quotas into a single unified virtual vault at zero subscription cost",
+        "Multi-Account Storage Pooling Engine: Aggregates multiple Google Drive quotas into a single unified virtual vault",
         "Dual-Tier Resilient Storage Pipeline: Direct streaming to cloud with automatic failover to local encrypted disk and background sync queue",
-        "Native Android Application: Built with Kotlin, Jetpack Compose, Material Design 3, Coroutines, and biometric (fingerprint/face) unlock",
-        "Security & Encryption: Fernet AES symmetric encryption for tokens and records, single-session JWT with unique jti claims, role-based access control (Admin/Member)",
-        "Automated release scripts producing signed Android APK/AAB builds"
+        "Native Android Application: Kotlin, Jetpack Compose, Material Design 3, Coroutines, and biometric unlock",
+        "Modern Web SPA: React 19, TypeScript, Vite 6, TanStack Query v5, Zustand, Motion, Zod, and IndexedDB upload queue hosted on Vercel",
+        "Security & Encryption: Fernet AES symmetric encryption, single-session JWT with unique jti claims, and role-based access control (Admin/Member)"
       ],
       "problemSolved": "Families struggle with fragmented cloud subscriptions, privacy risks on unencrypted drives, and lack of multi-account pooling for high-volume record preservation.",
       "deliverables": [
-        "Native Android APK with biometric protection and offline caching",
-        "FastAPI multi-account Google Drive pooling microservice",
-        "Automated retry synchronization worker for offline uploads"
+        "Native Android APK build pipeline with biometric protection and offline caching",
+        "React 19 + TypeScript web SPA deployed on Vercel",
+        "FastAPI pooling backend deployed via Docker on Railway with Supabase PostgreSQL"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "JHS GLOBAL (B2B Export & RAG AI Portal)",
+      "slug": "jhs-global",
+      "category": "full-stack",
+      "tags": [
+        "React 18",
+        "Node.js",
+        "Express",
+        "PostgreSQL 16",
+        "Sequelize",
+        "Zod",
+        "RAG AI",
+        "Playwright",
+        "Vitest",
+        "k6"
+      ],
+      "image": "assets/images/jhs-global.png",
+      "client": "JHS Global (B2B Agro & Specialty Export)",
+      "date": "Oct – Dec 2026",
+      "role": "Full-Stack Systems Architect",
+      "demoUrl": "https://jhs-global.onrender.com",
+      "githubUrl": "https://github.com/ra901625072-boop/JHS-GLOBAL",
+      "description": "Full-stack React 18, Node.js/Express, and PostgreSQL 16 B2B export monorepo (106 commits) using hybrid 3NF + JSONB schemas, serving 104 live products across 10 categories with HS-code search, quote basket, and an AI trade assistant.",
+      "keyFeatures": [
+        "Hybrid 3NF + JSONB PostgreSQL 16 schema powering 104 live products across 10 categories",
+        "Multi-page buyer catalogue, HS-code search, Quote Basket, 5-field inquiry workflow, and server-side RAG Trade Assistant with 0–100 lead scoring",
+        "Automated Vitest suites (57 tests + 40 AI eval cases per repo docs), Playwright E2E checks, Axe-core WCAG AA audits, k6, and autocannon load tests"
+      ],
+      "problemSolved": "Eliminates manual export RFQ coordination bottlenecks while grounding buyer inquiries in verified product lab specifications without leaking server secrets.",
+      "deliverables": [
+        "Full-stack React 18 + Node.js/Express + PostgreSQL 16 monorepo (106 commits)",
+        "Server-side RAG buyer assistant and staff admin lead triage suite",
+        "Automated Vitest, Playwright E2E, Axe-core, k6, and autocannon verification suite"
       ]
     },
     {
@@ -528,26 +607,34 @@
       "title": "WISAXIS AI Resume Maker & ATS Optimizer",
       "slug": "resume-maker",
       "category": "full-stack",
-      "tags": ["Python 3.11+", "Flask 3.1", "OpenRouter AI", "LLaMA 3.1", "Claude 3.5", "SQLAlchemy 2.0", "ATS Scorecard"],
+      "tags": [
+        "Python 3.12",
+        "Flask 3.1",
+        "OpenRouter AI",
+        "SQLAlchemy",
+        "pdfplumber",
+        "python-docx",
+        "ATS Scorecard"
+      ],
       "image": "assets/images/resume-maker.png",
       "client": "SaaS Project / Wixasis Internship Initiative",
-      "date": "August 2026",
+      "date": "May – Sep 2026",
       "role": "Full-Stack & AI Engineer",
       "demoUrl": "https://resume-maker-five-bice.vercel.app",
       "githubUrl": "https://github.com/ra901625072-boop/Resume-Maker",
-      "description": "Full-stack AI SaaS platform utilizing OpenRouter LLMs (LLaMA 3.1 70B & Claude 3.5 Sonnet), CAR framework bullet generator, interactive career coach chat assistant, and live ATS keyword scoring scorecard.",
+      "description": "Full-stack Flask 3.1 AI SaaS platform (38 commits) with multi-tier OpenRouter LLM fallback routing, CAR framework bullet generator, interactive career coach chat assistant, PDF/DOCX extraction, and live ATS keyword scoring scorecard.",
       "keyFeatures": [
+        "Multi-tier OpenRouter fallback routing (openrouter/free, vision models including Gemma 4 & Nemotron VL, secondary reasoning, and emergency chain)",
         "CAR Framework Generator: Converts raw job tasks into quantifiable Challenge -> Action -> Result bullets",
-        "Real-Time ATS Scorecard: Evaluates resume content against industry parser algorithms with structured 0–100 scores and keyword gap analysis",
+        "Real-Time ATS Scorecard: Evaluates resume content against algorithmic ATS checks with structured 0–100 scores and keyword gap analysis",
         "Multi-Turn AI Career Coach Chatbot with sliding context window and per-user token auditing",
         "Document Parsing: Ingests existing PDF/DOCX resumes and parses them to structured JSON with pdfplumber and python-docx",
-        "Resume Version Snapshot Engine saving up to 20 immutable version diffs with instantaneous rollbacks",
-        "100% Vector-Clean ATS-Compliant PDF export using CSS print media stylesheets (@media print)"
+        "Resume Version Snapshot Engine saving up to 20 version diffs and vector-clean @media print PDF export"
       ],
       "problemSolved": "Job seekers frequently fail automated Applicant Tracking System filters due to lack of keyword alignment, vague achievement descriptions, and malformed PDF exports.",
       "deliverables": [
-        "Full-stack Flask web application deployed on Render and Vercel",
-        "OpenRouter AI multi-model gateway with prompt management",
+        "Full-stack Flask 3.1 web application deployed live on Vercel",
+        "OpenRouter AI multi-tier fallback gateway with CSRF and rate limiting",
         "Vector-clean printable ATS PDF templates"
       ]
     },
@@ -556,52 +643,69 @@
       "title": "Pali CBDC Ration & Beneficiary Portal",
       "slug": "pali-cbdc-portal",
       "category": "full-stack",
-      "tags": ["Node.js / Express", "FastAPI / Python", "PostgreSQL", "SQLite", "Vercel Serverless", "Audit Logs", "Analytics"],
+      "tags": [
+        "Node.js",
+        "Express",
+        "JWT",
+        "bcryptjs",
+        "JSON Store",
+        "Vercel Serverless",
+        "Audit Logs"
+      ],
       "image": "assets/images/cbdc-pali.png",
       "client": "Panchayat Office (Pali Village Administration)",
-      "date": "August 2026",
+      "date": "Jul – Sep 2026",
       "role": "Full-Stack Freelance Developer",
       "demoUrl": "https://pali-omega.vercel.app",
       "githubUrl": "https://github.com/ra901625072-boop/pali",
-      "description": "Localized administration portal built for Pali village Panchayat to coordinate and monitor Central Bank Digital Currency (CBDC) beneficiary registrations for 270+ residents over rural networks.",
+      "description": "Localized Node.js/Express serverless administration portal (64 commits) built for Pali village Panchayat to coordinate CBDC beneficiary registrations for 270 residents over rural networks.",
       "keyFeatures": [
-        "Public Search Portal allowing residents to verify CBDC enrollment status instantly by name or Aadhaar suffix",
-        "Talati Admin Dashboard with role-based authentication and tamper-evident audit logging",
-        "Date-filtered reporting and single-click compliance CSV/Excel spreadsheet generation",
-        "Extreme optimization for rural 3G cellular bandwidth with zero unnecessary third-party runtime assets",
-        "Automated database seeding and schema migrations"
+        "Public Search Portal allowing residents to verify CBDC enrollment status instantly",
+        "Talati Admin Dashboard with JWT authentication, bcryptjs password hashing, and tamper-evident audit logging",
+        "Structured JSON data persistence (data/*.json) requiring zero external database dependencies",
+        "Date-filtered reporting and compliance export generation",
+        "Lightweight optimization for rural cellular bandwidth"
       ],
       "problemSolved": "Village administrators (Talatis) struggled to manage CBDC registrations with paper sheets and spreadsheets, causing duplicate entries, data loss, and delays in government reporting.",
       "deliverables": [
-        "Production portal deployed for 270+ registered rural beneficiaries",
+        "Production portal deployed on Vercel serving 270 verified village beneficiaries",
         "Lightweight search lookup optimized for slow networks",
         "Secure Talati administrative management console"
       ]
     },
     {
       "id": 7,
-      "title": "e-Grocery Mart (Inventory Ledger & Storefront)",
+      "title": "e-Grocery Mart (Inventory ERP & Storefront)",
       "slug": "glossary-mart",
       "category": "full-stack",
-      "tags": ["Python", "Flask / FastAPI", "SQLAlchemy", "SQLite", "Chart.js"],
+      "tags": [
+        "Python",
+        "Flask 3.0",
+        "Flask-SQLAlchemy",
+        "SQLite",
+        "ReportLab",
+        "Chart.js",
+        "Bootstrap 5"
+      ],
       "image": "assets/images/e-grossary.png",
       "client": "Retail Wholesale Merchant Client",
-      "date": "May 2026",
+      "date": "May – Sep 2026",
       "role": "Full-Stack Freelance Developer",
-      "demoUrl": "https://glossary-mart.onrender.com",
+      "demoUrl": "https://glossary-mart.vercel.app",
       "githubUrl": "https://github.com/ra901625072-boop/Glossary-Mart",
-      "description": "Dual-portal inventory management ledger, supplier dashboard, and customer-facing digital storefront with automated low-stock warnings, sales analytics graphs, and transaction-checked checkouts.",
+      "description": "Dual-portal Flask 3.0 inventory ERP and customer-facing storefront (38 commits) with SQLAlchemy transaction safety, POS billing with ReportLab PDF invoices, Chart.js sales analytics, and 89 passing tests per repository docs.",
       "keyFeatures": [
-        "Dual-Portal Architecture: Customer-facing dynamic catalog/cart and manager-facing inventory ledger",
+        "Dual-Portal Architecture: Customer-facing dynamic catalog/cart and manager-facing inventory ERP",
         "Database Transaction Validation: SQLAlchemy session checks verifying stock availability before decrementing inventory",
-        "Real-Time Sales Visualizer: Interactive Chart.js charts breaking down daily/monthly revenue and product margins",
-        "Supplier Directory & Low-Stock Alerts automatically drafting wholesale restock orders"
+        "POS Billing & ReportLab PDF Invoices with CSV/PDF date-filtered transaction exports",
+        "Real-Time Sales Visualizer: Interactive Chart.js charts breaking down 1-day, 7-day, and 30-day revenue and profit trends",
+        "89 passing Pytest tests documented in repository"
       ],
       "problemSolved": "Wholesale grocery merchant suffered inaccurate ledger counts and manual paper tracking across inventory and orders.",
       "deliverables": [
-        "Full-stack dual portal hosted on Render",
-        "Automated low-stock alerts and supplier restock sheets",
-        "Real-time interactive financial reporting graphs"
+        "Full-stack dual portal deployed live on Vercel",
+        "Automated low-stock alerts and ReportLab POS invoice generator",
+        "Interactive Chart.js financial reporting graphs"
       ]
     },
     {
@@ -609,7 +713,15 @@
       "title": "Personal Developer Portfolio Website",
       "slug": "developer-portfolio",
       "category": "frontend",
-      "tags": ["JavaScript (ES6+)", "Vite", "CSS3 Animations", "Glassmorphism", "View Transitions API", "GSAP", "Lenis Scroll"],
+      "tags": [
+        "JavaScript (ES6+)",
+        "Vite",
+        "CSS3 Animations",
+        "Glassmorphism",
+        "View Transitions API",
+        "GSAP",
+        "Lenis Scroll"
+      ],
       "image": "assets/images/DeadPool-Dark.png",
       "client": "Personal Portfolio",
       "date": "2026",
@@ -666,7 +778,7 @@
       "id": 5,
       "title": "Unity Mobile Game Production",
       "issuer": "Zoodlego (Co-Founded Studio)",
-      "description": "Built Android puzzle games in Unity and C# (Zoodlego: Tap Arrows in Google Play closed testing & Blast Shapes: ZoodleGo) with Google AdMob and UMP consent compliance.",
+      "description": "Built and shipped Unity/C# Android puzzle games live on Google Play (Zoodlego: Tap Arrows & Blast Shapes: ZoodleGo) with Google AdMob and UMP consent compliance.",
       "category": "Mobile & Game Development"
     }
   ],
@@ -680,18 +792,19 @@
   ],
   "keyMetrics": {
     "featuredProjects": "8+",
-    "publicGithubRepos": 13,
-    "annualContributions": 631,
+    "publicGithubRepos": 14,
+    "annualContributions": 630,
+    "totalPublicDefaultBranchCommits": 665,
     "verifiedTechnologies": 24,
     "bcaCGPA": 7.8,
     "bcaPercentage": "76%",
     "bcaScore": "7.8 CGPA (76%)",
-    "ruralBeneficiariesServed": "270+"
+    "ruralBeneficiariesServed": "270"
   },
   "metadata": {
-    "schemaVersion": "1.2.0",
-    "generatedAt": "2026-12-25T19:55:00+05:30",
-    "generatedFrom": "Portfolio Website Project Analysis & Live Source Audit (d:\\portfolio)",
+    "schemaVersion": "2.0.0",
+    "generatedAt": "2026-12-31T16:25:00+05:30",
+    "generatedFrom": "Live GitHub API, Repo Manifests & Deployment Audit (ra901625072-boop)",
     "license": "ISC",
     "author": "Akshaysinh Rajput"
   }

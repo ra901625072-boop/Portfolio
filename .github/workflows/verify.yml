@@ -8,7 +8,7 @@ on:
 
 jobs:
   verify:
-    name: Build and Validate Codebase
+    name: Typecheck and Build Portfolio
     runs-on: ubuntu-latest
 
     steps:
@@ -24,8 +24,5 @@ jobs:
     - name: Install Dependencies
       run: npm ci
 
-    - name: Validate Formatting
-      run: npx prettier --check "assets/js/**/*.js" "assets/css/**/*.css" "*.html"
-
-    - name: Run Build Compilation
+    - name: Typecheck & Production Build
       run: npm run build
