@@ -1108,6 +1108,20 @@
     transform: scale(0.975);
   }
 
+  .btn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+  }
+  .btn:disabled:active {
+    transform: none;
+  }
+  .btn:disabled::before {
+    transform: translateY(101%);
+  }
+  .btn-primary:disabled:hover {
+    color: var(--on-ink);
+  }
+
   .btn-primary {
     background: var(--ink);
     color: var(--on-ink);
@@ -2693,6 +2707,100 @@
     line-height: 1.45;
   }
 
+  .composer-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .composer-honeypot {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .field input:disabled,
+  .field textarea:disabled,
+  .field select:disabled,
+  .chip-radio:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+
+  .composer-spinner {
+    animation: spinSlow 0.9s linear infinite;
+  }
+
+  .composer-error {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 12px 14px;
+    border-radius: var(--r-sm);
+    background: var(--wash-game);
+    border: 1px solid light-dark(rgba(220, 38, 38, 0.28), rgba(239, 68, 68, 0.35));
+    color: var(--ink);
+    font-size: 0.84rem;
+    line-height: 1.45;
+  }
+
+  .composer-fallback-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    width: fit-content;
+    font-family: var(--f-mono);
+    font-size: 0.74rem;
+    color: var(--accent-game);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .composer-success {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 14px;
+    min-height: 360px;
+    padding: 20px 8px;
+  }
+
+  .composer-success h3:focus {
+    outline: none;
+  }
+
+  .composer-success-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border-radius: var(--r-pill);
+    background: var(--wash-ai);
+    border: 1px solid light-dark(rgba(15, 118, 110, 0.24), rgba(45, 212, 191, 0.32));
+    color: var(--accent-ai);
+    margin-bottom: 4px;
+  }
+
+  .composer-success-text {
+    max-width: 34ch;
+    font-size: 0.96rem;
+    line-height: 1.55;
+    color: var(--ink-2);
+  }
+
+  .composer-success-text strong {
+    color: var(--ink);
+    font-weight: 600;
+    overflow-wrap: anywhere;
+  }
+
   /* Sine-Arc Infinite Orb Ribbon */
   .orb-ribbon {
     position: relative;
@@ -4216,6 +4324,9 @@
     .scrub-word {
       opacity: 1 !important;
       transform: none !important;
+    }
+    .composer-spinner {
+      animation: none;
     }
   }
 }

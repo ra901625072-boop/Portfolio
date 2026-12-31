@@ -1,6 +1,16 @@
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { ArrowUp, ArrowUpRight, Check, Copy, Download, FileText } from 'lucide-react';
+import {
+  ArrowUp,
+  ArrowUpRight,
+  Check,
+  CheckCircle2,
+  Copy,
+  Download,
+  FileText,
+  Loader2,
+  Send,
+} from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { CERTIFICATIONS, EDUCATION, EXPERIENCE, PROFILE } from '../data/portfolio';
 import { ScrambleText } from './ScrambleText';
@@ -19,6 +29,14 @@ const INQUIRY_SCOPES = [
   'Full-Time Role',
 ];
 
+type SubmitState = 'idle' | 'submitting' | 'success' | 'error';
+
+interface SubmittedSnapshot {
+  firstName: string;
+  email: string;
+  scope: string;
+}
+
 export function JourneyAndContact({
   onCopyEmail,
   emailCopied,
@@ -28,8 +46,13 @@ export function JourneyAndContact({
   const [email, setEmail] = useState('');
   const [scope, setScope] = useState(INQUIRY_SCOPES[0]);
   const [message, setMessage] = useState('');
-  const [status, setStatus] = useState('');
+  const [website, setWebsite] = useState('');
+  const [submitState, setSubmitState] = useState<SubmitState>('idle');
+  const [errorMessage, setErrorMessage] = useState('');
+  const [submitted, setSubmitted] = useState<SubmittedSnapshot | null>(null);
 
+  const formStartedAtRef = useRef<number>(Date.now());
+  const successHeadingRef = useRef<HTMLHeadingElement>(null);
   const timelineRef = useRef<HTMLDivElement>(null);
   const footerBigRef = useRef<SVGSVGElement>(null);
 
@@ -108,15 +131,93 @@ export function JourneyAndContact({
     };
   }, []);
 
-  const handleComposeMail = (e: React.FormEvent) => {
-    e.preventDefault();
+  useEffect(() => {
+    if (submitState === 'success') {
+      successHeadingRef.current?.focus({ preventScroll: true });
+    }
+  }, [submitState]);
+
+  const buildMailtoHref = () => {
     const subject = encodeURIComponent(`[Portfolio] ${scope} — ${name.trim() || 'New Inquiry'}`);
     const body = encodeURIComponent(
       `Name: ${name.trim()}\nEmail: ${email.trim()}\nTopic: ${scope}\n\n${message.trim()}`
     );
-    window.location.href = `mailto:${PROFILE.contact.email}?subject=${subject}&body=${body}`;
-    setStatus('Opened your email app with the draft pre-filled.');
+    return `mailto:${PROFILE.contact.email}?subject=${subject}&body=${body}`;
   };
+
+  const handleSubmitInquiry = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (submitState === 'submitting') return;
+
+    const trimmedName = name.trim();
+    const trimmedEmail = email.trim();
+    const trimmedMessage = message.trim();
+
+    if (trimmedName.length < 2) {
+      setErrorMessage('Please enter your name (at least 2 characters).');
+      setSubmitState('error');
+      return;
+    }
+
+    if (trimmedMessage.length < 5) {
+      setErrorMessage('Please write a short message (at least 5 characters).');
+      setSubmitState('error');
+      return;
+    }
+
+    setSubmitState('submitting');
+    setErrorMessage('');
+
+    try {
+      const response = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          name: trimmedName,
+          email: trimmedEmail,
+          scope,
+          message: trimmedMessage,
+          website,
+          startedAt: formStartedAtRef.current,
+        }),
+      });
+
+      const data = (await response.json().catch(() => null)) as {
+        ok?: boolean;
+        error?: string;
+      } | null;
+
+      if (!response.ok || data?.ok === false) {
+        setErrorMessage(
+          data?.error || 'Could not send your message right now. Please try again or email me directly.'
+        );
+        setSubmitState('error');
+        return;
+      }
+
+      const firstName = trimmedName.split(/\s+/)[0] || trimmedName;
+      setSubmitted({ firstName, email: trimmedEmail, scope });
+      setName('');
+      setEmail('');
+      setScope(INQUIRY_SCOPES[0]);
+      setMessage('');
+      setWebsite('');
+      formStartedAtRef.current = Date.now();
+      setSubmitState('success');
+    } catch {
+      setErrorMessage('Network error while sending your message. Please try again or email me directly.');
+      setSubmitState('error');
+    }
+  };
+
+  const handleResetForm = () => {
+    setSubmitted(null);
+    setErrorMessage('');
+    formStartedAtRef.current = Date.now();
+    setSubmitState('idle');
+  };
+
+  const isSubmitting = submitState === 'submitting';
 
   return (
     <>
@@ -337,87 +438,161 @@ export function JourneyAndContact({
               </div>
             </div>
 
-            <form
+            <div
               className="composer-card glass-card reveal-block"
-              data-cursor="Write"
+              data-cursor={submitState === 'success' ? undefined : 'Write'}
               data-tilt="soft"
-              onSubmit={handleComposeMail}
-              aria-label="Compose email inquiry"
             >
-              <h3>Send a note</h3>
-
-              <div className="field">
-                <label htmlFor="contact-name">Name</label>
-                <input
-                  id="contact-name"
-                  name="name"
-                  type="text"
-                  autoComplete="name"
-                  required
-                  placeholder="Your Name"
-                  value={name}
-                  onChange={(e) => setName(e.target.value)}
-                />
-              </div>
-
-              <div className="field">
-                <label htmlFor="contact-email">Email</label>
-                <input
-                  id="contact-email"
-                  name="email"
-                  type="email"
-                  autoComplete="email"
-                  required
-                  placeholder="you@company.com"
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                />
-              </div>
-
-              <div className="field">
-                <span id="scope-label" className="field-label-span">
-                  Topic
-                </span>
-                <div className="chip-group" role="group" aria-labelledby="scope-label">
-                  {INQUIRY_SCOPES.map((opt) => (
-                    <button
-                      key={opt}
-                      type="button"
-                      className={`chip-radio${scope === opt ? ' is-active' : ''}`}
-                      aria-pressed={scope === opt}
-                      onClick={() => setScope(opt)}
-                    >
-                      {opt}
-                    </button>
-                  ))}
+              {submitState === 'success' && submitted ? (
+                <div className="composer-success" role="status" aria-live="polite">
+                  <div className="composer-success-icon" aria-hidden="true">
+                    <CheckCircle2 size={30} strokeWidth={1.9} />
+                  </div>
+                  <h3 ref={successHeadingRef} tabIndex={-1}>
+                    Thank you for contacting me, {submitted.firstName}!
+                  </h3>
+                  <p className="composer-success-text">
+                    Your note about <strong>{submitted.scope}</strong> has been sent. I’ll connect
+                    with you shortly at <strong>{submitted.email}</strong>.
+                  </p>
+                  <p className="composer-note">Usually replies within 24 hours.</p>
+                  <button
+                    type="button"
+                    className="btn btn-secondary btn-sm glass-pill magnetic"
+                    data-magnetic="subtle"
+                    onClick={handleResetForm}
+                  >
+                    <span className="mag-inner">Send another message</span>
+                  </button>
                 </div>
-              </div>
+              ) : (
+                <form
+                  className="composer-form"
+                  onSubmit={(e) => void handleSubmitInquiry(e)}
+                  aria-label="Send an email inquiry"
+                >
+                  <h3>Send a note</h3>
 
-              <div className="field">
-                <label htmlFor="contact-message">Message</label>
-                <textarea
-                  id="contact-message"
-                  name="message"
-                  required
-                  placeholder="Tell me about the project or role..."
-                  value={message}
-                  onChange={(e) => setMessage(e.target.value)}
-                />
-              </div>
+                  <div className="composer-honeypot" aria-hidden="true">
+                    <label htmlFor="contact-website">Website</label>
+                    <input
+                      id="contact-website"
+                      name="website"
+                      type="text"
+                      tabIndex={-1}
+                      autoComplete="off"
+                      value={website}
+                      onChange={(e) => setWebsite(e.target.value)}
+                    />
+                  </div>
 
-              <button type="submit" className="btn btn-primary magnetic" style={{ width: '100%' }}>
-                <span className="mag-inner">
-                  Open Email Draft
-                  <ArrowUpRight size={16} strokeWidth={2} aria-hidden="true" />
-                </span>
-              </button>
+                  <div className="field">
+                    <label htmlFor="contact-name">Name</label>
+                    <input
+                      id="contact-name"
+                      name="name"
+                      type="text"
+                      autoComplete="name"
+                      required
+                      minLength={2}
+                      maxLength={100}
+                      disabled={isSubmitting}
+                      placeholder="Your Name"
+                      value={name}
+                      onChange={(e) => setName(e.target.value)}
+                    />
+                  </div>
 
-              {status && (
-                <p className="composer-note" role="status" aria-live="polite">
-                  {status}
-                </p>
+                  <div className="field">
+                    <label htmlFor="contact-email">Email</label>
+                    <input
+                      id="contact-email"
+                      name="email"
+                      type="email"
+                      autoComplete="email"
+                      required
+                      maxLength={254}
+                      disabled={isSubmitting}
+                      placeholder="you@company.com"
+                      value={email}
+                      onChange={(e) => setEmail(e.target.value)}
+                    />
+                  </div>
+
+                  <div className="field">
+                    <span id="scope-label" className="field-label-span">
+                      Topic
+                    </span>
+                    <div className="chip-group" role="group" aria-labelledby="scope-label">
+                      {INQUIRY_SCOPES.map((opt) => (
+                        <button
+                          key={opt}
+                          type="button"
+                          disabled={isSubmitting}
+                          className={`chip-radio${scope === opt ? ' is-active' : ''}`}
+                          aria-pressed={scope === opt}
+                          onClick={() => setScope(opt)}
+                        >
+                          {opt}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+
+                  <div className="field">
+                    <label htmlFor="contact-message">Message</label>
+                    <textarea
+                      id="contact-message"
+                      name="message"
+                      required
+                      minLength={5}
+                      maxLength={4000}
+                      disabled={isSubmitting}
+                      placeholder="Tell me about the project or role..."
+                      value={message}
+                      onChange={(e) => setMessage(e.target.value)}
+                    />
+                  </div>
+
+                  <button
+                    type="submit"
+                    className="btn btn-primary magnetic"
+                    style={{ width: '100%' }}
+                    disabled={isSubmitting}
+                    aria-busy={isSubmitting}
+                  >
+                    <span className="mag-inner">
+                      {isSubmitting ? (
+                        <>
+                          <Loader2
+                            size={16}
+                            strokeWidth={2}
+                            className="composer-spinner"
+                            aria-hidden="true"
+                          />
+                          Sending...
+                        </>
+                      ) : (
+                        <>
+                          Send Message
+                          <Send size={15} strokeWidth={2} aria-hidden="true" />
+                        </>
+                      )}
+                    </span>
+                  </button>
+
+                  {submitState === 'error' && errorMessage && (
+                    <div className="composer-error" role="alert">
+                      <p>{errorMessage}</p>
+                      <a href={buildMailtoHref()} className="composer-fallback-link">
+                        Open in email app instead
+                        <ArrowUpRight size={13} strokeWidth={2} aria-hidden="true" />
+                      </a>
+                    </div>
+                  )}
+                </form>
               )}
-            </form>
+            </div>
           </div>
         </div>
       </section>
