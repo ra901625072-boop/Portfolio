@@ -1,3 +1,4 @@
+document.documentElement.classList.add("js");
 try {
   var s = localStorage.getItem("color-scheme");
   if (s === "light" || s === "dark") {

@@ -83,6 +83,12 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     />
+    <style>
+      html.js .seo-fallback { display: none; }
+      @media (scripting: enabled) {
+        .seo-fallback { display: none; }
+      }
+    </style>
     <noscript>
       <style>
         #loader { display: none !important; }
@@ -424,8 +430,8 @@
   </head>
   <body>
     <div id="root">
-      <!-- Content-equivalent initial HTML for instant readability & non-JS search/AI crawlers; replaced seamlessly on React mount -->
-      <main style="max-width:960px;margin:0 auto;padding:64px 24px;font-family:'Plus Jakarta Sans',system-ui,sans-serif;line-height:1.6">
+      <!-- Content-equivalent initial HTML for non-JS browsers and search/AI crawlers; hidden when JS is enabled and replaced on React mount -->
+      <main class="seo-fallback" style="max-width:960px;margin:0 auto;padding:64px 24px;font-family:'Plus Jakarta Sans',system-ui,sans-serif;line-height:1.6">
         <header>
           <p>Open for Freelance &amp; Full-Time Roles · Pali, Unjha, Mehsana, Gujarat 384260, India</p>
           <h1>Akshaysinh Rajput</h1>
